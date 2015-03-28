@@ -1,20 +1,17 @@
 Lua-SDL2
 ========
 
--   Lua-SDL2
--   About
-    -   Versioning
--   Download
-    -   -   Releases
-        -   Development version
-
--   Documentation
--   Tutorials
--   Versions
-
 ![](img/Lua-SDL2.png)
 
 Welcome to Lua-SDL2!
+-   [About](#about)
+    -   [Versioning](#versioning)
+-   [Download](#download)
+    -   [Releases](#releases)
+    -   [Development Version](#development-version)
+-   [Documentation](#documentation)
+-   [Tutorials](#tutorials)
+-   [Versions](#versions)
 
 About
 =====
@@ -47,7 +44,7 @@ The latest version of the code may be checked out via [git](http://git-scm.com/)
 
     $ git clone https://github.com/Tangent128/luasdl2.git
 
-Note that the development version's stability can very heavily from commit to commit. Some revisions may be obviously buggy, others might be stabler than the previous release. Don't rely on them for production.
+Note that the development version's stability can vary heavily from commit to commit. Some revisions may be obviously buggy, others might be stabler than the previous release. Don't rely on them for production.
 
 Documentation
 =============
