@@ -1,31 +1,21 @@
+Haptic:newEffect
+================
 
-<h1 >Haptic:newEffect</h1>
+Add a new effect.
 
+Method
+------
 
-<p>Add a new effect.</p>
+### SYNOPSIS
 
+    id, err = function Haptic:newEffect(effect)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   effect, the effect definition (see [HapticEffect](Sdl-HapticEffect))
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   id, the effect id or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">id, err = <span class="keyword">function</span> Haptic:<span class="function">newEffect</span>(effect)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>effect, the effect definition (see <a href="Sdl-HapticEffect" class="wiki-page">HapticEffect</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>id, the effect id or nil on failure</li>
-<li>err, the error message</li>
-</ul>

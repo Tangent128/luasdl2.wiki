@@ -1,31 +1,21 @@
+SDL.loadBMP\_RW
+===============
 
-<h1 >SDL.loadBMP_RW</h1>
+Load a BMP file as a surface from a RWops.
 
+Function
+--------
 
-<p>Load a BMP file as a surface from a RWops.</p>
+### SYNOPSIS
 
+    surface, err = function SDL.loadBMP_RW(rw)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   rw, the RWops (see RWops)
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   surface, the surface or nil on failure (see [Surface](Sdl-SurfaceObject))
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">surface, err = <span class="keyword">function</span> SDL.<span class="function">loadBMP_RW</span>(rw)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>rw, the RWops (see <a  class="wiki-page">RWops</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>surface, the surface or nil on failure (see <a href="Sdl-SurfaceObject" class="wiki-page">Surface</a>)</li>
-<li>err, the error message</li>
-</ul>

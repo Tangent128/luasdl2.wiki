@@ -1,44 +1,34 @@
+Window:getGammaRamp
+===================
 
-<h1 >Window:getGammaRamp</h1>
+Use this function to get the gamma ramp for a window.
 
+Method
+------
 
-<p>Use this function to get the gamma ramp for a window.</p>
+### SYNOPSIS
 
+    gamma = function Window:getGammaRamp()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   gamma, a sequence table with 3 tables of 256 integers in the following order: red, green blue
 
-<h3 >SYNOPSIS</h3>
+### EXAMPLES
 
+    local gamma = win:getGammaRamp()
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">gamma = <span class="keyword">function</span> Window:<span class="function">getGammaRamp</span>()
-</span></code></pre>
+    print("Red")
+    for i = 1, 256 do
+    print(string.format("%d", gamma[1][i]))
+    end
 
-<h3 >RETURNS</h3>
+    print("Green")
+    for i = 1, 256 do
+    print(string.format("%d", gamma[2][i]))
+    end
 
-
-<ul>
-<li>gamma, a sequence table with 3 tables of 256 integers in the following order: red, green blue</li>
-</ul>
-
-
-<h3 >EXAMPLES</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">gamma</span> = win:getGammaRamp()
-
-<span class="predefined">print</span>(<span class="string"><span class="delimiter">&quot;</span><span class="content">Red</span><span class="delimiter">&quot;</span></span>)
-<span class="keyword">for</span> i = <span class="integer">1</span>, <span class="integer">256</span> <span class="keyword">do</span>
-<span class="predefined">print</span>(string.format(<span class="string"><span class="delimiter">&quot;</span><span class="content">%d</span><span class="delimiter">&quot;</span></span>, gamma[<span class="integer">1</span>][i]))
-<span class="keyword">end</span>
-
-<span class="predefined">print</span>(<span class="string"><span class="delimiter">&quot;</span><span class="content">Green</span><span class="delimiter">&quot;</span></span>)
-<span class="keyword">for</span> i = <span class="integer">1</span>, <span class="integer">256</span> <span class="keyword">do</span>
-<span class="predefined">print</span>(string.format(<span class="string"><span class="delimiter">&quot;</span><span class="content">%d</span><span class="delimiter">&quot;</span></span>, gamma[<span class="integer">2</span>][i]))
-<span class="keyword">end</span>
-
-<span class="predefined">print</span>(<span class="string"><span class="delimiter">&quot;</span><span class="content">Blue</span><span class="delimiter">&quot;</span></span>)
-<span class="keyword">for</span> i = <span class="integer">1</span>, <span class="integer">256</span> <span class="keyword">do</span>
-<span class="predefined">print</span>(string.format(<span class="string"><span class="delimiter">&quot;</span><span class="content">%d</span><span class="delimiter">&quot;</span></span>, gamma[<span class="integer">3</span>][i]))
-<span class="keyword">end</span>
-</span></code></pre>
+    print("Blue")
+    for i = 1, 256 do
+    print(string.format("%d", gamma[3][i]))
+    end

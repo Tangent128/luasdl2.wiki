@@ -1,28 +1,19 @@
+SDL.flushEvent
+==============
 
-<h1 >SDL.flushEvent</h1>
+Use this function to clear events from the event queue.
 
+Function
+--------
 
-<p>Use this function to clear events from the event queue.</p>
+### SYNOPSIS
 
+    function SDL.flushEvent(type)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   type, the type of events to flush (see [SDL.event](Sdl-EventType))
 
-<h3 >SYNOPSIS</h3>
+### SEE ALSO
 
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">flushEvent</span>(<span class="predefined">type</span>)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>type, the type of events to flush (see <a href="Sdl-EventType" class="wiki-page">SDL.event</a>)</li>
-</ul>
-
-
-<h3 >SEE ALSO</h3>
-
-
-<p><a href="Sdl-flushEvents" class="wiki-page">SDL.flushEvents</a></p>
+[SDL.flushEvents](Sdl-flushEvents)

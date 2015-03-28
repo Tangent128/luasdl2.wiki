@@ -1,23 +1,17 @@
+Haptic:numAxes
+==============
 
-<h1 >Haptic:numAxes</h1>
+Get the number of axes.
 
+Method
+------
 
-<p>Get the number of axes.</p>
+### SYNOPSIS
 
+    n, err = function Haptic:numAxes()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   n, the number or nil on failure
+-   err, the error message
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">n, err = <span class="keyword">function</span> Haptic:<span class="function">numAxes</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>n, the number or nil on failure</li>
-<li>err, the error message</li>
-</ul>

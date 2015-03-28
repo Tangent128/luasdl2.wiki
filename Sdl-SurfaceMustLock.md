@@ -1,22 +1,16 @@
+Surface:mustLock
+================
 
-<h1 >Surface:mustLock</h1>
+Tells if we must lock the surface.
 
+Method
+------
 
-<p>Tells if we must lock the surface.</p>
+### SYNOPSIS
 
+    ret = function Surface:mustLock()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   ret, true if the surface needs to be locked
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret = <span class="keyword">function</span> Surface:<span class="function">mustLock</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true if the surface needs to be locked</li>
-</ul>

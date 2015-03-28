@@ -1,32 +1,22 @@
+TcpSocket:recv
+==============
 
-<h1 >TcpSocket:recv</h1>
+Receive some data.
 
+Method
+------
 
-<p>Receive some data.</p>
+### SYNOPSIS
 
+    str, length, err = function TcpSocket:recv(count)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   count, how much to receive
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   str, the data received or nil on failure
+-   length, the data length or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">str, length, err = <span class="keyword">function</span> TcpSocket:<span class="function">recv</span>(count)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>count, how much to receive</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>str, the data received or nil on failure</li>
-<li>length, the data length or nil on failure</li>
-<li>err, the error message</li>
-</ul>

@@ -1,42 +1,27 @@
+AudioCallback
+=============
 
-<h1 >AudioCallback</h1>
+The audio callback is used to play sound. It is called by the SDL internal code at a specific interval. Because it runs in a different thread, it also require to be ran in a different Lua state.
 
+That is, to facilitate the audio process, only a file as a callback is currently allowed. This file must **return** a function to be called everytime the SDL needs to play audio.
 
-<p>The audio callback is used to play sound. It is called by the SDL internal code at a specific interval. Because it runs in a different thread, it also require to be ran in a different Lua state.</p>
+Function
+--------
 
+### SYNOPSIS
 
-<p>That is, to facilitate the audio process, only a file as a callback is currently allowed. This file must <strong>return</strong> a function to be called everytime the SDL needs to play audio.</p>
+    stream = function callback(length)
 
+### ARGUMENTS
 
-<h2 >Function</h2>
+-   length, the length of data to play
 
+### RETURNS
 
-<h3 >SYNOPSIS</h3>
+-   stream, return the data to be played or nil for silence
 
+### EXAMPLE
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">stream = <span class="keyword">function</span> <span class="function">callback</span>(length)
-</span></code></pre>
+-   [source:examples/audio/audio.lua](/projects/luasdl2/repository/entry/examples/audio/audio.lua)
+-   [source:examples/audio/audio-processor.lua](/projects/luasdl2/repository/entry/examples/audio/audio-processor.lua)
 
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>length, the length of data to play</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>stream, return the data to be played or nil for silence</li>
-</ul>
-
-
-<h3 >EXAMPLE</h3>
-
-
-<ul>
-<li><a href="/projects/luasdl2/repository/entry/examples/audio/audio.lua" class="source">source:examples/audio/audio.lua</a></li>
-<li><a href="/projects/luasdl2/repository/entry/examples/audio/audio-processor.lua" class="source">source:examples/audio/audio-processor.lua</a></li>
-</ul>

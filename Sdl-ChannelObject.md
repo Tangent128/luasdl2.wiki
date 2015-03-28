@@ -1,44 +1,19 @@
+Channel
+=======
 
-<h1 >Channel</h1>
+The channel object. Every of these functions are thread safe.
+
+Methods
+-------
+
+| Method                              | Description                                   |
+|-------------------------------------|-----------------------------------------------|
+| [Channel:first](Sdl-ChannelFirst)   | Peek the first value                          |
+| [Channel:last](Sdl-ChannelLast)     | Peek the last value                           |
+| [Channel:push](Sdl-ChannelPush)     | Push a value                                  |
+| [Channel:supply](Sdl-ChannelSupply) | Supply a value and wait a thread to accept it |
+| [Channel:wait](Sdl-ChannelWait)     | Wait for a value to be supplied               |
+| [Channel:pop](Sdl-ChannelPop)       | Remove the head value                         |
+| [Channel:clear](Sdl-ChannelClear)   | Remove all values from the channel            |
 
 
-<p>The channel object. Every of these functions are thread safe.</p>
-
-
-<h2 >Methods</h2>
-
-
-<table>
-<tr>
-<th>Method </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-ChannelFirst" class="wiki-page">Channel:first</a> </td>
-<td> Peek the first value </td>
-</tr>
-<tr>
-<td> <a href="Sdl-ChannelLast" class="wiki-page">Channel:last</a> </td>
-<td> Peek the last value </td>
-</tr>
-<tr>
-<td> <a href="Sdl-ChannelPush" class="wiki-page">Channel:push</a> </td>
-<td> Push a value </td>
-</tr>
-<tr>
-<td> <a href="Sdl-ChannelSupply" class="wiki-page">Channel:supply</a> </td>
-<td> Supply a value and wait a thread to accept it </td>
-</tr>
-<tr>
-<td> <a href="Sdl-ChannelWait" class="wiki-page">Channel:wait</a> </td>
-<td> Wait for a value to be supplied </td>
-</tr>
-<tr>
-<td> <a href="Sdl-ChannelPop" class="wiki-page">Channel:pop</a> </td>
-<td> Remove the head value </td>
-</tr>
-<tr>
-<td> <a href="Sdl-ChannelClear" class="wiki-page">Channel:clear</a> </td>
-<td> Remove all values from the channel </td>
-</tr>
-</table>

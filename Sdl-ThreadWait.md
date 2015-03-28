@@ -1,22 +1,16 @@
+Thread:wait
+===========
 
-<h1 >Thread:wait</h1>
+Wait a thread to finish its execution.
 
+Method
+------
 
-<p>Wait a thread to finish its execution.</p>
+### SYNOPSIS
 
+    ret = function Thread:wait()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   ret, the thread return value
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret = <span class="keyword">function</span> Thread:<span class="function">wait</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, the thread return value</li>
-</ul>

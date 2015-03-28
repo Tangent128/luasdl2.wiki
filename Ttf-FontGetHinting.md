@@ -1,22 +1,16 @@
+Font:getHinting
+===============
 
-<h1 >Font:getHinting</h1>
+Get the current hinting.
 
+Method
+------
 
-<p>Get the current hinting.</p>
+### SYNOPSIS
 
+    hinting = function Font:getHinting()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   hinting, the hinting (see [ttf.fontHinting](Ttf-FontHinting))
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">hinting = <span class="keyword">function</span> Font:<span class="function">getHinting</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>hinting, the hinting (see <a href="Ttf-FontHinting" class="wiki-page">ttf.fontHinting</a>)</li>
-</ul>

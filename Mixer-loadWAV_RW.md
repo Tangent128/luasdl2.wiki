@@ -1,31 +1,21 @@
+mixer.loadWAV\_RW
+=================
 
-<h1 >mixer.loadWAV_RW</h1>
+Load a chunk from a RWops.
 
+Function
+--------
 
-<p>Load a chunk from a RWops.</p>
+### SYNOPSIS
 
+    chunk,err = function mixer.loadWAV_RW(rw)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   rw, the RWops (see RWops)
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   chunk, the chunk object or nil on failure (see [Chunk](Mixer-ChunkObject))
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">chunk,err = <span class="keyword">function</span> mixer.<span class="function">loadWAV_RW</span>(rw)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>rw, the RWops (see <a  class="wiki-page">RWops</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>chunk, the chunk object or nil on failure (see <a href="Mixer-ChunkObject" class="wiki-page">Chunk</a>)</li>
-<li>err, the error message</li>
-</ul>

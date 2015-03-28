@@ -1,31 +1,21 @@
+mixer.loadWAV
+=============
 
-<h1 >mixer.loadWAV</h1>
+Load a wav file as a chunk.
 
+Function
+--------
 
-<p>Load a wav file as a chunk.</p>
+### SYNOPSIS
 
+    chunk, err = function mixer.loadWAV(path)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   path, the path to the file
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   chunk, the chunk or nil on failure (see [Chunk](Mixer-ChunkObject))
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">chunk, err = <span class="keyword">function</span> mixer.<span class="function">loadWAV</span>(path)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>path, the path to the file</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>chunk, the chunk or nil on failure (see <a href="Mixer-ChunkObject" class="wiki-page">Chunk</a>)</li>
-<li>err, the error message</li>
-</ul>

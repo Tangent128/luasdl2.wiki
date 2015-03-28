@@ -1,29 +1,20 @@
+SDL.getDisplayBounds
+====================
 
-<h1 >SDL.getDisplayBounds</h1>
+Get the display bounds.
 
+Function
+--------
 
-<p>Get the display bounds.</p>
+### SYNOPSIS
 
+    rect = function SDL.getDisplayBounds(index)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   index, the display index
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   rect, the rectangle (see [Rect](Sdl-Rect))
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">rect = <span class="keyword">function</span> SDL.<span class="function">getDisplayBounds</span>(index)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>index, the display index</li>
-</ul>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>rect, the rectangle (see <a href="Sdl-Rect" class="wiki-page">Rect</a>)</li>
-</ul>

@@ -1,31 +1,21 @@
+SDL.glCreateContext
+===================
 
-<h1 >SDL.glCreateContext</h1>
+Create a GL context.
 
+Function
+--------
 
-<p>Create a GL context.</p>
+### SYNOPSIS
 
+    ctx, err = function SDL.glCreateContext(win)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   win, the window (see [Window](Sdl-WindowObject))
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ctx, the context object or nil on failure (see [Context](Sdl-ContextObject))
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ctx, err = <span class="keyword">function</span> SDL.<span class="function">glCreateContext</span>(win)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>win, the window (see <a href="Sdl-WindowObject" class="wiki-page">Window</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ctx, the context object or nil on failure (see <a href="Sdl-ContextObject" class="wiki-page">Context</a>)</li>
-<li>err, the error message</li>
-</ul>

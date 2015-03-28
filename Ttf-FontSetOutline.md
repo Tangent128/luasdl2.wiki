@@ -1,22 +1,16 @@
+Font:setOutline
+===============
 
-<h1 >Font:setOutline</h1>
+Set the outline size.
 
+Method
+------
 
-<p>Set the outline size.</p>
+### SYNOPSIS
 
+    function Font:setOutline(outline)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   outline, the outline size
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> Font:<span class="function">setOutline</span>(outline)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>outline, the outline size</li>
-</ul>

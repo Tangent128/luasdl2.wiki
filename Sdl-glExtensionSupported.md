@@ -1,30 +1,20 @@
+SDL.glExtensionSupported
+========================
 
-<h1 >SDL.glExtensionSupported</h1>
+Check if an extension is supported.
 
+Function
+--------
 
-<p>Check if an extension is supported.</p>
+### SYNOPSIS
 
+    ret = function SDL.glExtensionSupported(name)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   name, the extension name
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true if supported
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret = <span class="keyword">function</span> SDL.<span class="function">glExtensionSupported</span>(name)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>name, the extension name</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true if supported</li>
-</ul>

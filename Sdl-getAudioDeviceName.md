@@ -1,32 +1,22 @@
+SDL.getAudioDeviceName
+======================
 
-<h1 >SDL.getAudioDeviceName</h1>
+Get an audio device name.
 
+Function
+--------
 
-<p>Get an audio device name.</p>
+### SYNOPSIS
 
+    name, err = function SDL.getAudioDeviceName(index, capture)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   index, the device index
+-   capture, true if capture is needed
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   name, the audio device name or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">name, err = <span class="keyword">function</span> SDL.<span class="function">getAudioDeviceName</span>(index, capture)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>index, the device index</li>
-<li>capture, true if capture is needed</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>name, the audio device name or nil on failure</li>
-<li>err, the error message</li>
-</ul>

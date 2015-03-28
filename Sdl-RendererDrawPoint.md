@@ -1,31 +1,21 @@
+Renderer:drawPoint
+==================
 
-<h1 >Renderer:drawPoint</h1>
+Draw a point with the current color.
 
+Method
+------
 
-<p>Draw a point with the current color.</p>
+### SYNOPSIS
 
+    ret, err = function Renderer:drawPoint(point)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   point, the point (see [Point](Sdl-Point))
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or false
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> Renderer:<span class="function">drawPoint</span>(point)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>point, the point (see <a href="Sdl-Point" class="wiki-page">Point</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or false</li>
-<li>err, the error message</li>
-</ul>

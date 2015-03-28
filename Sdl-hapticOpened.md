@@ -1,30 +1,20 @@
+SDL.hapticOpened
+================
 
-<h1 >SDL.hapticOpened</h1>
+Check if a haptic device is opened.
 
+Function
+--------
 
-<p>Check if a haptic device is opened.</p>
+### SYNOPSIS
 
+    status = function SDL.hapticOpened(index)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   index, the device index
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   status, true or false
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">status = <span class="keyword">function</span> SDL.<span class="function">hapticOpened</span>(index)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>index, the device index</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>status, true or false</li>
-</ul>

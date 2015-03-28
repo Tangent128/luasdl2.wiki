@@ -1,47 +1,30 @@
+SDL.waitEvent
+=============
 
-<h1 >SDL.waitEvent</h1>
+Wait for an event with an optional timeout.
 
+Function
+--------
 
-<p>Wait for an event with an optional timeout.</p>
+### SYNOPSIS
 
+    function SDL.waitEvent([timeout])
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   timeout, the maximal number of milliseconds to wait
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   the event on success or nil (see [Event](Sdl-EventTable))
+-   the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">waitEvent</span>([timeout])
-</span></code></pre>
+### EXAMPLES
 
-<h3 >ARGUMENTS</h3>
+**Wait for an event with a timeout of 1 second.**
 
+    local e = SDL.waitEvent(1000)
 
-<ul>
-<li>timeout, the maximal number of milliseconds to wait</li>
-</ul>
+**Wait for an event indefinitely.**
 
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>the event on success or nil (see <a href="Sdl-EventTable" class="wiki-page">Event</a>)</li>
-<li>the error message</li>
-</ul>
-
-
-<h3 >EXAMPLES</h3>
-
-
-<p><strong>Wait for an event with a timeout of 1 second.</strong></p>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">e</span> = SDL.waitEvent(<span class="integer">1000</span>)
-</span></code></pre>
-
-<p><strong>Wait for an event indefinitely.</strong></p>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">e</span> = SDL.waitEvent()
-</span></code></pre>
+    local e = SDL.waitEvent()

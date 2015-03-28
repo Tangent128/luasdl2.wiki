@@ -1,31 +1,21 @@
+SDL.setRelativeMouseMode
+========================
 
-<h1 >SDL.setRelativeMouseMode</h1>
+Use this function to set the relative mouse mode.
 
+Function
+--------
 
-<p>Use this function to set the relative mouse mode.</p>
+### SYNOPSIS
 
+    function SDL.setRelativeMouseMode(mode)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   mode, true to enable
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   true on success or nil
+-   the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">setRelativeMouseMode</span>(mode)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>mode, true to enable</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>true on success or nil</li>
-<li>the error message</li>
-</ul>

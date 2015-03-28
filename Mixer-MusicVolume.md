@@ -1,30 +1,20 @@
+Music:volume
+============
 
-<h1 >Music:volume</h1>
+Set the music volume.
 
+Method
+------
 
-<p>Set the music volume.</p>
+### SYNOPSIS
 
+    vol = function Music:volume(vol)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   vol, the volume
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   vol, the current volume
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">vol = <span class="keyword">function</span> Music:<span class="function">volume</span>(vol)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>vol, the volume</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>vol, the current volume</li>
-</ul>

@@ -1,14 +1,10 @@
+Implementation notes
+====================
 
-<h1 >Implementation notes</h1>
+Lua-SDL2 is implemented in pure C without any Lua code. It should runs on major platforms that supports at least ANSI C and some addons.
 
+Lua-SDL2 has been tested on the following platforms:
 
-<p>Lua-SDL2 is implemented in pure C without any Lua code. It should runs on major platforms that supports at least ANSI C and some addons.</p>
+-   Windows 7 64bits
+-   FreeBSD 10.0-RELEASE
 
-
-<p>Lua-SDL2 has been tested on the following platforms:</p>
-
-
-<ul>
-<li>Windows 7 64bits</li>
-<li>FreeBSD 10.0-RELEASE</li>
-</ul>

@@ -1,46 +1,40 @@
+SDL.keymod
+==========
 
-<h1 >SDL.keymod</h1>
+Keyboard modifiers.
 
+Enum
+----
 
-<p>Keyboard modifiers.</p>
+### SYNOPSIS
 
+    SDL.keymod = {
+        None,
+        LeftShift,
+        RightShift,
+        LeftControl,
+        RightControl,
+        LeftAlt,
+        RightAlt,
+        LGUI,
+        RGUI,
+        Num,
+        Caps,
+        Mode,
+    }
 
-<h2 >Enum</h2>
+### VALUES
 
+-   **None**, KMOD\_NONE
+-   **LeftShift**, KMOD\_LSHIFT
+-   **RightShift**, KMOD\_RSHIFT
+-   **LeftControl**, KMOD\_LCTRL
+-   **RightControl**, KMOD\_RCTRL
+-   **LeftAlt**, KMOD\_LALT
+-   **RightAlt**, KMOD\_RALT
+-   **LGUI**, KMOD\_LGUI
+-   **RGUI**, KMOD\_RGUI
+-   **Num**, KMOD\_NUM
+-   **Caps**, KMOD\_CAPS
+-   **Mode**, KMOD\_MODE
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">SDL.keymod = <span class="map"><span class="delimiter">{</span>
-    None,
-    LeftShift,
-    RightShift,
-    LeftControl,
-    RightControl,
-    LeftAlt,
-    RightAlt,
-    LGUI,
-    RGUI,
-    Num,
-    Caps,
-    Mode,
-<span class="delimiter">}</span></span>
-</span></code></pre>
-
-<h3 >VALUES</h3>
-
-
-<ul>
-<li><strong>None</strong>, KMOD_NONE</li>
-<li><strong>LeftShift</strong>, KMOD_LSHIFT</li>
-<li><strong>RightShift</strong>, KMOD_RSHIFT</li>
-<li><strong>LeftControl</strong>, KMOD_LCTRL</li>
-<li><strong>RightControl</strong>, KMOD_RCTRL</li>
-<li><strong>LeftAlt</strong>, KMOD_LALT</li>
-<li><strong>RightAlt</strong>, KMOD_RALT</li>
-<li><strong>LGUI</strong>, KMOD_LGUI</li>
-<li><strong>RGUI</strong>, KMOD_RGUI</li>
-<li><strong>Num</strong>, KMOD_NUM</li>
-<li><strong>Caps</strong>, KMOD_CAPS</li>
-<li><strong>Mode</strong>, KMOD_MODE</li>
-</ul>

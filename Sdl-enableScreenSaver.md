@@ -1,15 +1,11 @@
+SDL.enableScreenSaver
+=====================
 
-<h1 >SDL.enableScreenSaver</h1>
+Enable the screen saver.
 
+Function
+--------
 
-<p>Enable the screen saver.</p>
+### SYNOPSIS
 
-
-<h2 >Function</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">enableScreenSaver</span>()
-</span></code></pre>
+    function SDL.enableScreenSaver()

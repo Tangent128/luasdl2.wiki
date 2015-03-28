@@ -1,30 +1,20 @@
+SDL.getKeyName
+==============
 
-<h1 >SDL.getKeyName</h1>
+Get the key name.
 
+Function
+--------
 
-<p>Get the key name.</p>
+### SYNOPSIS
 
+    name = function SDL.getKeyName(key)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   key, the key (see [SDL.key](Sdl-Key))
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   name, the name or an empty string
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">name = <span class="keyword">function</span> SDL.<span class="function">getKeyName</span>(key)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>key, the key (see <a href="Sdl-Key" class="wiki-page">SDL.key</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>name, the name or an empty string</li>
-</ul>

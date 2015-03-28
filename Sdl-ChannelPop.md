@@ -1,15 +1,11 @@
+Channel:pop
+===========
 
-<h1 >Channel:pop</h1>
+Pop the first value.
 
+Method
+------
 
-<p>Pop the first value.</p>
+### SYNOPSIS
 
-
-<h2 >Method</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> Channel:<span class="function">pop</span>()
-</span></code></pre>
+    function Channel:pop()

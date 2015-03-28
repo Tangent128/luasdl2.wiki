@@ -1,32 +1,22 @@
+Haptic:updateEffect
+===================
 
-<h1 >Haptic:updateEffect</h1>
+Update an existing effect.
 
+Method
+------
 
-<p>Update an existing effect.</p>
+### SYNOPSIS
 
+    ret, err = function Haptic:updateEffect(id, e)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   id, the effect id to change
+-   e, the effect (see [HapticEffect](Sdl-HapticEffect))
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> Haptic:<span class="function">updateEffect</span>(id, e)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>id, the effect id to change</li>
-<li>e, the effect (see <a href="Sdl-HapticEffect" class="wiki-page">HapticEffect</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or nil on failure</li>
-<li>err, the error message</li>
-</ul>

@@ -1,32 +1,22 @@
+Font:sizeText
+=============
 
-<h1 >Font:sizeText</h1>
+Compute the text size.
 
+Method
+------
 
-<p>Compute the text size.</p>
+### SYNOPSIS
 
+    w, h, err = function Font:sizeText(text)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   text, the ascii text
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   w, the width or nil on failure
+-   h, the height or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">w, h, err = <span class="keyword">function</span> Font:<span class="function">sizeText</span>(text)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>text, the ascii text</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>w, the width or nil on failure</li>
-<li>h, the height or nil on failure</li>
-<li>err, the error message</li>
-</ul>

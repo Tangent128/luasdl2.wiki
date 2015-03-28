@@ -1,47 +1,30 @@
+SDL.filterEvents
+================
 
-<h1 >SDL.filterEvents</h1>
+Filter all events in the queue.
 
+Function
+--------
 
-<p>Filter all events in the queue.</p>
+### SYNOPSIS
 
+    function SDL.filterEvents(fn)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   fn, the filter function
 
-<h3 >SYNOPSIS</h3>
+### REMARKS
 
+The function must have the following signature:
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">filterEvents</span>(fn)
-</span></code></pre>
+    keep = function (event)
 
-<h3 >ARGUMENTS</h3>
+Where arguments are:
 
+-   event, the event (see [Event](Sdl-EventTable))
 
-<ul>
-<li>fn, the filter function</li>
-</ul>
+And return values are:
 
+-   keep, true to keep in the queue
 
-<h3 >REMARKS</h3>
-
-
-<p>The function must have the following signature:</p>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">keep = <span class="keyword">function</span> (event)
-</span></code></pre>
-
-<p>Where arguments are:</p>
-
-
-<ul>
-<li>event, the event (see <a href="Sdl-EventTable" class="wiki-page">Event</a>)</li>
-</ul>
-
-
-<p>And return values are:</p>
-
-
-<ul>
-<li>keep, true to keep in the queue</li>
-</ul>

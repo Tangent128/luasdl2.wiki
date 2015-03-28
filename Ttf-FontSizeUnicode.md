@@ -1,43 +1,29 @@
+Font:sizeUnicode
+================
 
-<h1 >Font:sizeUnicode</h1>
+Compute the text size.
 
+Method
+------
 
-<p>Compute the text size.</p>
+### SYNOPSIS
 
+    w, h, err = function Font:sizeText(seq)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   seq, a sequence table of all unicode characters
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   w, the width or nil on failure
+-   h, the height or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">w, h, err = <span class="keyword">function</span> Font:<span class="function">sizeText</span>(seq)
-</span></code></pre>
+### EXAMPLE
 
-<h3 >ARGUMENTS</h3>
+    -- "Gérard" 
+    local s = { 'G', 233, 'r', 'a', 'r', 'd' }
 
-
-<ul>
-<li>seq, a sequence table of all unicode characters</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>w, the width or nil on failure</li>
-<li>h, the height or nil on failure</li>
-<li>err, the error message</li>
-</ul>
-
-
-<h3 >EXAMPLE</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="comment">-- &quot;Gérard&quot; </span>
-<span class="keyword">local</span> <span class="local-variable">s</span> = <span class="map"><span class="delimiter">{</span> <span class="string"><span class="delimiter">'</span><span class="content">G</span><span class="delimiter">'</span></span>, <span class="integer">233</span>, <span class="string"><span class="delimiter">'</span><span class="content">r</span><span class="delimiter">'</span></span>, <span class="string"><span class="delimiter">'</span><span class="content">a</span><span class="delimiter">'</span></span>, <span class="string"><span class="delimiter">'</span><span class="content">r</span><span class="delimiter">'</span></span>, <span class="string"><span class="delimiter">'</span><span class="content">d</span><span class="delimiter">'</span></span> <span class="delimiter">}</span></span>
-
-<span class="comment">-- f is a font loaded with ttf.openFont</span>
-<span class="keyword">local</span> <span class="local-variable">w</span>, <span class="local-variable">h</span> = f:sizeUnicode(s)
-</span></code></pre>
+    -- f is a font loaded with ttf.openFont
+    local w, h = f:sizeUnicode(s)

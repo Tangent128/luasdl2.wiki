@@ -1,15 +1,11 @@
+Window:hide
+===========
 
-<h1 >Window:hide</h1>
+Use this function to hide a window.
 
+Method
+------
 
-<p>Use this function to hide a window.</p>
+### SYNOPSIS
 
-
-<h2 >Method</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> Window:<span class="function">hide</span>()
-</span></code></pre>
+    function Window:hide()

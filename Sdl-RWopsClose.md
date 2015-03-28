@@ -1,23 +1,17 @@
+RW:close
+========
 
-<h1 >RW:close</h1>
+Close the stream.
 
+Method
+------
 
-<p>Close the stream.</p>
+### SYNOPSIS
 
+    function RW:close()
 
-<h2 >Method</h2>
+### RETURNS
 
+1.  true on success or false
+2.  the error message
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> RW:<span class="function">close</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ol>
-<li>true on success or false</li>
-<li>the error message</li>
-</ol>

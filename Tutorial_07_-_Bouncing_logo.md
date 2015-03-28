@@ -1,105 +1,97 @@
+Tutorial 07 - Bouncing logo
+===========================
 
-<h1 >Tutorial 07 - Bouncing logo</h1>
+-   Tutorial 07 - Bouncing logo
+    -   Preparing variables
+    -   Getting the logo size
+    -   Main loop
+    -   Expected output
+    -   Full example
 
+The final tutorial expects you to have ran the previous tutorials. In this example, we will just bounce the Lua-SDL2 logo to the window borders.
 
-<ul class="toc right"><li><a >Tutorial 07 - Bouncing logo</a><ul><li><a >Preparing variables</a></li><li><a >Getting the logo size</a></li><li><a >Main loop</a></li><li><a >Expected output</a></li><li><a >Full example</a></li></ul></li></ul>
+Preparing variables
+-------------------
 
+    local running   = true
+    local graphics  = { }
+    local pos       = { }
+    local dir       = { 1, 1 }
+    local width     = 640
+    local height    = 480
 
-<p>The final tutorial expects you to have ran the previous tutorials. In this example, we will just bounce the Lua-SDL2 logo to the window borders.</p>
+-   The width, height will be the window size and used to compute the borders boundary,
+-   The pos table will be used to determine the Lua-SDL2 logo position,
+-   The dir table is the increase position factor
 
+Getting the logo size
+---------------------
 
-<h2 >Preparing variables</h2>
+Now we need to query the logo size to determine the initial position
 
+    local img, ret = image.load("Lua-SDL2.png")
+    if not img then
+    error(err)
+    end
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">running</span>   = <span class="predefined-constant">true</span>
-<span class="keyword">local</span> <span class="local-variable">graphics</span>  = <span class="map"><span class="delimiter">{</span> <span class="delimiter">}</span></span>
-<span class="keyword">local</span> <span class="local-variable">pos</span>       = <span class="map"><span class="delimiter">{</span> <span class="delimiter">}</span></span>
-<span class="keyword">local</span> <span class="local-variable">dir</span>       = <span class="map"><span class="delimiter">{</span> <span class="integer">1</span>, <span class="integer">1</span> <span class="delimiter">}</span></span>
-<span class="keyword">local</span> <span class="local-variable">width</span>     = <span class="integer">640</span>
-<span class="keyword">local</span> <span class="local-variable">height</span>    = <span class="integer">480</span>
-</span></code></pre>
+    local logo, err = rdr:createTextureFromSurface(img)
+    if not logo then
+    error(err)
+    end
 
-<ul>
-<li>The width, height will be the window size and used to compute the borders boundary,</li>
-<li>The pos table will be used to determine the Lua-SDL2 logo position,</li>
-<li>The dir table is the increase position factor</li>
-</ul>
+    -- Store in global graphics
+    graphics.win    = win
+    graphics.rdr    = rdr
+    graphics.logo   = logo
 
+    -- Get the size of the logo
+    local f, a, w, h = logo:query()
 
-<h2 >Getting the logo size</h2>
+    pos.x = width / 2 - w / 2
+    pos.y = height / 2 - h / 2
+    pos.w = 256
+    pos.h = 256
 
+Main loop
+---------
 
-<p>Now we need to query the logo size to determine the initial position</p>
+In the main loop, we just increase the position and test if it goes to a border boundary, in that case we toggle the direction factor.
 
+    while running do
+    for e in SDL.pollEvent() do
+    if e.type == SDL.event.Quit then
+                            running = false
+    end
+    end
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">img</span>, <span class="local-variable">ret</span> = image.<span class="predefined">load</span>(<span class="string"><span class="delimiter">&quot;</span><span class="content">Lua-SDL2.png</span><span class="delimiter">&quot;</span></span>)
-<span class="keyword">if</span> <span class="keyword">not</span> img <span class="keyword">then</span>
-<span class="predefined">error</span>(err)
-<span class="keyword">end</span>
+            graphics.rdr:clear()
+            graphics.rdr:copy(graphics.logo, nil, pos)
+            graphics.rdr:present()
 
-<span class="keyword">local</span> <span class="local-variable">logo</span>, <span class="local-variable">err</span> = rdr:createTextureFromSurface(img)
-<span class="keyword">if</span> <span class="keyword">not</span> logo <span class="keyword">then</span>
-<span class="predefined">error</span>(err)
-<span class="keyword">end</span>
+            pos.x = pos.x + dir[1]
+            pos.y = pos.y + dir[2]
 
-<span class="comment">-- Store in global graphics</span>
-graphics.win    = win
-graphics.rdr    = rdr
-graphics.logo   = logo
+    if dir[1] > 0 and pos.x > width - 256 then
+                    dir[1] = -1
+    elseif dir[1] < 0 and pos.x <= 0 then
+                    dir[1] = 1
+    end
 
-<span class="comment">-- Get the size of the logo</span>
-<span class="keyword">local</span> <span class="local-variable">f</span>, <span class="local-variable">a</span>, <span class="local-variable">w</span>, <span class="local-variable">h</span> = logo:query()
+    if dir[2] > 0 and pos.y > height - 256 then
+                    dir[2] = -1
+    elseif dir[2] < 0 and pos.y <= 0 then
+                    dir[2] = 1
+    end
 
-pos.x = width / <span class="integer">2</span> - w / <span class="integer">2</span>
-pos.y = height / <span class="integer">2</span> - h / <span class="integer">2</span>
-pos.w = <span class="integer">256</span>
-pos.h = <span class="integer">256</span>
+            SDL.delay(20)
+    end
 
-</span></code></pre>
+Expected output
+---------------
 
-<h2 >Main loop</h2>
+![](screenshot-07.png)
 
+Full example
+------------
 
-<p>In the main loop, we just increase the position and test if it goes to a border boundary, in that case we toggle the direction factor.</p>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">while</span> running <span class="keyword">do</span>
-<span class="keyword">for</span> e <span class="keyword">in</span> SDL.pollEvent() <span class="keyword">do</span>
-<span class="keyword">if</span> e.<span class="predefined">type</span> == SDL.event.Quit <span class="keyword">then</span>
-                        running = <span class="predefined-constant">false</span>
-<span class="keyword">end</span>
-<span class="keyword">end</span>
-
-        graphics.rdr:clear()
-        graphics.rdr:copy(graphics.logo, <span class="predefined-constant">nil</span>, pos)
-        graphics.rdr:present()
-
-        pos.x = pos.x + dir[<span class="integer">1</span>]
-        pos.y = pos.y + dir[<span class="integer">2</span>]
-
-<span class="keyword">if</span> dir[<span class="integer">1</span>] &gt; <span class="integer">0</span> <span class="keyword">and</span> pos.x &gt; width - <span class="integer">256</span> <span class="keyword">then</span>
-                dir[<span class="integer">1</span>] = <span class="integer">-1</span>
-<span class="keyword">elseif</span> dir[<span class="integer">1</span>] &lt; <span class="integer">0</span> <span class="keyword">and</span> pos.x &lt;= <span class="integer">0</span> <span class="keyword">then</span>
-                dir[<span class="integer">1</span>] = <span class="integer">1</span>
-<span class="keyword">end</span>
-
-<span class="keyword">if</span> dir[<span class="integer">2</span>] &gt; <span class="integer">0</span> <span class="keyword">and</span> pos.y &gt; height - <span class="integer">256</span> <span class="keyword">then</span>
-                dir[<span class="integer">2</span>] = <span class="integer">-1</span>
-<span class="keyword">elseif</span> dir[<span class="integer">2</span>] &lt; <span class="integer">0</span> <span class="keyword">and</span> pos.y &lt;= <span class="integer">0</span> <span class="keyword">then</span>
-                dir[<span class="integer">2</span>] = <span class="integer">1</span>
-<span class="keyword">end</span>
-
-        SDL.delay(<span class="integer">20</span>)
-<span class="keyword">end</span>
-</span></code></pre>
-
-<h2 >Expected output</h2>
-
-
-<p><img src="screenshot-07.png" alt="" /></p>
-
-
-<h2 >Full example</h2>
-
-
-<p>Download <a href="07-bouncing.tgz" class="attachment">07-bouncing.tgz</a></p>
+Download [07-bouncing.tgz](07-bouncing.tgz)

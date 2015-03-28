@@ -1,30 +1,20 @@
+mixer.paused
+============
 
-<h1 >mixer.paused</h1>
+Check how many channels are paused.
 
+Function
+--------
 
-<p>Check how many channels are paused.</p>
+### SYNOPSIS
 
+    ret = function mixer.paused(channel)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   channel, (optional) the channel, default: -1
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, the status, -1, 0 or 1
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret = <span class="keyword">function</span> mixer.<span class="function">paused</span>(channel)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>channel, (optional) the channel, default: -1</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, the status, -1, 0 or 1</li>
-</ul>

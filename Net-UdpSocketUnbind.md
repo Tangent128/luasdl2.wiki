@@ -1,22 +1,16 @@
+UdpSocket:unbind
+================
 
-<h1 >UdpSocket:unbind</h1>
+Unbind the socket.
 
+Method
+------
 
-<p>Unbind the socket.</p>
+### SYNOPSIS
 
+    function UdpSocket:unbind(channel)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   channel, the channel number
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> UdpSocket:<span class="function">unbind</span>(channel)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>channel, the channel number</li>
-</ul>

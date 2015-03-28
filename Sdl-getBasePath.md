@@ -1,26 +1,19 @@
+SDL.getBasePath
+===============
 
-<h1 >SDL.getBasePath</h1>
+**Available since [2.0.3-2](Version-2-0-3-2)**
 
+Use this function to get the directory where the application was run from. This is where the application data directory is.
 
-<p><strong>Available since <a href="Version-2-0-3-2" class="wiki-page">2.0.3-2</a></strong></p>
+Function
+--------
 
+### SYNOPSIS
 
-<p>Use this function to get the directory where the application was run from. This is where the application data directory is.</p>
+    path, err = function SDL.getBasePath()
 
+### RETURNS
 
-<h2 >Function</h2>
+-   path, the directory or nil on failure
+-   err, the error message
 
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="lua syntaxhl"><span class="CodeRay">path, err = <span class="keyword">function</span> SDL.<span class="function">getBasePath</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>path, the directory or nil on failure</li>
-<li>err, the error message</li>
-</ul>

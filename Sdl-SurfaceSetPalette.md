@@ -1,31 +1,21 @@
+Surface:setPalette
+==================
 
-<h1 >Surface:setPalette</h1>
+Set the palette for the surface.
 
+Method
+------
 
-<p>Set the palette for the surface.</p>
+### SYNOPSIS
 
+    ret, err = function Surface:setPalette(colors)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   colors, a sequence of colors (see [Colors](Sdl-Colors))
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or false
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> Surface:<span class="function">setPalette</span>(colors)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>colors, a sequence of colors (see <a href="Sdl-Colors" class="wiki-page">Colors</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or false</li>
-<li>err, the error message</li>
-</ul>

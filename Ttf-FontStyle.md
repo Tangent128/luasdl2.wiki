@@ -1,30 +1,24 @@
+ttf.fontStyle
+=============
 
-<h1 >ttf.fontStyle</h1>
+The font style.
 
+Enum
+----
 
-<p>The font style.</p>
+### SYNOPSIS
 
+    ttf.fontStyle = {
+        Bold,
+        Italic,
+        Underline,
+        StrikeThrough
+    }
 
-<h2 >Enum</h2>
+### VALUES
 
+-   **Bold**, TTF\_STYLE\_BOLD
+-   **Italic**, TTF\_STYLE\_ITALIC
+-   **Underline**, TTF\_STYLE\_UNDERLINE
+-   **StrikeThrough**, TTF\_STYLE\_STRIKETHROUGH
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ttf.fontStyle = <span class="map"><span class="delimiter">{</span>
-    Bold,
-    Italic,
-    Underline,
-    StrikeThrough
-<span class="delimiter">}</span></span>
-</span></code></pre>
-
-<h3 >VALUES</h3>
-
-
-<ul>
-<li><strong>Bold</strong>, TTF_STYLE_BOLD</li>
-<li><strong>Italic</strong>, TTF_STYLE_ITALIC</li>
-<li><strong>Underline</strong>, TTF_STYLE_UNDERLINE</li>
-<li><strong>StrikeThrough</strong>, TTF_STYLE_STRIKETHROUGH</li>
-</ul>

@@ -1,31 +1,21 @@
+TcpSocket:send
+==============
 
-<h1 >TcpSocket:send</h1>
+Send some data.
 
+Method
+------
 
-<p>Send some data.</p>
+### SYNOPSIS
 
+    sent, err = function TcpSocket:send(data)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   data, the data to send
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   sent, the number of bytes sent or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">sent, err = <span class="keyword">function</span> TcpSocket:<span class="function">send</span>(data)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>data, the data to send</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>sent, the number of bytes sent or nil on failure</li>
-<li>err, the error message</li>
-</ul>

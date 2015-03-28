@@ -1,32 +1,22 @@
+SDL.glSetAttribute
+==================
 
-<h1 >SDL.glSetAttribute</h1>
+Set a GL attribute
 
+Function
+--------
 
-<p>Set a GL attribute</p>
+### SYNOPSIS
 
+    ret, err = function SDL.glSetAttribute(id, value)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   id, the attribute
+-   value, the value
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> SDL.<span class="function">glSetAttribute</span>(id, value)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>id, the attribute</li>
-<li>value, the value</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or nil on failure</li>
-<li>err, the error message</li>
-</ul>

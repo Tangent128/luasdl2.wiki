@@ -1,22 +1,16 @@
+SDL.getMouseFocus
+=================
 
-<h1 >SDL.getMouseFocus</h1>
+Use this function to get the window which currently has mouse focus.
 
+Function
+--------
 
-<p>Use this function to get the window which currently has mouse focus.</p>
+### SYNOPSIS
 
+    function SDL.getMouseFocus()
 
-<h2 >Function</h2>
+### RETURNS
 
+-   the window object (see [Window](Sdl-WindowObject))
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">getMouseFocus</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>the window object (see <a href="Sdl-WindowObject" class="wiki-page">Window</a>)</li>
-</ul>

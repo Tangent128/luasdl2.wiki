@@ -1,19 +1,13 @@
+Lua-SDL2 2.0.3-2 (October 08, 2014)
+===================================
 
-<h1 >Lua-SDL2 2.0.3-2 (October 08, 2014)</h1>
+-   Add two functions from file system category:
+    -   [SDL.getBasePath](Sdl-getBasePath)
+    -   [SDL.getPrefPath](Sdl-getPrefPath)
 
+<!-- -->
 
-<ul>
-<li>Add two functions from file system category:
+-   Fix various bugs
+-   Add support for MinGW w64
+-   Removed .exe installer
 
-<ul>
-<li><a href="Sdl-getBasePath" class="wiki-page">SDL.getBasePath</a></li>
-<li><a href="Sdl-getPrefPath" class="wiki-page">SDL.getPrefPath</a></li>
-</ul></li>
-</ul>
-
-
-<ul>
-<li>Fix various bugs</li>
-<li>Add support for MinGW w64</li>
-<li>Removed .exe installer</li>
-</ul>

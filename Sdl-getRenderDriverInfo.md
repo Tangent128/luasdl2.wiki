@@ -1,31 +1,21 @@
+SDL.getRenderDriverInfo
+=======================
 
-<h1 >SDL.getRenderDriverInfo</h1>
+Get the rendering driver info.
 
+Function
+--------
 
-<p>Get the rendering driver info.</p>
+### SYNOPSIS
 
+    info, err = function SDL.getRenderDriverInfo(index)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   index, the index
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   info, the information or nil on failure (see [RendererInfo](Sdl-RendererInfo))
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">info, err = <span class="keyword">function</span> SDL.<span class="function">getRenderDriverInfo</span>(index)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>index, the index</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>info, the information or nil on failure (see <a href="Sdl-RendererInfo" class="wiki-page">RendererInfo</a>)</li>
-<li>err, the error message</li>
-</ul>

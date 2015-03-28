@@ -1,15 +1,11 @@
+Music:resume
+============
 
-<h1 >Music:resume</h1>
+Resume a paused music.
 
+Method
+------
 
-<p>Resume a paused music.</p>
+### SYNOPSIS
 
-
-<h2 >Method</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> Music:<span class="function">resume</span>()
-</span></code></pre>
+    function Music:resume()

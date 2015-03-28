@@ -1,19 +1,16 @@
+SDL.getPerformanceCounter
+=========================
 
-<h1 >SDL.getPerformanceCounter</h1>
+Get the performance counter.
 
+Function
+--------
 
-<p>Get the performance counter.</p>
+### SYNOPSIS
 
+    counter = function SDL.getPerformanceCounter()
 
-<h2 >Function</h2>
+h3. RETURNS
 
+-   counter, the performance counter
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">counter = <span class="keyword">function</span> SDL.<span class="function">getPerformanceCounter</span>()
-</span></code></pre><br />h3. RETURNS
-
-<ul>
-<li>counter, the performance counter</li>
-</ul>

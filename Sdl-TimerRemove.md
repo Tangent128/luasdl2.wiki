@@ -1,22 +1,16 @@
+Timer:remove
+============
 
-<h1 >Timer:remove</h1>
+Remove the timer.
 
+Method
+------
 
-<p>Remove the timer.</p>
+### SYNOPSIS
 
+    ret = function Timer:remove()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   ret, true if the timer has been removed
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret = <span class="keyword">function</span> Timer:<span class="function">remove</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true if the timer has been removed</li>
-</ul>

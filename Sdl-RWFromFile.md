@@ -1,32 +1,22 @@
+SDL.RWFromFile
+==============
 
-<h1 >SDL.RWFromFile</h1>
+Create a [RWops](Sdl-RWOpsObject) object from a file.
 
+Function
+--------
 
-<p>Create a <a href="Sdl-RWOpsObject" class="wiki-page">RWops</a> object from a file.</p>
+### SYNOPSIS
 
+    function SDL.RWFromFile(path, mode)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   path, the path to the file
+-   mode, the mode
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+1.  the [RWops](Sdl-RWOpsObject) object or nil
+2.  the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">RWFromFile</span>(path, mode)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>path, the path to the file</li>
-<li>mode, the mode</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ol>
-<li>the <a href="Sdl-RWOpsObject" class="wiki-page">RWops</a> object or nil</li>
-<li>the error message</li>
-</ol>

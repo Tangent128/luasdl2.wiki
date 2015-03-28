@@ -1,25 +1,18 @@
+SDL.getPerformanceFrequency
+===========================
 
-<h1 >SDL.getPerformanceFrequency</h1>
+Get the performance frequency.
 
+Function
+--------
 
-<p>Get the performance frequency.</p>
+### SYNOPSIS
 
+    frequency = function SDL.getPerformanceFrequency()
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+### RETURNS
 
-<h3 >SYNOPSIS</h3>
+-   frequency, the frequency
 
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">frequency = <span class="keyword">function</span> SDL.<span class="function">getPerformanceFrequency</span>()
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>frequency, the frequency</li>
-</ul>

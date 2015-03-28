@@ -1,21 +1,15 @@
+Color (hexadecimal)
+===================
 
-<h1 >Color (hexadecimal)</h1>
+Color definition as an hexadecimal number.
 
+Type
+----
 
-<p>Color definition as an hexadecimal number.</p>
+### SYNOPSIS
 
+    local c = 0xAABBCC
 
-<h2 >Type</h2>
+### EXAMPLE
 
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">c</span> = <span class="integer">0xAABBCC</span>
-</span></code></pre>
-
-<h3 >EXAMPLE</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">c</span> = <span class="integer">0xef1cb3</span>
-</span></code></pre>
+    local c = 0xef1cb3

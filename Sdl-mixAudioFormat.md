@@ -1,33 +1,23 @@
+SDL.mixAudioFormat
+==================
 
-<h1 >SDL.mixAudioFormat</h1>
+Mix some audio with a format.
 
+Function
+--------
 
-<p>Mix some audio with a format.</p>
+### SYNOPSIS
 
+    data, err = function SDL.mixAudioFormat(data, format, volume)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   data, the audio data
+-   format, the format (see [SDL.audioFormat](Sdl-AudioFormat))
+-   volume, (optional) the volume
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   data, the mixed data or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">data, err = <span class="keyword">function</span> SDL.<span class="function">mixAudioFormat</span>(data, format, volume)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>data, the audio data</li>
-<li>format, the format (see <a href="Sdl-AudioFormat" class="wiki-page">SDL.audioFormat</a>)</li>
-<li>volume, (optional) the volume</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>data, the mixed data or nil on failure</li>
-<li>err, the error message</li>
-</ul>

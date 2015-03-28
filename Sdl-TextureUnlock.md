@@ -1,15 +1,11 @@
+Texture:unlock
+==============
 
-<h1 >Texture:unlock</h1>
+Unlock the texture.
 
+Method
+------
 
-<p>Unlock the texture.</p>
+### SYNOPSIS
 
-
-<h2 >Method</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> Texture:<span class="function">unlock</span>()
-</span></code></pre>
+    function Texture:unlock()

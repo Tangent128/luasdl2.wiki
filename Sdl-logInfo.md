@@ -1,23 +1,17 @@
+SDL.logInfo
+===========
 
-<h1 >SDL.logInfo</h1>
+Use this function to log a message with info priority.
 
+Function
+--------
 
-<p>Use this function to log a message with info priority.</p>
+### SYNOPSIS
 
+    function SDL.logInfo(category, msg)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   category, the category (see [SDL.logCategory](Sdl-LogCategory))
+-   msg, the message
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">logInfo</span>(category, msg)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>category, the category (see <a href="Sdl-LogCategory" class="wiki-page">SDL.logCategory</a>)</li>
-<li>msg, the message</li>
-</ul>

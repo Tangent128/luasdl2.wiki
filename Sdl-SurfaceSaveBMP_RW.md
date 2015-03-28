@@ -1,31 +1,21 @@
+Surface:saveBMP\_RW
+===================
 
-<h1 >Surface:saveBMP_RW</h1>
+Save the surface as BMP to a RWops.
 
+Method
+------
 
-<p>Save the surface as BMP to a RWops.</p>
+### SYNOPSIS
 
+    ret, err = function Surface:saveBMP_RW(rwops)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   rwops, the rwops (see RWops)
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or false
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> Surface:<span class="function">saveBMP_RW</span>(rwops)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>rwops, the rwops (see <a  class="wiki-page new">RWops</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or false</li>
-<li>err, the error message</li>
-</ul>

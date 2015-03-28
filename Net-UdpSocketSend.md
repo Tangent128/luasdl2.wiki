@@ -1,65 +1,44 @@
+UdpSocket:send
+==============
 
-<h1 >UdpSocket:send</h1>
+Send some data using a channel.
 
+Method
+------
 
-<p>Send some data using a channel.</p>
+### SYNOPSIS
 
+    n, err = function UdpSocket:send(data, channel)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   data, the data to send
+-   channel, the channel number
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   n, the number of destinations sent or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">n, err = <span class="keyword">function</span> UdpSocket:<span class="function">send</span>(data, channel)
-</span></code></pre>
+UdpSocket:send
+==============
 
-<h3 >ARGUMENTS</h3>
+Send some data using an address.
 
+Method
+------
 
-<ul>
-<li>data, the data to send</li>
-<li>channel, the channel number</li>
-</ul>
+### SYNOPSIS
 
+    n, err = function UdpSocket:send(data, address)
 
-<h3 >RETURNS</h3>
+### ARGUMENTS
 
+-   data, the data to send
+-   address, the address (see [IpAddress](Net-IpAddress))
 
-<ul>
-<li>n, the number of destinations sent or nil on failure</li>
-<li>err, the error message</li>
-</ul>
+### RETURNS
 
+-   n, the number of destinations sent or nil on failure
+-   err, the error message
 
-<h1 >UdpSocket:send</h1>
-
-
-<p>Send some data using an address.</p>
-
-
-<h2 >Method</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">n, err = <span class="keyword">function</span> UdpSocket:<span class="function">send</span>(data, address)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>data, the data to send</li>
-<li>address, the address (see <a href="Net-IpAddress" class="wiki-page">IpAddress</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>n, the number of destinations sent or nil on failure</li>
-<li>err, the error message</li>
-</ul>

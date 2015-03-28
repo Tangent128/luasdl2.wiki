@@ -1,36 +1,26 @@
+Window:getFlags
+===============
 
-<h1 >Window:getFlags</h1>
+Use this function to get the window flags.
 
+Method
+------
 
-<p>Use this function to get the window flags.</p>
+### SYNOPSIS
 
+    flags = function Window:getFlags()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   flags, the flags as an enumeration table (see [SDL.window](Sdl-WindowFlags))
 
-<h3 >SYNOPSIS</h3>
+### EXAMPLE
 
+    --
+    -- win is a previously created window
+    --
+    local flags = win:getFlags()
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">flags = <span class="keyword">function</span> Window:<span class="function">getFlags</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>flags, the flags as an enumeration table (see <a href="Sdl-WindowFlags" class="wiki-page">SDL.window</a>)</li>
-</ul>
-
-
-<h3 >EXAMPLE</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="comment">--</span>
-<span class="comment">-- win is a previously created window</span>
-<span class="comment">--</span>
-<span class="keyword">local</span> <span class="local-variable">flags</span> = win:getFlags()
-
-<span class="keyword">if</span> flags[SDL.window.Fullscreen] <span class="keyword">then</span>
-<span class="predefined">print</span>(<span class="string"><span class="delimiter">&quot;</span><span class="content">Running in fullscreen</span><span class="delimiter">&quot;</span></span>)
-<span class="keyword">end</span>
-</span></code></pre>
+    if flags[SDL.window.Fullscreen] then
+    print("Running in fullscreen")
+    end

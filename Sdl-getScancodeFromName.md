@@ -1,30 +1,20 @@
+SDL.getScancodeFromName
+=======================
 
-<h1 >SDL.getScancodeFromName</h1>
+Get the scancode from name.
 
+Function
+--------
 
-<p>Get the scancode from name.</p>
+### SYNOPSIS
 
+    scancode = function SDL.getScancodeFromName(name)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   name, the name
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   scancode, the scancode (see [SDL.scancode](Sdl-Scancode))
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">scancode = <span class="keyword">function</span> SDL.<span class="function">getScancodeFromName</span>(name)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>name, the name</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>scancode, the scancode (see <a href="Sdl-Scancode" class="wiki-page">SDL.scancode</a>)</li>
-</ul>

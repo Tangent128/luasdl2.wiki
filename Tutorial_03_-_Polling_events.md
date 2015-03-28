@@ -1,43 +1,37 @@
+Tutorial 03 - Polling events
+============================
 
-<h1 >Tutorial 03 - Polling events</h1>
+There are many ways to poll input events. You can use blocking functions like [SDL.waitEvent](Sdl-waitEvent) or non blocking functions like [SDL.pollEvent](Sdl-pollEvent). The first one will blocks indefinitely until an event comes while the second iterate over all ready events.
 
+Except if you really need synchronous scenarios, one should use [SDL.pollEvent](Sdl-pollEvent).
 
-<p>There are many ways to poll input events. You can use blocking functions like <a href="Sdl-waitEvent" class="wiki-page">SDL.waitEvent</a> or non blocking functions like <a href="Sdl-pollEvent" class="wiki-page">SDL.pollEvent</a>. The first one will blocks indefinitely until an event comes while the second iterate over all ready events.</p>
+Reading events
+--------------
 
+To read events, just calls [SDL.pollEvent](Sdl-pollEvent) in a for loop. It returns a table with the information about the event. See [Event](Sdl-EventTable) for more information about the events.
 
-<p>Except if you really need synchronous scenarios, one should use <a href="Sdl-pollEvent" class="wiki-page">SDL.pollEvent</a>.</p>
+    while running do
+    --
+    -- Iterate over all events, this function does not block.
+    --
+    for e in SDL.pollEvent() do
+    if e.type == SDL.event.Quit then
+                            running = false
+    elseif e.type == SDL.event.KeyDown then
+    print(string.format("key down: %d -> %s", e.keysym.sym, SDL.getKeyName(e.keysym.sym)))
+    elseif e.type == SDL.event.MouseWheel then
+    print(string.format("mouse wheel: %d, x=%d, y=%d", e.which, e.x, e.y))
+    elseif e.type == SDL.event.MouseButtonDown then
+    print(string.format("mouse button down: %d, x=%d, y=%d", e.button, e.x, e.y))
+    elseif e.type == SDL.event.MouseMotion then
+    print(string.format("mouse motion: x=%d, y=%d", e.x, e.y))
+    end
+    end
+    end
 
+In that example, we check the type of event and then we used the fields available for the more common events.
 
-<h2 >Reading events</h2>
+Full example
+------------
 
-
-<p>To read events, just calls <a href="Sdl-pollEvent" class="wiki-page">SDL.pollEvent</a> in a for loop. It returns a table with the information about the event. See <a href="Sdl-EventTable" class="wiki-page">Event</a> for more information about the events.</p>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">while</span> running <span class="keyword">do</span>
-<span class="comment">--</span>
-<span class="comment">-- Iterate over all events, this function does not block.</span>
-<span class="comment">--</span>
-<span class="keyword">for</span> e <span class="keyword">in</span> SDL.pollEvent() <span class="keyword">do</span>
-<span class="keyword">if</span> e.<span class="predefined">type</span> == SDL.event.Quit <span class="keyword">then</span>
-                        running = <span class="predefined-constant">false</span>
-<span class="keyword">elseif</span> e.<span class="predefined">type</span> == SDL.event.KeyDown <span class="keyword">then</span>
-<span class="predefined">print</span>(string.format(<span class="string"><span class="delimiter">&quot;</span><span class="content">key down: %d -&gt; %s</span><span class="delimiter">&quot;</span></span>, e.keysym.sym, SDL.getKeyName(e.keysym.sym)))
-<span class="keyword">elseif</span> e.<span class="predefined">type</span> == SDL.event.MouseWheel <span class="keyword">then</span>
-<span class="predefined">print</span>(string.format(<span class="string"><span class="delimiter">&quot;</span><span class="content">mouse wheel: %d, x=%d, y=%d</span><span class="delimiter">&quot;</span></span>, e.which, e.x, e.y))
-<span class="keyword">elseif</span> e.<span class="predefined">type</span> == SDL.event.MouseButtonDown <span class="keyword">then</span>
-<span class="predefined">print</span>(string.format(<span class="string"><span class="delimiter">&quot;</span><span class="content">mouse button down: %d, x=%d, y=%d</span><span class="delimiter">&quot;</span></span>, e.button, e.x, e.y))
-<span class="keyword">elseif</span> e.<span class="predefined">type</span> == SDL.event.MouseMotion <span class="keyword">then</span>
-<span class="predefined">print</span>(string.format(<span class="string"><span class="delimiter">&quot;</span><span class="content">mouse motion: x=%d, y=%d</span><span class="delimiter">&quot;</span></span>, e.x, e.y))
-<span class="keyword">end</span>
-<span class="keyword">end</span>
-<span class="keyword">end</span>
-</span></code></pre>
-
-<p>In that example, we check the type of event and then we used the fields available for the more common events.</p>
-
-
-<h2 >Full example</h2>
-
-
-<p>Download <a href="03-events.tgz" class="attachment">03-events.tgz</a></p>
+Download [03-events.tgz](03-events.tgz)

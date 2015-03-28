@@ -1,15 +1,11 @@
+SDL.startTextInput
+==================
 
-<h1 >SDL.startTextInput</h1>
+Start text input.
 
+Function
+--------
 
-<p>Start text input.</p>
+### SYNOPSIS
 
-
-<h2 >Function</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">startTextInput</span>()
-</span></code></pre>
+    function SDL.startTextInput()

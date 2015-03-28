@@ -1,22 +1,16 @@
+Window:setGrab
+==============
 
-<h1 >Window:setGrab</h1>
+Use this function to set a window's input grab mode.
 
+Method
+------
 
-<p>Use this function to set a window's input grab mode.</p>
+### SYNOPSIS
 
+    function Window:setGrab(mode)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   mode, set to true to grab the input
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> Window:<span class="function">setGrab</span>(mode)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>mode, set to true to grab the input</li>
-</ul>

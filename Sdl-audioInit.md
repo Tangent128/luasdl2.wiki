@@ -1,31 +1,21 @@
+SDL.audioInit
+=============
 
-<h1 >SDL.audioInit</h1>
+Initialize the audio system.
 
+Function
+--------
 
-<p>Initialize the audio system.</p>
+### SYNOPSIS
 
+    ret, err = function SDL.audioInit(name)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   name, the audio driver name
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> SDL.<span class="function">audioInit</span>(name)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>name, the audio driver name</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or nil on failure</li>
-<li>err, the error message</li>
-</ul>

@@ -1,70 +1,31 @@
+Timer
+=====
 
-<h1 >Timer</h1>
+This category allows you to set up timers.
 
+Types
+-----
 
-<p>This category allows you to set up timers.</p>
+| Type                               | Description                 |
+|------------------------------------|-----------------------------|
+| [TimerCallback](Sdl-TimerCallback) | The timer callback function |
 
+Objects
+-------
 
-<h2 >Types</h2>
+| Object                   | Description      |
+|--------------------------|------------------|
+| [Timer](Sdl-TimerObject) | The timer object |
 
+Functions
+---------
 
-<table>
-<tr>
-<th>Type </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-TimerCallback" class="wiki-page">TimerCallback</a> </td>
-<td> The timer callback function </td>
-</tr>
-</table>
-
-
-
-
-<h2 >Objects</h2>
-
-
-<table>
-<tr>
-<th>Object </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-TimerObject" class="wiki-page">Timer</a> </td>
-<td> The timer object </td>
-</tr>
-</table>
+| Function                                                   | Description                                          |
+|------------------------------------------------------------|------------------------------------------------------|
+| [SDL.addTimer](Sdl-addTimer)                               | Add a timer                                          |
+| [SDL.delay](Sdl-delay)                                     | Suspend the process                                  |
+| [SDL.getPerformanceCounter](Sdl-getPerformanceCounter)     | Get the performance counter                          |
+| [SDL.getPerformanceFrequency](Sdl-getPerformanceFrequency) | Get the performance frequency                        |
+| [SDL.getTicks](Sdl-getTicks)                               | Get the number of milliseconds elapsed since startup |
 
 
-
-
-<h2 >Functions</h2>
-
-
-<table>
-<tr>
-<th>Function </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-addTimer" class="wiki-page">SDL.addTimer</a> </td>
-<td> Add a timer </td>
-</tr>
-<tr>
-<td> <a href="Sdl-delay" class="wiki-page">SDL.delay</a> </td>
-<td> Suspend the process </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getPerformanceCounter" class="wiki-page">SDL.getPerformanceCounter</a> </td>
-<td> Get the performance counter </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getPerformanceFrequency" class="wiki-page">SDL.getPerformanceFrequency</a> </td>
-<td> Get the performance frequency </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getTicks" class="wiki-page">SDL.getTicks</a> </td>
-<td> Get the number of milliseconds elapsed since startup </td>
-</tr>
-</table>

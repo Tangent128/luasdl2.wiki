@@ -1,31 +1,21 @@
+Texture:setBlendMode
+====================
 
-<h1 >Texture:setBlendMode</h1>
+Set the blend mod.
 
+Method
+------
 
-<p>Set the blend mod.</p>
+### SYNOPSIS
 
+    ret, err = function Texture:setBlendMode(value)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   value, the value
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or false
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> Texture:<span class="function">setBlendMode</span>(value)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>value, the value</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or false</li>
-<li>err, the error message</li>
-</ul>

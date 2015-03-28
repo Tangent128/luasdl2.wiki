@@ -1,15 +1,11 @@
+SDL.videoQuit
+=============
 
-<h1 >SDL.videoQuit</h1>
+Quit the video system.
 
+Function
+--------
 
-<p>Quit the video system.</p>
+### SYNOPSIS
 
-
-<h2 >Function</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">videoQuit</span>()
-</span></code></pre>
+    function SDL.videoQuit()

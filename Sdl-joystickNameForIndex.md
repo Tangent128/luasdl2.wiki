@@ -1,31 +1,21 @@
+SDL.joystickNameForIndex
+========================
 
-<h1 >SDL.joystickNameForIndex</h1>
+Get the joystick name from an index.
 
+Function
+--------
 
-<p>Get the joystick name from an index.</p>
+### SYNOPSIS
 
+    name, err = function SDL.joystickNameForIndex(index)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   index, the joystick index
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   name, the joystick name or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">name, err = <span class="keyword">function</span> SDL.<span class="function">joystickNameForIndex</span>(index)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>index, the joystick index</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>name, the joystick name or nil on failure</li>
-<li>err, the error message</li>
-</ul>

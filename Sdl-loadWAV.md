@@ -1,31 +1,21 @@
+SDL.loadWAV
+===========
 
-<h1 >SDL.loadWAV</h1>
+Load a WAV file from a path.
 
+Function
+--------
 
-<p>Load a WAV file from a path.</p>
+### SYNOPSIS
 
+    data, err = function SDL.loadWAV(path)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   path, the path to the file
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   data, the data description (see [WAV](Sdl-WAV))
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">data, err = <span class="keyword">function</span> SDL.<span class="function">loadWAV</span>(path)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>path, the path to the file</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>data, the data description (see <a href="Sdl-WAV" class="wiki-page">WAV</a>)</li>
-<li>err, the error message</li>
-</ul>

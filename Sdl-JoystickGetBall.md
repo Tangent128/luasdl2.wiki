@@ -1,32 +1,22 @@
+Joystick:getBall
+================
 
-<h1 >Joystick:getBall</h1>
+Get the ball position.
 
+Method
+------
 
-<p>Get the ball position.</p>
+### SYNOPSIS
 
+    x, y, err = function Joystick:getBall(ball)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   ball, the ball number
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   x, the x or nil on failure
+-   y, the y or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">x, y, err = <span class="keyword">function</span> Joystick:<span class="function">getBall</span>(ball)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>ball, the ball number</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>x, the x or nil on failure</li>
-<li>y, the y or nil on failure</li>
-<li>err, the error message</li>
-</ul>

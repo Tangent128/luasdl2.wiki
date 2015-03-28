@@ -1,46 +1,32 @@
+SDL.openAudioDevice
+===================
 
-<h1 >SDL.openAudioDevice</h1>
+Open an audio device.
 
+The spec table may or must have the following fields:
 
-<p>Open an audio device.</p>
+-   **callback**, a path to a .lua file which returns the callback function (see [AudioCallback](Sdl-AudioCallback))
+-   **iscapture**, set to true if capture is required
+-   **allowchanges**, (optional) allow modifications of the specifications
+-   **device**, (optional) the device name
+-   **frequency**, (optional) the frequency
+-   **format**, (optional) the format (see [SDL.audioFormat](Sdl-AudioFormat))
+-   **channels**, (optional) number of channels
+-   **samples**, (optional) number of samples
 
+Function
+--------
 
-<p>The spec table may or must have the following fields:</p>
+### SYNOPSIS
 
+    dev, err = function SDL.openAudioDevice(spec)
 
-<ul>
-<li><strong>callback</strong>, a path to a .lua file which returns the callback function (see <a href="Sdl-AudioCallback" class="wiki-page">AudioCallback</a>)</li>
-<li><strong>iscapture</strong>, set to true if capture is required</li>
-<li><strong>allowchanges</strong>, (optional) allow modifications of the specifications</li>
-<li><strong>device</strong>, (optional) the device name</li>
-<li><strong>frequency</strong>, (optional) the frequency</li>
-<li><strong>format</strong>, (optional) the format (see <a href="Sdl-AudioFormat" class="wiki-page">SDL.audioFormat</a>)</li>
-<li><strong>channels</strong>, (optional) number of channels</li>
-<li><strong>samples</strong>, (optional) number of samples</li>
-</ul>
+### ARGUMENTS
 
+-   spec, the specifications
 
-<h2 >Function</h2>
+### RETURNS
 
+-   dev, the device or nil on failure (see AudioDevice)
+-   err, the error message
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">dev, err = <span class="keyword">function</span> SDL.<span class="function">openAudioDevice</span>(spec)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>spec, the specifications</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>dev, the device or nil on failure (see <a  class="wiki-page new">AudioDevice</a>)</li>
-<li>err, the error message</li>
-</ul>

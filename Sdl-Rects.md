@@ -1,31 +1,21 @@
+Rects
+=====
 
-<h1 >Rects</h1>
+A sequence of [Rect](Sdl-Rect).
 
+Table
+-----
 
-<p>A sequence of <a href="Sdl-Rect" class="wiki-page">Rect</a>.</p>
+### SYNOPSIS
 
+    local sequence = {
+        r1, r2, ..., rn
+    }
 
-<h2 >Table</h2>
+### FIELDS
 
+-   **r1** to **rn**, a [Rect](Sdl-Rect)
 
-<h3 >SYNOPSIS</h3>
+### EXAMPLE
 
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">sequence</span> = <span class="map"><span class="delimiter">{</span>
-    r1, r2, ..., rn
-<span class="delimiter">}</span></span>
-</span></code></pre>
-
-<h3 >FIELDS</h3>
-
-
-<ul>
-<li><strong>r1</strong> to <strong>rn</strong>, a <a href="Sdl-Rect" class="wiki-page">Rect</a></li>
-</ul>
-
-
-<h3 >EXAMPLE</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">s</span> = <span class="map"><span class="delimiter">{</span> <span class="map"><span class="inline-delimiter">{</span> <span class="integer">5</span>, <span class="integer">5</span>, <span class="integer">10</span>, <span class="integer">10</span> <span class="inline-delimiter">}</span></span>, <span class="map"><span class="inline-delimiter">{</span> <span class="integer">10</span>, <span class="integer">10</span>, <span class="integer">20</span>, <span class="integer">20</span> <span class="inline-delimiter">}</span></span> <span class="delimiter">}</span></span>
-</span></code></pre>
+    local s = { { 5, 5, 10, 10 }, { 10, 10, 20, 20 } }

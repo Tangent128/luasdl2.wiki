@@ -1,22 +1,16 @@
+Font:faceIsFixedWidth
+=====================
 
-<h1 >Font:faceIsFixedWidth</h1>
+Check if a font is fixed width.
 
+Method
+------
 
-<p>Check if a font is fixed width.</p>
+### SYNOPSIS
 
+    result = function Font:faceIsFixedWidth()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   result, true if fixed width
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">result = <span class="keyword">function</span> Font:<span class="function">faceIsFixedWidth</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>result, true if fixed width</li>
-</ul>

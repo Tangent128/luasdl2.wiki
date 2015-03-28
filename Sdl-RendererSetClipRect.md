@@ -1,31 +1,21 @@
+Renderer:setClipRect
+====================
 
-<h1 >Renderer:setClipRect</h1>
+Set the clipping rectangle.
 
+Method
+------
 
-<p>Set the clipping rectangle.</p>
+### SYNOPSIS
 
+    ret, err = function Renderer:setClipRect(rect)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   rect, the rectangle (see [Rect](Sdl-Rect))
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or false
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> Renderer:<span class="function">setClipRect</span>(rect)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>rect, the rectangle (see <a href="Sdl-Rect" class="wiki-page">Rect</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or false</li>
-<li>err, the error message</li>
-</ul>

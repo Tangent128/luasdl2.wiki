@@ -1,32 +1,26 @@
+SDL.mouseMask
+=============
 
-<h1 >SDL.mouseMask</h1>
+This enumeration is used to check the state of multiple buttons at the same time.
 
+Function
+--------
 
-<p>This enumeration is used to check the state of multiple buttons at the same time.</p>
+### Enum
 
+    SDL.mouseMask = {
+        Left,
+        Right,
+        Middle,
+        X1,
+        X2
+    }
 
-<h2 >Function</h2>
+### VALUES
 
+-   **Left**, the left button
+-   **Middle**, the middle click (usually wheel button)
+-   **Right**, the right button
+-   **X1**, mouse dependent
+-   **X2**, mouse dependent
 
-<h3 >Enum</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">SDL.mouseMask = <span class="map"><span class="delimiter">{</span>
-    Left,
-    Right,
-    Middle,
-    X1,
-    X2
-<span class="delimiter">}</span></span>
-</span></code></pre>
-
-<h3 >VALUES</h3>
-
-
-<ul>
-<li><strong>Left</strong>, the left button</li>
-<li><strong>Middle</strong>, the middle click (usually wheel button)</li>
-<li><strong>Right</strong>, the right button</li>
-<li><strong>X1</strong>, mouse dependent</li>
-<li><strong>X2</strong>, mouse dependent</li>
-</ul>

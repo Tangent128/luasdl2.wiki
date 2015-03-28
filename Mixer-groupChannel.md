@@ -1,31 +1,21 @@
+mixer.groupChannel
+==================
 
-<h1 >mixer.groupChannel</h1>
+Group a channel.
 
+Function
+--------
 
-<p>Group a channel.</p>
+### SYNOPSIS
 
+    ret = function mixer.groupChannel(channel, tag)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   channel, the channel
+-   tag, (optional) the tag number, default: -1
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret = <span class="keyword">function</span> mixer.<span class="function">groupChannel</span>(channel, tag)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>channel, the channel</li>
-<li>tag, (optional) the tag number, default: -1</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success</li>
-</ul>

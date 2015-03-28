@@ -1,28 +1,15 @@
+Color
+=====
 
-<h1 >Color</h1>
+Within Lua-SDL there are two ways to pass a color to a function. it is allowed to pass the hexadecimal version or a table with the fields **r**, **g**, **b**.
+
+Types
+-----
+
+| Type                                | Description                               |
+|-------------------------------------|-------------------------------------------|
+| [Color (table)](Sdl-ColorTable)     | Color definition as a table               |
+| [Color (hexadecimal)](Sdl-ColorHex) | Color definition as an hexadecimal number |
+| [Colors](Sdl-Colors)                | A sequence of colors                      |
 
 
-<p>Within Lua-SDL there are two ways to pass a color to a function. it is allowed to pass the hexadecimal version or a table with the fields <strong>r</strong>, <strong>g</strong>, <strong>b</strong>.</p>
-
-
-<h2 >Types</h2>
-
-
-<table>
-<tr>
-<th>Type </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-ColorTable" class="wiki-page">Color (table)</a> </td>
-<td> Color definition as a table </td>
-</tr>
-<tr>
-<td> <a href="Sdl-ColorHex" class="wiki-page">Color (hexadecimal)</a> </td>
-<td> Color definition as an hexadecimal number </td>
-</tr>
-<tr>
-<td> <a href="Sdl-Colors" class="wiki-page">Colors</a> </td>
-<td> A sequence of colors </td>
-</tr>
-</table>

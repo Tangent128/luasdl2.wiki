@@ -1,31 +1,21 @@
+Renderer:drawPoints
+===================
 
-<h1 >Renderer:drawPoints</h1>
+Draw several points.
 
+Method
+------
 
-<p>Draw several points.</p>
+### SYNOPSIS
 
+    ret, err = function Renderer:drawPoints(points)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   points, the points (see [Points](Sdl-Points))
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or false
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> Renderer:<span class="function">drawPoints</span>(points)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>points, the points (see <a href="Sdl-Points" class="wiki-page">Points</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or false</li>
-<li>err, the error message</li>
-</ul>

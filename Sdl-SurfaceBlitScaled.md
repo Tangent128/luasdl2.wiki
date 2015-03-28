@@ -1,34 +1,24 @@
+Surface:blitScaled
+==================
 
-<h1 >Surface:blitScaled</h1>
+Blit a surface.
 
+Method
+------
 
-<p>Blit a surface.</p>
+### SYNOPSIS
 
+    ret, rect, err = function Surface:blitScaled(surface, srcrect, dstrect)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   surface, the other surface to blit (see [Surface](Sdl-SurfaceObject))
+-   srcrect, (optional) the source rectangle (see [Rect](Sdl-Rect))
+-   dstrect, (optional) the destination rectangle (see [Rect](Sdl-Rect))
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or nil
+-   rect, the modified dstrect if needed or nil if failed
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, rect, err = <span class="keyword">function</span> Surface:<span class="function">blitScaled</span>(surface, srcrect, dstrect)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>surface, the other surface to blit (see <a href="Sdl-SurfaceObject" class="wiki-page">Surface</a>)</li>
-<li>srcrect, (optional) the source rectangle (see <a href="Sdl-Rect" class="wiki-page">Rect</a>)</li>
-<li>dstrect, (optional) the destination rectangle (see <a href="Sdl-Rect" class="wiki-page">Rect</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or nil</li>
-<li>rect, the modified dstrect if needed or nil if failed</li>
-<li>err, the error message</li>
-</ul>

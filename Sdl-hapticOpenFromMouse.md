@@ -1,23 +1,17 @@
+SDL.hapticOpenFromMouse
+=======================
 
-<h1 >SDL.hapticOpenFromMouse</h1>
+Open a haptic device from mouse.
 
+Function
+--------
 
-<p>Open a haptic device from mouse.</p>
+### SYNOPSIS
 
+    ht, err = function SDL.hapticOpenFromMouse()
 
-<h2 >Function</h2>
+### RETURNS
 
+-   ht, the haptic object (see [Haptic](Sdl-HapticObject))
+-   err, the error message
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ht, err = <span class="keyword">function</span> SDL.<span class="function">hapticOpenFromMouse</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ht, the haptic object (see <a href="Sdl-HapticObject" class="wiki-page">Haptic</a>)</li>
-<li>err, the error message</li>
-</ul>

@@ -1,31 +1,21 @@
+Renderer:setDrawColor
+=====================
 
-<h1 >Renderer:setDrawColor</h1>
+Set the drawing color.
 
+Method
+------
 
-<p>Set the drawing color.</p>
+### SYNOPSIS
 
+    ret, err = function Renderer:setDrawColor(c)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   c, the color (see [Color (table)](Sdl-ColorTable) and [Color (hexadecimal)](Sdl-ColorHex))
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or false
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> Renderer:<span class="function">setDrawColor</span>(c)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>c, the color (see <a href="Sdl-ColorTable" class="wiki-page">Color (table)</a> and <a href="Sdl-ColorHex" class="wiki-page">Color (hexadecimal)</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or false</li>
-<li>err, the error message</li>
-</ul>

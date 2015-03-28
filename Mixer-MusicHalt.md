@@ -1,15 +1,11 @@
+Music:halt
+==========
 
-<h1 >Music:halt</h1>
+Halt the music.
 
+Method
+------
 
-<p>Halt the music.</p>
+### SYNOPSIS
 
-
-<h2 >Method</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> Music:<span class="function">halt</span>()
-</span></code></pre>
+    function Music:halt()

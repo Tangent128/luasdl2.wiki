@@ -1,23 +1,17 @@
+Surface:getAlphaMod
+===================
 
-<h1 >Surface:getAlphaMod</h1>
+Get the alpha mod.
 
+Method
+------
 
-<p>Get the alpha mod.</p>
+### SYNOPSIS
 
+    mod, err = function Surface:getAlphaMod()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   mod, the value
+-   err, the error message
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">mod, err = <span class="keyword">function</span> Surface:<span class="function">getAlphaMod</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>mod, the value</li>
-<li>err, the error message</li>
-</ul>

@@ -1,15 +1,11 @@
+Window:show
+===========
 
-<h1 >Window:show</h1>
+Use this function to show a window.
 
+Function
+--------
 
-<p>Use this function to show a window.</p>
+### SYNOPSIS
 
-
-<h2 >Function</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> Window:<span class="function">show</span>()
-</span></code></pre>
+    function Window:show()

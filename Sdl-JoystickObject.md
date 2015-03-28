@@ -1,63 +1,25 @@
+Joystick
+========
 
-<h1 >Joystick</h1>
+The joystick object mapped from the type SDL\_Joystick and its related functions.
+
+Object
+------
+
+### Methods
+
+| Method                                          | Description               |
+|-------------------------------------------------|---------------------------|
+| [Joystick:getAttached](Sdl-JoystickGetAttached) | Get the joystick status   |
+| [Joystick:getAxis](Sdl-JoystickGetAxis)         | Get the axis value        |
+| [Joystick:getBall](Sdl-JoystickGetBall)         | Get the ball value        |
+| [Joystick:getButton](Sdl-JoystickGetButton)     | Get the button value      |
+| [Joystick:getHat](Sdl-JoystickGetHat)           | Get the hat value         |
+| [Joystick:instanceID](Sdl-JoystickInstanceID)   | Get the id                |
+| [Joystick:name](Sdl-JoystickName)               | Get the joystick name     |
+| [Joystick:numAxes](Sdl-JoystickNumAxes)         | Get the number of axes    |
+| [Joystick:numBalls](Sdl-JoystickNumBalls)       | Get the number of balls   |
+| [Joystick:numButtons](Sdl-JoystickNumButtons)   | Get the number of buttons |
+| [Joystick:numHats](Sdl-JoystickNumHats)         | Get the number of hats    |
 
 
-<p>The joystick object mapped from the type SDL_Joystick and its related functions.</p>
-
-
-<h2 >Object</h2>
-
-
-<h3 >Methods</h3>
-
-
-<table>
-<tr>
-<th>Method </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-JoystickGetAttached" class="wiki-page">Joystick:getAttached</a> </td>
-<td> Get the joystick status </td>
-</tr>
-<tr>
-<td> <a href="Sdl-JoystickGetAxis" class="wiki-page">Joystick:getAxis</a> </td>
-<td> Get the axis value </td>
-</tr>
-<tr>
-<td> <a href="Sdl-JoystickGetBall" class="wiki-page">Joystick:getBall</a> </td>
-<td> Get the ball value </td>
-</tr>
-<tr>
-<td> <a href="Sdl-JoystickGetButton" class="wiki-page">Joystick:getButton</a> </td>
-<td> Get the button value </td>
-</tr>
-<tr>
-<td> <a href="Sdl-JoystickGetHat" class="wiki-page">Joystick:getHat</a> </td>
-<td> Get the hat value </td>
-</tr>
-<tr>
-<td> <a href="Sdl-JoystickInstanceID" class="wiki-page">Joystick:instanceID</a> </td>
-<td> Get the id </td>
-</tr>
-<tr>
-<td> <a href="Sdl-JoystickName" class="wiki-page">Joystick:name</a> </td>
-<td> Get the joystick name </td>
-</tr>
-<tr>
-<td> <a href="Sdl-JoystickNumAxes" class="wiki-page">Joystick:numAxes</a> </td>
-<td> Get the number of axes </td>
-</tr>
-<tr>
-<td> <a href="Sdl-JoystickNumBalls" class="wiki-page">Joystick:numBalls</a> </td>
-<td> Get the number of balls </td>
-</tr>
-<tr>
-<td> <a href="Sdl-JoystickNumButtons" class="wiki-page">Joystick:numButtons</a> </td>
-<td> Get the number of buttons </td>
-</tr>
-<tr>
-<td> <a href="Sdl-JoystickNumHats" class="wiki-page">Joystick:numHats</a> </td>
-<td> Get the number of hats </td>
-</tr>
-</table>

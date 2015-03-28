@@ -1,32 +1,22 @@
+SDL.glMakeCurrent
+=================
 
-<h1 >SDL.glMakeCurrent</h1>
+Make the window and context current.
 
+Function
+--------
 
-<p>Make the window and context current.</p>
+### SYNOPSIS
 
+    ret, err = function SDL.glMakeCurrent(win, ctx)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   win, the window (see [Window](Sdl-WindowObject))
+-   ctx, the context (see [Context](Sdl-ContextObject))
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> SDL.<span class="function">glMakeCurrent</span>(win, ctx)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>win, the window (see <a href="Sdl-WindowObject" class="wiki-page">Window</a>)</li>
-<li>ctx, the context (see <a href="Sdl-ContextObject" class="wiki-page">Context</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or nil on failure</li>
-<li>err, the error message</li>
-</ul>

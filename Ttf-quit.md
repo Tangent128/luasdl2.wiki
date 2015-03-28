@@ -1,15 +1,11 @@
+ttf.quit
+========
 
-<h1 >ttf.quit</h1>
+Close the module.
 
+Function
+--------
 
-<p>Close the module.</p>
+### SYNOPSIS
 
-
-<h2 >Function</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> ttf.<span class="function">quit</span>()
-</span></code></pre>
+    function ttf.quit()

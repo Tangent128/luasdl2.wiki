@@ -1,30 +1,20 @@
+Set:checkSockets
+================
 
-<h1 >Set:checkSockets</h1>
+Wait for sockets to be ready.
 
+Method
+------
 
-<p>Wait for sockets to be ready.</p>
+### SYNOPSIS
 
+    n = function Set:checkSockets(timeout)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   timeout, the timeout (-1 for infinity)
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   n, the number of sockets ready or 0 if none is available
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">n = <span class="keyword">function</span> Set:<span class="function">checkSockets</span>(timeout)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>timeout, the timeout (-1 for infinity)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>n, the number of sockets ready or 0 if none is available</li>
-</ul>

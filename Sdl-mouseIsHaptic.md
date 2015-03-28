@@ -1,22 +1,16 @@
+SDL.mouseIsHaptic
+=================
 
-<h1 >SDL.mouseIsHaptic</h1>
+Check if the mouse is an haptic device.
 
+Function
+--------
 
-<p>Check if the mouse is an haptic device.</p>
+### SYNOPSIS
 
+    status = function SDL.mouseIsHaptic()
 
-<h2 >Function</h2>
+### RETURNS
 
+-   status, true or false
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">status = <span class="keyword">function</span> SDL.<span class="function">mouseIsHaptic</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>status, true or false</li>
-</ul>

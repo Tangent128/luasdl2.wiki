@@ -1,22 +1,16 @@
+Thread:getName
+==============
 
-<h1 >Thread:getName</h1>
+Get the thread name.
 
+Method
+------
 
-<p>Get the thread name.</p>
+### SYNOPSIS
 
+    name = function Thread:getName()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   name, the thread name as a string
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">name = <span class="keyword">function</span> Thread:<span class="function">getName</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>name, the thread name as a string</li>
-</ul>

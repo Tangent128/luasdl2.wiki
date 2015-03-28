@@ -1,22 +1,16 @@
+SDL.getNumRenderDrivers
+=======================
 
-<h1 >SDL.getNumRenderDrivers</h1>
+Get the number of rendering drivers.
 
+Function
+--------
 
-<p>Get the number of rendering drivers.</p>
+### SYNOPSIS
 
+    num = function SDL.getNumRenderDrivers()
 
-<h2 >Function</h2>
+### RETURNS
 
+-   num, the number of drivers
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">num = <span class="keyword">function</span> SDL.<span class="function">getNumRenderDrivers</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>num, the number of drivers</li>
-</ul>

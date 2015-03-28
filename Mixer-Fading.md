@@ -1,28 +1,22 @@
+mixer.fading
+============
 
-<h1 >mixer.fading</h1>
+Fading status.
 
+Enum
+----
 
-<p>Fading status.</p>
+### SYNOPSIS
 
+    mixer.fading = {
+        None,
+        Out,
+        In
+    }
 
-<h2 >Enum</h2>
+### VALUES
 
+-   **None**, MIX\_NO\_FADING
+-   **Out**, MIX\_FADING\_OUT
+-   **In**, MIX\_FADING\_IN
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">mixer.fading = <span class="map"><span class="delimiter">{</span>
-    None,
-    Out,
-    In
-<span class="delimiter">}</span></span>
-</span></code></pre>
-
-<h3 >VALUES</h3>
-
-
-<ul>
-<li><strong>None</strong>, MIX_NO_FADING</li>
-<li><strong>Out</strong>, MIX_FADING_OUT</li>
-<li><strong>In</strong>, MIX_FADING_IN</li>
-</ul>

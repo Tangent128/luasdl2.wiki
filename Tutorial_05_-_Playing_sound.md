@@ -1,61 +1,55 @@
+Tutorial 05 - Playing sound
+===========================
 
-<h1 >Tutorial 05 - Playing sound</h1>
+-   Tutorial 05 - Playing sound
+    -   Loading SDL\_mixer
+    -   Initialize SDL\_mixer
+    -   Load the sound
+    -   Play the sound
+    -   Full example
 
+Playing sound is very easy with the [SDL\_mixer](SDL_mixer) API.
 
-<ul class="toc right"><li><a >Tutorial 05 - Playing sound</a><ul><li><a >Loading SDL_mixer</a></li><li><a >Initialize SDL_mixer</a></li><li><a >Load the sound</a></li><li><a >Play the sound</a></li><li><a >Full example</a></li></ul></li></ul>
+Loading SDL\_mixer
+------------------
 
+Just like other additional modules, SDL\_mixer must be loaded separately.
 
-<p>Playing sound is very easy with the <a href="SDL_mixer" class="wiki-page">SDL_mixer</a> API.</p>
+    local mixer = require "SDL.mixer" 
 
+Initialize SDL\_mixer
+---------------------
 
-<h2 >Loading SDL_mixer</h2>
+Open the audio device with standard defaults.
 
+    local ret, err = mixer.openAudio(44100, SDL.audioFormat.S16, 2, 1024)
 
-<p>Just like other additional modules, SDL_mixer must be loaded separately.</p>
+    if not ret then
+    error(err)
+    end
 
+Load the sound
+--------------
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">mixer</span> = require <span class="string"><span class="delimiter">&quot;</span><span class="content">SDL.mixer</span><span class="delimiter">&quot;</span></span> 
-</span></code></pre>
+Now we can load a chunk and play it to the first channel.
 
-<h2 >Initialize SDL_mixer</h2>
+    local sound = mixer.loadWAV("gun.wav")
 
+    if not sound then
+    error(err)
+    end
 
-<p>Open the audio device with standard defaults.</p>
+Play the sound
+--------------
 
+Play the sound on the first channel.
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">ret</span>, <span class="local-variable">err</span> = mixer.openAudio(<span class="integer">44100</span>, SDL.audioFormat.S16, <span class="integer">2</span>, <span class="integer">1024</span>)
+    sound:playChannel(1)
 
-<span class="keyword">if</span> <span class="keyword">not</span> ret <span class="keyword">then</span>
-<span class="predefined">error</span>(err)
-<span class="keyword">end</span>
-</span></code></pre>
+    -- Let the sound play
+    SDL.delay(5000)
 
-<h2 >Load the sound</h2>
+Full example
+------------
 
-
-<p>Now we can load a chunk and play it to the first channel.</p>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">sound</span> = mixer.loadWAV(<span class="string"><span class="delimiter">&quot;</span><span class="content">gun.wav</span><span class="delimiter">&quot;</span></span>)
-
-<span class="keyword">if</span> <span class="keyword">not</span> sound <span class="keyword">then</span>
-<span class="predefined">error</span>(err)
-<span class="keyword">end</span>
-</span></code></pre>
-
-<h2 >Play the sound</h2>
-
-
-<p>Play the sound on the first channel.</p>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">sound:playChannel(<span class="integer">1</span>)
-
-<span class="comment">-- Let the sound play</span>
-SDL.delay(<span class="integer">5000</span>)
-</span></code></pre>
-
-<h2 >Full example</h2>
-
-
-<p>Download <a href="05-sound.tgz" class="attachment">05-sound.tgz</a></p>
+Download [05-sound.tgz](05-sound.tgz)

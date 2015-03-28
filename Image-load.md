@@ -1,31 +1,21 @@
+image.load
+==========
 
-<h1 >image.load</h1>
+Load an image a surface from a file.
 
+Function
+--------
 
-<p>Load an image a surface from a file.</p>
+### SYNOPSIS
 
+    s, err = function image.load(path)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   path, the path to the file
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   s, the surface or nil on failure (see [Surface](Sdl-SurfaceObject))
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">s, err = <span class="keyword">function</span> image.<span class="function">load</span>(path)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>path, the path to the file</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>s, the surface or nil on failure (see <a href="Sdl-SurfaceObject" class="wiki-page">Surface</a>)</li>
-<li>err, the error message</li>
-</ul>

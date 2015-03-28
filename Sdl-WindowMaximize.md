@@ -1,15 +1,11 @@
+Window:maximize
+===============
 
-<h1 >Window:maximize</h1>
+Use this function to make a window as large as possible.
 
+Method
+------
 
-<p>Use this function to make a window as large as possible.</p>
+### SYNOPSIS
 
-
-<h2 >Method</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> Window:<span class="function">maximize</span>()
-</span></code></pre>
+    function Window:maximize()

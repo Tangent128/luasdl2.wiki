@@ -1,91 +1,83 @@
+Tutorial 04 - Drawing an image
+==============================
 
-<h1 >Tutorial 04 - Drawing an image</h1>
+-   Tutorial 04 - Drawing an image
+    -   Loading SDL\_image
+    -   Initializing SDL\_image
+    -   Load the image
+    -   Create a renderer
+    -   Convert to texture
+    -   Draw to renderer
+    -   Expected output
+    -   Full example
 
+Drawing an image is best done by using the [SDL\_image](https://www.libsdl.org/projects/SDL_image/) module. It can loads several famous formats.
 
-<ul class="toc right"><li><a >Tutorial 04 - Drawing an image</a><ul><li><a >Loading SDL_image</a></li><li><a >Initializing SDL_image</a></li><li><a >Load the image</a></li><li><a >Create a renderer</a></li><li><a >Convert to texture</a></li><li><a >Draw to renderer</a></li><li><a >Expected output</a></li><li><a >Full example</a></li></ul></li></ul>
+Loading SDL\_image
+------------------
 
+To load SDL\_image, please be sure that you compiled SDL\_image with Lua-SDL2. They are built as separate libraries and needs to be loaded by hand with [require](http://www.lua.org/manual/5.2/manual.html#pdf-require)
 
-<p>Drawing an image is best done by using the <a href="https://www.libsdl.org/projects/SDL_image/" class="external">SDL_image</a> module. It can loads several famous formats.</p>
+    local image = require "SDL.image" 
 
+Initializing SDL\_image
+-----------------------
 
-<h2 >Loading SDL_image</h2>
+To initialize SDL\_image, calls [image.init](Image-init) and pass one or more image.flags for the desired formats. The functions returns a table with loaded formats and an optional error message.
 
+    local formats, ret, err = image.init { image.flags.PNG }
 
-<p>To load SDL_image, please be sure that you compiled SDL_image with Lua-SDL2. They are built as separate libraries and needs to be loaded by hand with <a href="http://www.lua.org/manual/5.2/manual.html#pdf-require" class="external">require</a></p>
+    if not formats[image.flags.PNG] then
+    error(err)
+    end
 
+Load the image
+--------------
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">image</span> = require <span class="string"><span class="delimiter">&quot;</span><span class="content">SDL.image</span><span class="delimiter">&quot;</span></span> 
-</span></code></pre>
+To load an image, you can use [image.load](Image-load) and specify the image by path. This functions returns a [Surface](Sdl-SurfaceObject).
 
-<h2 >Initializing SDL_image</h2>
+    local img, ret = image.load("Lua-SDL2.png")
+    if not img then
+    error(err)
+    end
 
+Create a renderer
+-----------------
 
-<p>To initialize SDL_image, calls <a href="Image-init" class="wiki-page">image.init</a> and pass one or more <a  class="wiki-page">image.flags</a> for the desired formats. The functions returns a table with loaded formats and an optional error message.</p>
+To create a 2D accelerated context, one should create a [Renderer](Sdl-RendererObject).
 
+    local rdr, err = SDL.createRenderer(win, 0, 0)
+    if not rdr then
+    error(err)
+    end
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">formats</span>, <span class="local-variable">ret</span>, <span class="local-variable">err</span> = image.init <span class="map"><span class="delimiter">{</span> image.flags.PNG <span class="delimiter">}</span></span>
+Convert to texture
+------------------
 
-<span class="keyword">if</span> <span class="keyword">not</span> formats[image.flags.PNG] <span class="keyword">then</span>
-<span class="predefined">error</span>(err)
-<span class="keyword">end</span>
-</span></code></pre>
+Before rendering, you need to convert the surface to a [Texture](Sdl-TextureObject)
 
-<h2 >Load the image</h2>
+    img = rdr:createTextureFromSurface(img)
 
+Draw to renderer
+----------------
 
-<p>To load an image, you can use <a href="Image-load" class="wiki-page">image.load</a> and specify the image by path. This functions returns a <a href="Sdl-SurfaceObject" class="wiki-page">Surface</a>.</p>
+Now that you converted the surface to a texture you can copy it.
 
+    for i = 1, 50 do
+        rdr:setDrawColor(0xFFFFFF)
+        rdr:clear()
+        rdr:copy(img)
+        rdr:present()
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">img</span>, <span class="local-variable">ret</span> = image.<span class="predefined">load</span>(<span class="string"><span class="delimiter">&quot;</span><span class="content">Lua-SDL2.png</span><span class="delimiter">&quot;</span></span>)
-<span class="keyword">if</span> <span class="keyword">not</span> img <span class="keyword">then</span>
-<span class="predefined">error</span>(err)
-<span class="keyword">end</span>
-</span></code></pre>
+        SDL.delay(100)
+    end
 
-<h2 >Create a renderer</h2>
+Expected output
+---------------
 
+![](screenshot-04.png)
 
-<p>To create a 2D accelerated context, one should create a <a href="Sdl-RendererObject" class="wiki-page">Renderer</a>.</p>
+Full example
+------------
 
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">rdr</span>, <span class="local-variable">err</span> = SDL.createRenderer(win, <span class="integer">0</span>, <span class="integer">0</span>)
-<span class="keyword">if</span> <span class="keyword">not</span> rdr <span class="keyword">then</span>
-<span class="predefined">error</span>(err)
-<span class="keyword">end</span>
-</span></code></pre>
-
-<h2 >Convert to texture</h2>
-
-
-<p>Before rendering, you need to convert the surface to a <a href="Sdl-TextureObject" class="wiki-page">Texture</a></p>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">img = rdr:createTextureFromSurface(img)
-</span></code></pre>
-
-<h2 >Draw to renderer</h2>
-
-
-<p>Now that you converted the surface to a texture you can copy it.</p>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">for</span> i = <span class="integer">1</span>, <span class="integer">50</span> <span class="keyword">do</span>
-    rdr:setDrawColor(<span class="integer">0xFFFFFF</span>)
-    rdr:clear()
-    rdr:copy(img)
-    rdr:present()
-
-    SDL.delay(<span class="integer">100</span>)
-<span class="keyword">end</span>
-</span></code></pre>
-
-<h2 >Expected output</h2>
-
-
-<p><img src="screenshot-04.png" alt="" /></p>
-
-
-<h2 >Full example</h2>
-
-
-<p>Download <a href="04-drawing.tgz" class="attachment">04-drawing.tgz</a></p>
+Download [04-drawing.tgz](04-drawing.tgz)

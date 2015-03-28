@@ -1,23 +1,17 @@
+UdpSocket:getPeerAddress
+========================
 
-<h1 >UdpSocket:getPeerAddress</h1>
+Get the peer address.
 
+Method
+------
 
-<p>Get the peer address.</p>
+### SYNOPSIS
 
+    address, err = function UdpSocket:getPeerAddress()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   address, the address or nil on failure
+-   err, the error message
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">address, err = <span class="keyword">function</span> UdpSocket:<span class="function">getPeerAddress</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>address, the address or nil on failure</li>
-<li>err, the error message</li>
-</ul>

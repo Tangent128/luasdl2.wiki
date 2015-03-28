@@ -1,37 +1,20 @@
+Power management
+================
 
-<h1 >Power management</h1>
+This category contains functions for handling SDL power management routines.
 
+Tables
+------
 
-<p>This category contains functions for handling SDL power management routines.</p>
+| Table                            | Description     |
+|----------------------------------|-----------------|
+| [SDL.powerState](Sdl-PowerState) | The power state |
 
+Functions
+---------
 
-<h2 >Tables</h2>
-
-
-<table>
-<tr>
-<th>Table </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-PowerState" class="wiki-page">SDL.powerState</a> </td>
-<td> The power state </td>
-</tr>
-</table>
+| Function                             | Description               |
+|--------------------------------------|---------------------------|
+| [SDL.getPowerInfo](Sdl-getPowerInfo) | Get the power information |
 
 
-
-
-<h2 >Functions</h2>
-
-
-<table>
-<tr>
-<th>Function </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-getPowerInfo" class="wiki-page">SDL.getPowerInfo</a> </td>
-<td> Get the power information </td>
-</tr>
-</table>

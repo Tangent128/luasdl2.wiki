@@ -1,42 +1,28 @@
+SDL.wasInit
+===========
 
-<h1 >SDL.wasInit</h1>
+Check which subsystems have been initialized.
 
+Function
+--------
 
-<p>Check which subsystems have been initialized.</p>
+### SYNOPSIS
 
+    modules, err = function SDL.wasInit(flags)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   flags, (optional) may be 0 to check all subsystems or [SDL.flags](Sdl-InitFlags)
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   modules, an enumeration table of all subsytems loaded (see [SDL.flags](Sdl-InitFlags))
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">modules, err = <span class="keyword">function</span> SDL.<span class="function">wasInit</span>(flags)
-</span></code></pre>
+### EXAMPLE
 
-<h3 >ARGUMENTS</h3>
+    local modules = SDL.wasInit()
 
-
-<ul>
-<li>flags, (optional) may be 0 to check all subsystems or <a href="Sdl-InitFlags" class="wiki-page">SDL.flags</a></li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>modules, an enumeration table of all subsytems loaded (see <a href="Sdl-InitFlags" class="wiki-page">SDL.flags</a>)</li>
-<li>err, the error message</li>
-</ul>
-
-
-<h3 >EXAMPLE</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">modules</span> = SDL.wasInit()
-
-<span class="keyword">if</span> <span class="keyword">not</span> modules[SDL.flags.Audio] <span class="keyword">then</span>
-<span class="predefined">error</span>(<span class="string"><span class="delimiter">&quot;</span><span class="content">Need audio module</span><span class="delimiter">&quot;</span></span>)
-<span class="keyword">end</span>
-</span></code></pre>
+    if not modules[SDL.flags.Audio] then
+    error("Need audio module")
+    end

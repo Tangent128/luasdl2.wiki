@@ -1,31 +1,21 @@
+SDL.getDesktopDisplayMode
+=========================
 
-<h1 >SDL.getDesktopDisplayMode</h1>
+Get the desktop display mode.
 
+Function
+--------
 
-<p>Get the desktop display mode.</p>
+### SYNOPSIS
 
+    mode, err = function SDL.getDesktopDisplayMode(index)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   index, the display index
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   mode, the display mode (see [DisplayMode](Sdl-DisplayMode))
+-   err, the mode
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">mode, err = <span class="keyword">function</span> SDL.<span class="function">getDesktopDisplayMode</span>(index)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>index, the display index</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>mode, the display mode (see <a href="Sdl-DisplayMode" class="wiki-page">DisplayMode</a>)</li>
-<li>err, the mode</li>
-</ul>

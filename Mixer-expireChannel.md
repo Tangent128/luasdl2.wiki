@@ -1,31 +1,21 @@
+mixer.expireChannel
+===================
 
-<h1 >mixer.expireChannel</h1>
+Halt a channel after a delay.
 
+Function
+--------
 
-<p>Halt a channel after a delay.</p>
+### SYNOPSIS
 
+    n = function mixer.expireChannel(channel, delay)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   channel, the channel
+-   delay, the delay in milliseconds
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   n, the number of channels about to expire
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">n = <span class="keyword">function</span> mixer.<span class="function">expireChannel</span>(channel, delay)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>channel, the channel</li>
-<li>delay, the delay in milliseconds</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>n, the number of channels about to expire</li>
-</ul>

@@ -1,31 +1,21 @@
+Haptic:setGain
+==============
 
-<h1 >Haptic:setGain</h1>
+Set the gain value.
 
+Method
+------
 
-<p>Set the gain value.</p>
+### SYNOPSIS
 
+    ret, err = function Haptic:setGain(value)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   value, the gain value
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> Haptic:<span class="function">setGain</span>(value)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>value, the gain value</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or nil on failure</li>
-<li>err, the error message</li>
-</ul>

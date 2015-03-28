@@ -1,31 +1,21 @@
+SDL.loadWAV\_RW
+===============
 
-<h1 >SDL.loadWAV_RW</h1>
+Load a WAV file from a RWops.
 
+Function
+--------
 
-<p>Load a WAV file from a RWops.</p>
+### SYNOPSIS
 
+    data, err = function SDL.loadWAV_RW(rw)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   rw, the RWops (see RWops)
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   data, the wav data or nil on failure (see [WAV](Sdl-WAV))
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">data, err = <span class="keyword">function</span> SDL.<span class="function">loadWAV_RW</span>(rw)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>rw, the RWops (see <a  class="wiki-page">RWops</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>data, the wav data or nil on failure (see <a href="Sdl-WAV" class="wiki-page">WAV</a>)</li>
-<li>err, the error message</li>
-</ul>

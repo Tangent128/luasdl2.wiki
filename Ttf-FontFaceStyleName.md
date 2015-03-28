@@ -1,22 +1,16 @@
+Font:faceStyleName
+==================
 
-<h1 >Font:faceStyleName</h1>
+Get the face style name.
 
+Method
+------
 
-<p>Get the face style name.</p>
+### SYNOPSIS
 
+    name = function Font:faceStyleName()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   name, the name
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">name = <span class="keyword">function</span> Font:<span class="function">faceStyleName</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>name, the name</li>
-</ul>

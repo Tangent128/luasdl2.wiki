@@ -1,15 +1,11 @@
+SDL.joystickUpdate
+==================
 
-<h1 >SDL.joystickUpdate</h1>
+Update the joystick events.
 
+Function
+--------
 
-<p>Update the joystick events.</p>
+### SYNOPSIS
 
-
-<h2 >Function</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">joystickUpdate</span>()
-</span></code></pre>
+    function SDL.joystickUpdate()

@@ -1,22 +1,16 @@
+SDL.setTextInputRect
+====================
 
-<h1 >SDL.setTextInputRect</h1>
+Set the input text rectangle.
 
+Function
+--------
 
-<p>Set the input text rectangle.</p>
+### SYNOPSIS
 
+    function SDL.setTextInputRect(rect)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   rect, the rectangle (see [Rect](Sdl-Rect))
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">setTextInputRect</span>(rect)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>rect, the rectangle (see <a href="Sdl-Rect" class="wiki-page">Rect</a>)</li>
-</ul>

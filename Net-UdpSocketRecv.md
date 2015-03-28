@@ -1,24 +1,18 @@
+UdpSocket:recv
+==============
 
-<h1 >UdpSocket:recv</h1>
+Receive some data.
 
+Method
+------
 
-<p>Receive some data.</p>
+### SYNOPSIS
 
+    str, length, err = function UdpSocket:recv()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   str, the data or nil on failure
+-   length, the data length or nil on failure
+-   err, the error message
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">str, length, err = <span class="keyword">function</span> UdpSocket:<span class="function">recv</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>str, the data or nil on failure</li>
-<li>length, the data length or nil on failure</li>
-<li>err, the error message</li>
-</ul>

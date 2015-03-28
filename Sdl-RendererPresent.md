@@ -1,15 +1,11 @@
+Renderer:present
+================
 
-<h1 >Renderer:present</h1>
+Present the renderer.
 
+Method
+------
 
-<p>Present the renderer.</p>
+### SYNOPSIS
 
-
-<h2 >Method</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> Renderer:<span class="function">present</span>()
-</span></code></pre>
+    function Renderer:present()

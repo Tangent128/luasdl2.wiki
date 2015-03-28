@@ -1,23 +1,17 @@
+Haptic:unpause
+==============
 
-<h1 >Haptic:unpause</h1>
+Unpause the haptic device.
 
+Method
+------
 
-<p>Unpause the haptic device.</p>
+### SYNOPSIS
 
+    ret, err = function Haptic:unpause()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   ret, true on success or nil on failure
+-   err, the error message
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> Haptic:<span class="function">unpause</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or nil on failure</li>
-<li>err, the error message</li>
-</ul>

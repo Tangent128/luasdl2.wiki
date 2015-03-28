@@ -1,138 +1,52 @@
+Audio
+=====
 
-<h1 >Audio</h1>
+The audio API is designed a bit differently than SDL's one. The audio callback runs in a separate thread which makes hard to share data between the audio callback and the host program.
 
+This API is very complex and you may prefer using [SDL\_mixer](SDL_mixer) instead.
 
-<p>The audio API is designed a bit differently than SDL's one. The audio callback runs in a separate thread which makes hard to share data between the audio callback and the host program.</p>
+Objects
+-------
 
+| Object                         | Description      |
+|--------------------------------|------------------|
+| [AudioDevice](Sdl-AudioDevice) | The audio device |
 
-<p>This API is very complex and you may prefer using <a href="SDL_mixer" class="wiki-page">SDL_mixer</a> instead.</p>
+Types
+-----
 
+| Type                               | Description            |
+|------------------------------------|------------------------|
+| [AudioCallback](Sdl-AudioCallback) | The audio callback     |
+| [WAV](Sdl-WAV)                     | A wav file description |
 
-<h2 >Objects</h2>
+Tables
+------
 
+| Table                              | Description      |
+|------------------------------------|------------------|
+| [SDL.audioFormat](Sdl-AudioFormat) | The audio format |
+| [SDL.audioStatus](Sdl-AudioStatus) | The audio status |
 
-<table>
-<tr>
-<th>Object </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-AudioDevice" class="wiki-page">AudioDevice</a> </td>
-<td> The audio device </td>
-</tr>
-</table>
+Functions
+---------
 
-
-
-
-<h2 >Types</h2>
-
-
-<table>
-<tr>
-<th>Type </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-AudioCallback" class="wiki-page">AudioCallback</a> </td>
-<td> The audio callback </td>
-</tr>
-<tr>
-<td> <a href="Sdl-WAV" class="wiki-page">WAV</a> </td>
-<td> A wav file description </td>
-</tr>
-</table>
-
-
-
-
-<h2 >Tables</h2>
-
-
-<table>
-<tr>
-<th>Table </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-AudioFormat" class="wiki-page">SDL.audioFormat</a> </td>
-<td> The audio format </td>
-</tr>
-<tr>
-<td> <a href="Sdl-AudioStatus" class="wiki-page">SDL.audioStatus</a> </td>
-<td> The audio status </td>
-</tr>
-</table>
+| Function                                               | Description                       |
+|--------------------------------------------------------|-----------------------------------|
+| [SDL.audioInit](Sdl-audioInit)                         | Initialize the audio system       |
+| [SDL.audioQuit](Sdl-audioQuit)                         | Close the audio system            |
+| [SDL.convertAudio](Sdl-convertAudio)                   | Convert audio data                |
+| [SDL.getAudioDeviceName](Sdl-getAudioDeviceName)       | Get an audio device name          |
+| [SDL.getAudioDriver](Sdl-getAudioDriver)               | Get a SDL audio driver name       |
+| [SDL.getAudioStatus](Sdl-getAudioStatus)               | Get the audio status              |
+| [SDL.getCurrentAudioDriver](Sdl-getCurrentAudioDriver) | get the current audio driver name |
+| [SDL.getNumAudioDevices](Sdl-getNumAudioDevices)       | Get the number of audio devices   |
+| [SDL.getNumAudioDrivers](Sdl-getNumAudioDrivers)       | Get the number of audio drivers   |
+| [SDL.loadWAV](Sdl-loadWAV)                             | Load a WAV file                   |
+| [SDL.loadWAV\_RW](Sdl-loadWAV_RW)                      | Load a wav file from a RWops      |
+| [SDL.mixAudio](Sdl-mixAudio)                           | Mix some audio                    |
+| [SDL.mixAudioFormat](Sdl-mixAudioFormat)               | Mix some audio with a format      |
+| [SDL.openAudio](Sdl-openAudio)                         | Open the audio                    |
+| [SDL.openAudioDevice](Sdl-openAudioDevice)             | open an audio device              |
 
 
-
-
-<h2 >Functions</h2>
-
-
-<table>
-<tr>
-<th>Function </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-audioInit" class="wiki-page">SDL.audioInit</a> </td>
-<td> Initialize the audio system </td>
-</tr>
-<tr>
-<td> <a href="Sdl-audioQuit" class="wiki-page">SDL.audioQuit</a> </td>
-<td> Close the audio system </td>
-</tr>
-<tr>
-<td> <a href="Sdl-convertAudio" class="wiki-page">SDL.convertAudio</a> </td>
-<td> Convert audio data </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getAudioDeviceName" class="wiki-page">SDL.getAudioDeviceName</a> </td>
-<td> Get an audio device name </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getAudioDriver" class="wiki-page">SDL.getAudioDriver</a> </td>
-<td> Get a SDL audio driver name </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getAudioStatus" class="wiki-page">SDL.getAudioStatus</a> </td>
-<td> Get the audio status </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getCurrentAudioDriver" class="wiki-page">SDL.getCurrentAudioDriver</a> </td>
-<td> get the current audio driver name </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getNumAudioDevices" class="wiki-page">SDL.getNumAudioDevices</a> </td>
-<td> Get the number of audio devices </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getNumAudioDrivers" class="wiki-page">SDL.getNumAudioDrivers</a> </td>
-<td> Get the number of audio drivers </td>
-</tr>
-<tr>
-<td> <a href="Sdl-loadWAV" class="wiki-page">SDL.loadWAV</a> </td>
-<td> Load a WAV file </td>
-</tr>
-<tr>
-<td> <a href="Sdl-loadWAV_RW" class="wiki-page">SDL.loadWAV_RW</a> </td>
-<td> Load a wav file from a RWops </td>
-</tr>
-<tr>
-<td> <a href="Sdl-mixAudio" class="wiki-page">SDL.mixAudio</a> </td>
-<td> Mix some audio </td>
-</tr>
-<tr>
-<td> <a href="Sdl-mixAudioFormat" class="wiki-page">SDL.mixAudioFormat</a> </td>
-<td> Mix some audio with a format </td>
-</tr>
-<tr>
-<td> <a href="Sdl-openAudio" class="wiki-page">SDL.openAudio</a> </td>
-<td> Open the audio </td>
-</tr>
-<tr>
-<td> <a href="Sdl-openAudioDevice" class="wiki-page">SDL.openAudioDevice</a> </td>
-<td> open an audio device </td>
-</tr>
-</table>

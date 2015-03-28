@@ -1,23 +1,17 @@
+Surface:getBlendMode
+====================
 
-<h1 >Surface:getBlendMode</h1>
+Get the blend mode.
 
+Method
+------
 
-<p>Get the blend mode.</p>
+### SYNOPSIS
 
+    mod, err = function Surface:getBlendMode()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   mod, the value (see [SDL.blendMode](Sdl-BlendMode))
+-   err, the error message
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">mod, err = <span class="keyword">function</span> Surface:<span class="function">getBlendMode</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>mod, the value (see <a href="Sdl-BlendMode" class="wiki-page">SDL.blendMode</a>)</li>
-<li>err, the error message</li>
-</ul>

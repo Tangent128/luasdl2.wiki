@@ -1,211 +1,76 @@
+API Reference
+=============
 
-<h1 >API Reference</h1>
+The following categories are the available group of SDL functions. They all belong to the SDL module.
 
+Module
+------
 
-<p>The following categories are the available group of SDL functions. They all belong to the SDL module.</p>
+    local SDL = require "SDL" 
 
+Categories
+----------
 
-<h2 >Module</h2>
+### Basics
 
+| Category                                      | Description                    |
+|-----------------------------------------------|--------------------------------|
+| [Initialization](Sdl-category-initialization) | Initialize SDL and its modules |
+| [Errors](Sdl-category-error)                  | Error management and reporting |
+| [Logging](Sdl-category-logging)               | Logging functions              |
+| [Hints](Sdl-category-hints)                   | Hints                          |
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">SDL</span> = require <span class="string"><span class="delimiter">&quot;</span><span class="content">SDL</span><span class="delimiter">&quot;</span></span> 
-</span></code></pre>
+### Video and display
 
-<h2 >Categories</h2>
+| Category                          | Description                       |
+|-----------------------------------|-----------------------------------|
+| [Display](Sdl-category-display)   | Display management                |
+| [Window](Sdl-category-window)     | Window management                 |
+| [Texture](Sdl-category-texture)   | Texture creation and manipulation |
+| [Surface](Sdl-category-surface)   | Surface object                    |
+| [Renderer](Sdl-category-renderer) | Renderer management               |
+| [GL](Sdl-category-gl)             | OpenGL management                 |
 
+### System and filesystem
 
-<h3 >Basics</h3>
+| Category                              | Description              |
+|---------------------------------------|--------------------------|
+| [Platform](Sdl-category-platform)     | Platform inspection      |
+| [Power](Sdl-category-power)           | Power management         |
+| [RWops](Sdl-category-rwops)           | Portable file management |
+| [Filesystem](Sdl-category-filesystem) | File system              |
 
+### Threading
 
-<table>
-<tr>
-<th>Category </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-category-initialization" class="wiki-page">Initialization</a> </td>
-<td> Initialize SDL and its modules </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-error" class="wiki-page">Errors</a> </td>
-<td> Error management and reporting </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-logging" class="wiki-page">Logging</a> </td>
-<td> Logging functions </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-hints" class="wiki-page">Hints</a> </td>
-<td> Hints </td>
-</tr>
-</table>
+| Category                          | Description         |
+|-----------------------------------|---------------------|
+| [Threads](Sdl-category-thread)    | Threads             |
+| [Channels](Sdl-category-channels) | Per thread messages |
+| [Timer](Sdl-category-timer)       | Timers              |
 
+### Audio
 
+| Category                    | Description      |
+|-----------------------------|------------------|
+| [Audio](Sdl-category-audio) | Audio management |
 
+### Input and events
 
-<h3 >Video and display</h3>
+| Category                          | Description                 |
+|-----------------------------------|-----------------------------|
+| [Events](Sdl-category-event)      | General events functions    |
+| [Mouse](Sdl-category-mouse)       | Mouse handling              |
+| [Keyboard](Sdl-category-keyboard) | Keyboard handling and input |
+| [Joystick](Sdl-category-joystick) | Joystick input              |
+| [Haptic](Sdl-category-haptic)     | Force feedback support      |
 
+### Geometry and basic types
 
-<table>
-<tr>
-<th>Category </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-category-display" class="wiki-page">Display</a> </td>
-<td> Display management </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-window" class="wiki-page">Window</a> </td>
-<td> Window management </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-texture" class="wiki-page">Texture</a> </td>
-<td> Texture creation and manipulation </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-surface" class="wiki-page">Surface</a> </td>
-<td> Surface object </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-renderer" class="wiki-page">Renderer</a> </td>
-<td> Renderer management </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-gl" class="wiki-page">GL</a> </td>
-<td> OpenGL management </td>
-</tr>
-</table>
+| Category                            | Description             |
+|-------------------------------------|-------------------------|
+| [Rectangle](Sdl-category-rectangle) | How to manage SDL\_Rect |
+| [Color](Sdl-category-color)         | How to deal with colors |
+| [Point](Sdl-category-point)         | How to use points       |
+| [Line](Sdl-category-line)           | Line management         |
 
 
-
-
-<h3 >System and filesystem</h3>
-
-
-<table>
-<tr>
-<th>Category </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-category-platform" class="wiki-page">Platform</a> </td>
-<td> Platform inspection </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-power" class="wiki-page">Power</a> </td>
-<td> Power management </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-rwops" class="wiki-page">RWops</a> </td>
-<td> Portable file management </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-filesystem" class="wiki-page">Filesystem</a> </td>
-<td> File system </td>
-</tr>
-</table>
-
-
-
-
-<h3 >Threading</h3>
-
-
-<table>
-<tr>
-<th>Category </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-category-thread" class="wiki-page">Threads</a> </td>
-<td> Threads </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-channels" class="wiki-page">Channels</a> </td>
-<td> Per thread messages </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-timer" class="wiki-page">Timer</a> </td>
-<td> Timers </td>
-</tr>
-</table>
-
-
-
-
-<h3 >Audio</h3>
-
-
-<table>
-<tr>
-<th>Category </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-category-audio" class="wiki-page">Audio</a> </td>
-<td> Audio management </td>
-</tr>
-</table>
-
-
-
-
-<h3 >Input and events</h3>
-
-
-<table>
-<tr>
-<th>Category </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-category-event" class="wiki-page">Events</a> </td>
-<td> General events functions </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-mouse" class="wiki-page">Mouse</a> </td>
-<td> Mouse handling </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-keyboard" class="wiki-page">Keyboard</a> </td>
-<td> Keyboard handling and input </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-joystick" class="wiki-page">Joystick</a> </td>
-<td> Joystick input </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-haptic" class="wiki-page">Haptic</a> </td>
-<td> Force feedback support </td>
-</tr>
-</table>
-
-
-
-
-<h3 >Geometry and basic types</h3>
-
-
-<table>
-<tr>
-<th>Category </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-category-rectangle" class="wiki-page">Rectangle</a> </td>
-<td> How to manage SDL_Rect </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-color" class="wiki-page">Color</a> </td>
-<td> How to deal with colors </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-point" class="wiki-page">Point</a></td>
-<td> How to use points </td>
-</tr>
-<tr>
-<td> <a href="Sdl-category-line" class="wiki-page">Line</a> </td>
-<td> Line management </td>
-</tr>
-</table>

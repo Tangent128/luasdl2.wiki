@@ -1,83 +1,56 @@
+SDL.addTimer
+============
 
-<h1 >SDL.addTimer</h1>
+Add timer which will be at a specific interval.
 
+You can pass optional parameters to the thread source except userdata and functions.
 
-<p>Add timer which will be at a specific interval.</p>
+Function
+--------
 
+### SYNOPSIS
 
-<p>You can pass optional parameters to the thread source except userdata and functions.</p>
+    timer, err = function SDL.addTimer(interval, path)
 
+### ARGUMENTS
 
-<h2 >Function</h2>
+-   interval, the timer delay in milliseconds
+-   path, the path to the file (must match [TimerCallback](Sdl-TimerCallback))
 
+### RETURNS
 
-<h3 >SYNOPSIS</h3>
+-   a [Timer](Sdl-TimerObject) object or nil
+-   the error message
 
+### EXAMPLES
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">timer, err = <span class="keyword">function</span> SDL.<span class="function">addTimer</span>(interval, path)
-</span></code></pre>
+    local t = SDL.addTimer(1000, "check.lua")
 
-<h3 >ARGUMENTS</h3>
+Function
+--------
 
+### SYNOPSIS
 
-<ul>
-<li>interval, the timer delay in milliseconds</li>
-<li>path, the path to the file (must match <a href="Sdl-TimerCallback" class="wiki-page">TimerCallback</a>)</li>
-</ul>
+    function SDL.addTimer(interval, func)
 
+### ARGUMENTS
 
-<h3 >RETURNS</h3>
+-   interval, the timer delay in milliseconds
+-   func, the function to be called (must match [TimerCallback](Sdl-TimerCallback))
 
+### RETURNS
 
-<ul>
-<li>a <a href="Sdl-TimerObject" class="wiki-page">Timer</a> object or nil</li>
-<li>the error message</li>
-</ul>
+-   a [Timer](Sdl-TimerObject) object or nil
+-   the error message
 
+### EXAMPLES
 
-<h3 >EXAMPLES</h3>
+    local function job(interval)
+    while true do
+    print("...")
+    end
 
+    return interval
+    end
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">t</span> = SDL.addTimer(<span class="integer">1000</span>, <span class="string"><span class="delimiter">&quot;</span><span class="content">check.lua</span><span class="delimiter">&quot;</span></span>)
-</span></code></pre>
-
-<h2 >Function</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">addTimer</span>(interval, func)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>interval, the timer delay in milliseconds</li>
-<li>func, the function to be called (must match <a href="Sdl-TimerCallback" class="wiki-page">TimerCallback</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>a <a href="Sdl-TimerObject" class="wiki-page">Timer</a> object or nil</li>
-<li>the error message</li>
-</ul>
-
-
-<h3 >EXAMPLES</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="keyword">function</span> <span class="function">job</span>(interval)
-<span class="keyword">while</span> <span class="predefined-constant">true</span> <span class="keyword">do</span>
-<span class="predefined">print</span>(<span class="string"><span class="delimiter">&quot;</span><span class="content">...</span><span class="delimiter">&quot;</span></span>)
-<span class="keyword">end</span>
-
-<span class="keyword">return</span> interval
-<span class="keyword">end</span>
-
-<span class="keyword">local</span> <span class="local-variable">t</span> = SDL.addTimer(<span class="integer">1000</span>, job)
-</span></code></pre>
+    local t = SDL.addTimer(1000, job)

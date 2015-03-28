@@ -1,52 +1,35 @@
+SDL.logSetOutputFunction
+========================
 
-<h1 >SDL.logSetOutputFunction</h1>
+Use this function to replace the default log output function with one of your own.
 
+Function
+--------
 
-<p>Use this function to replace the default log output function with one of your own.</p>
+### SYNOPSIS
 
+    function SDL.logSetOutputFunction(output)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   output, the output function see below
 
-<h3 >SYNOPSIS</h3>
+### REMARKS
 
+The output function must have the following signature:
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">logSetOutputFunction</span>(output)
-</span></code></pre>
+    function (category, priority, message)
 
-<h3 >ARGUMENTS</h3>
+Where arguments are:
 
+-   category, the priority (see [SDL.logCategory](Sdl-LogCategory))
+-   priority, the category (see [SDL.logPriority](Sdl-LogPriority))
+-   message, the message
 
-<ul>
-<li>output, the output function see below</li>
-</ul>
+### EXAMPLES
 
-
-<h3 >REMARKS</h3>
-
-
-<p>The output function must have the following signature:</p>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> (category, priority, message)
-</span></code></pre>
-
-<p>Where arguments are:</p>
-
-
-<ul>
-<li>category, the priority (see <a href="Sdl-LogCategory" class="wiki-page">SDL.logCategory</a>)</li>
-<li>priority, the category (see <a href="Sdl-LogPriority" class="wiki-page">SDL.logPriority</a>)</li>
-<li>message, the message</li>
-</ul>
-
-
-<h3 >EXAMPLES</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">SDL.logSetOutputFunction(
-<span class="keyword">function</span> (category, priority, message)
-<span class="comment">-- Do what you want with category, priority and message</span>
-<span class="keyword">end</span>
-)
-</span></code></pre>
+    SDL.logSetOutputFunction(
+    function (category, priority, message)
+    -- Do what you want with category, priority and message
+    end
+    )

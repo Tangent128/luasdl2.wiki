@@ -1,22 +1,16 @@
+AudioDevice:status
+==================
 
-<h1 >AudioDevice:status</h1>
+Get the audio status.
 
+Method
+------
 
-<p>Get the audio status.</p>
+### SYNOPSIS
 
+    status = function AudioDevice:status()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   status, the audio status (see [SDL.audioStatus](Sdl-AudioStatus))
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">status = <span class="keyword">function</span> AudioDevice:<span class="function">status</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>status, the audio status (see <a href="Sdl-AudioStatus" class="wiki-page">SDL.audioStatus</a>)</li>
-</ul>

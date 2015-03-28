@@ -1,31 +1,21 @@
+Channel:push
+============
 
-<h1 >Channel:push</h1>
+Push a value to the queue. This function also signals the arrival of the value to waiting threads.
 
+Method
+------
 
-<p>Push a value to the queue. This function also signals the arrival of the value to waiting threads.</p>
+### SYNOPSIS
 
+    ret, err = function Channel:push(value)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   value, the value
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> Channel:<span class="function">push</span>(value)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>value, the value</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or nil on failure</li>
-<li>err, the error message</li>
-</ul>

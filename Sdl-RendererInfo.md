@@ -1,34 +1,28 @@
+RendererInfo
+============
 
-<h1 >RendererInfo</h1>
+The renderer information.
 
+Table
+-----
 
-<p>The renderer information.</p>
+### SYNOPSIS
 
+    local info = {
+        name,
+        flags,
+        numTextureFormats,
+        maxTextureWidth,
+        maxTextureHeight,
+        textureFormats
+    }
 
-<h2 >Table</h2>
+### FIELDS
 
+-   **name**, (string) the name
+-   **flags**, (table enum) the renderer flags (see [SDL.rendererFlags](Sdl-RendererFlags))
+-   **numTextureFormats**, (int) number of texture formats
+-   **maxTextureWidth**, (int) the maximum texture width
+-   **maxTextureHeight**, (int) the maximum height
+-   **textureFormats**, (int [16]) a sequence table of 16 entries of pixel format (see [SDL.pixelFormat](Sdl-PixelFormat))
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">info</span> = <span class="map"><span class="delimiter">{</span>
-    name,
-    flags,
-    numTextureFormats,
-    maxTextureWidth,
-    maxTextureHeight,
-    textureFormats
-<span class="delimiter">}</span></span>
-</span></code></pre>
-
-<h3 >FIELDS</h3>
-
-
-<ul>
-<li><strong>name</strong>, (string) the name</li>
-<li><strong>flags</strong>, (table enum) the renderer flags (see <a href="Sdl-RendererFlags" class="wiki-page">SDL.rendererFlags</a>)</li>
-<li><strong>numTextureFormats</strong>, (int) number of texture formats</li>
-<li><strong>maxTextureWidth</strong>, (int) the maximum texture width</li>
-<li><strong>maxTextureHeight</strong>, (int) the maximum height</li>
-<li><strong>textureFormats</strong>, (int [16]) a sequence table of 16 entries of pixel format (see <a href="Sdl-PixelFormat" class="wiki-page">SDL.pixelFormat</a>)</li>
-</ul>

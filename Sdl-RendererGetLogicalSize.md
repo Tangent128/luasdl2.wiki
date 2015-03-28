@@ -1,23 +1,17 @@
+Renderer:getLogicalSize
+=======================
 
-<h1 >Renderer:getLogicalSize</h1>
+Get device independent resolution for rendering.
 
+Method
+------
 
-<p>Get device independent resolution for rendering.</p>
+### SYNOPSIS
 
+    w, h = function Renderer:getLogicalSize()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   w, the width
+-   h, the height
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">w, h = <span class="keyword">function</span> Renderer:<span class="function">getLogicalSize</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>w, the width</li>
-<li>h, the height</li>
-</ul>

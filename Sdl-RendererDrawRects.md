@@ -1,31 +1,21 @@
+Renderer:drawRects
+==================
 
-<h1 >Renderer:drawRects</h1>
+Draw rectangles.
 
+Method
+------
 
-<p>Draw rectangles.</p>
+### SYNOPSIS
 
+    ret, err = function Renderer:drawRects(rects)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   rects, the rectangles (see [Rects](Sdl-Rects))
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or false
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> Renderer:<span class="function">drawRects</span>(rects)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>rects, the rectangles (see <a href="Sdl-Rects" class="wiki-page">Rects</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or false</li>
-<li>err, the error message</li>
-</ul>

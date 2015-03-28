@@ -1,504 +1,498 @@
+SDL.scancode
+============
 
-<h1 >SDL.scancode</h1>
+Scancodes.
 
+Enum
+----
 
-<p>Scancodes.</p>
+### SYNOPSIS
 
+    SDL.scancode = {
+        Unknown,
+        A,
+        B,
+        C,
+        D,
+        E,
+        F,
+        G,
+        H,
+        I,
+        J,
+        K,
+        L,
+        M,
+        N,
+        O,
+        P,
+        Q,
+        R,
+        S,
+        T,
+        U,
+        V,
+        W,
+        X,
+        Y,
+        Z,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    0,
+        Return,
+        Escape,
+        Backspace,
+        Tab,
+        Space,
+        Minus,
+        Equals,
+        LeftBracket,
+        RightBracked,
+        Backslash,
+        NonUShash,
+        SemiColon,
+        Apostrophe,
+        Grave,
+        Comma,
+        Period,
+        Slash,
+        CapsLock,
+        F1,
+        F2,
+        F3,
+        F4,
+        F5,
+        F6,
+        F7,
+        F8,
+        F9,
+        F10,
+        F11,
+        F12,
+        PrintScreen,
+        ScrollLock,
+        Pause,
+        Insert,
+        Home,
+        PageUp,
+        Delete,
+        End,
+        PageDown,
+        Right,
+        Left,
+        Down,
+        Up,
+        NumlockClear,
+        KPDivide,
+        KPMultiply,
+        KPMinus,
+        KPPlus,
+        KPEnter,
+        KP1,
+        KP2,
+        KP3,
+        KP4,
+        KP5,
+        KP6,
+        KP7,
+        KP8,
+        KP9,
+        KP0,
+        KPPeriod,
+        NonUSBackslash,
+        Application,
+        Power,
+        KPEquals,
+        F13,
+        F14,
+        F15,
+        F16,
+        F17,
+        F18,
+        F19,
+        F20,
+        F21,
+        F22,
+        F23,
+        F24,
+        Execute,
+        Help,
+        Menu,
+        Select,
+        Stop,
+        Again,
+        Undo,
+        Cut,
+        Copy,
+        Paste,
+        Find,
+        Mute,
+        VolumeUp,
+        VolumeDown,
+        Comma,
+        KPEqualsAS400,
+        International1,
+        International2,
+        International3,
+        International4,
+        International5,
+        International6,
+        International7,
+        International8,
+        International9,
+        Lang1,
+        Lang2,
+        Lang3,
+        Lang4,
+        Lang5,
+        Lang6,
+        Lang7,
+        Lang8,
+        Lang9,
+        Alterase,
+        Sysreq,
+        Cancel,
+        Clear,
+        Prior,
+        Return2,
+        Separator,
+        Out,
+        Oper,
+        Clearagain,
+        CrSel,
+        Exsel,
+        KP00,
+        KP000,
+        ThousandsSeparator,
+        DecimalSeparator,
+        CurrencyUnit,
+        CurrencySubUnit,
+        LeftParen,
+        RightParen,
+        LeftBrace,
+        RightBrace,
+        KPTab,
+        KPBackspace,
+        KPA,
+        KPB,
+        KPC,
+        KPD,
+        KPE,
+        KPF,
+        KPXor,
+        KPPower,
+        KPPercent,
+        KPLess,
+        KPGreater,
+        KPAmpersand,
+        KPDblAmpersand,
+        KPVerticalBar,
+        KPDblVerticalBar,
+        KPColon,
+        KPHash,
+        KPSpace,
+        KPAt,
+        KPExclam,
+        KPMemStore,
+        KPMemRecall,
+        KPMemClear,
+        KPMemAdd,
+        KPMemSubstract,
+        KPMemMultiply,
+        KPMemDivide,
+        KPPlusMinus,
+        KPClear,
+        KPClearEntry,
+        KPBinary,
+        KPOctal,
+        KPDecimal,
+        KPHexadecimal,
+        LeftControl,
+        LeftShift,
+        LeftAlt,
+        LeftGUI,
+        RightControl,
+        RightShift,
+        RightAlt,
+        RGUI,
+        Mode,
+        AudioNext,
+        AudioPrev,
+        AudioStop,
+        AudioPlay,
+        AudioMute,
+        MediaSelect,
+        WWW,
+        Mail,
+        Calculator,
+        Computer,
+        ACSearch,
+        ACHome,
+        ACBack,
+        ACForward,
+        ACStop,
+        ACRefresh,
+        ACBookmarks,
+        BrightnessDown,
+        BrightnessUp,
+        DisplaySwitch,
+        KBDIllumToggle,
+        KBDIllumDown,
+        KBDIllumUp,
+        Eject,
+        Sleep,
+        App1,
+        App2,
+    }
 
-<h2 >Enum</h2>
+### VALUES
 
+-   **Unknown**, SDL\_SCANCODE\_UNKNOWN
+-   **A**, SDL\_SCANCODE\_A
+-   **B**, SDL\_SCANCODE\_B
+-   **C**, SDL\_SCANCODE\_C
+-   **D**, SDL\_SCANCODE\_D
+-   **E**, SDL\_SCANCODE\_E
+-   **F**, SDL\_SCANCODE\_F
+-   **G**, SDL\_SCANCODE\_G
+-   **H**, SDL\_SCANCODE\_H
+-   **I**, SDL\_SCANCODE\_I
+-   **J**, SDL\_SCANCODE\_J
+-   **K**, SDL\_SCANCODE\_K
+-   **L**, SDL\_SCANCODE\_L
+-   **M**, SDL\_SCANCODE\_M
+-   **N**, SDL\_SCANCODE\_N
+-   **O**, SDL\_SCANCODE\_O
+-   **P**, SDL\_SCANCODE\_P
+-   **Q**, SDL\_SCANCODE\_Q
+-   **R**, SDL\_SCANCODE\_R
+-   **S**, SDL\_SCANCODE\_S
+-   **T**, SDL\_SCANCODE\_T
+-   **U**, SDL\_SCANCODE\_U
+-   **V**, SDL\_SCANCODE\_V
+-   **W**, SDL\_SCANCODE\_W
+-   **X**, SDL\_SCANCODE\_X
+-   **Y**, SDL\_SCANCODE\_Y
+-   **Z**, SDL\_SCANCODE\_Z
+-   **1**, SDL\_SCANCODE\_1
+-   **2**, SDL\_SCANCODE\_2
+-   **3**, SDL\_SCANCODE\_3
+-   **4**, SDL\_SCANCODE\_4
+-   **5**, SDL\_SCANCODE\_5
+-   **6**, SDL\_SCANCODE\_6
+-   **7**, SDL\_SCANCODE\_7
+-   **8**, SDL\_SCANCODE\_8
+-   **9**, SDL\_SCANCODE\_9
+-   **0**, SDL\_SCANCODE\_0
+-   **Return**, SDL\_SCANCODE\_RETURN
+-   **Escape**, SDL\_SCANCODE\_ESCAPE
+-   **Backspace**, SDL\_SCANCODE\_BACKSPACE
+-   **Tab**, SDL\_SCANCODE\_TAB
+-   **Space**, SDL\_SCANCODE\_SPACE
+-   **Minus**, SDL\_SCANCODE\_MINUS
+-   **Equals**, SDL\_SCANCODE\_EQUALS
+-   **LeftBracket**, SDL\_SCANCODE\_LEFTBRACKET
+-   **RightBracked**, SDL\_SCANCODE\_RIGHTBRACKET
+-   **Backslash**, SDL\_SCANCODE\_BACKSLASH
+-   **NonUShash**, SDL\_SCANCODE\_NONUSHASH
+-   **SemiColon**, SDL\_SCANCODE\_SEMICOLON
+-   **Apostrophe**, SDL\_SCANCODE\_APOSTROPHE
+-   **Grave**, SDL\_SCANCODE\_GRAVE
+-   **Comma**, SDL\_SCANCODE\_COMMA
+-   **Period**, SDL\_SCANCODE\_PERIOD
+-   **Slash**, SDL\_SCANCODE\_SLASH
+-   **CapsLock**, SDL\_SCANCODE\_CAPSLOCK
+-   **F1**, SDL\_SCANCODE\_F1
+-   **F2**, SDL\_SCANCODE\_F2
+-   **F3**, SDL\_SCANCODE\_F3
+-   **F4**, SDL\_SCANCODE\_F4
+-   **F5**, SDL\_SCANCODE\_F5
+-   **F6**, SDL\_SCANCODE\_F6
+-   **F7**, SDL\_SCANCODE\_F7
+-   **F8**, SDL\_SCANCODE\_F8
+-   **F9**, SDL\_SCANCODE\_F9
+-   **F10**, SDL\_SCANCODE\_F10
+-   **F11**, SDL\_SCANCODE\_F11
+-   **F12**, SDL\_SCANCODE\_F12
+-   **PrintScreen**, SDL\_SCANCODE\_PRINTSCREEN
+-   **ScrollLock**, SDL\_SCANCODE\_SCROLLLOCK
+-   **Pause**, SDL\_SCANCODE\_PAUSE
+-   **Insert**, SDL\_SCANCODE\_INSERT
+-   **Home**, SDL\_SCANCODE\_HOME
+-   **PageUp**, SDL\_SCANCODE\_PAGEUP
+-   **Delete**, SDL\_SCANCODE\_DELETE
+-   **End**, SDL\_SCANCODE\_END
+-   **PageDown**, SDL\_SCANCODE\_PAGEDOWN
+-   **Right**, SDL\_SCANCODE\_RIGHT
+-   **Left**, SDL\_SCANCODE\_LEFT
+-   **Down**, SDL\_SCANCODE\_DOWN
+-   **Up**, SDL\_SCANCODE\_UP
+-   **NumlockClear**, SDL\_SCANCODE\_NUMLOCKCLEAR
+-   **KPDivide**, SDL\_SCANCODE\_KP\_DIVIDE
+-   **KPMultiply**, SDL\_SCANCODE\_KP\_MULTIPLY
+-   **KPMinus**, SDL\_SCANCODE\_KP\_MINUS
+-   **KPPlus**, SDL\_SCANCODE\_KP\_PLUS
+-   **KPEnter**, SDL\_SCANCODE\_KP\_ENTER
+-   **KP1**, SDL\_SCANCODE\_KP\_1
+-   **KP2**, SDL\_SCANCODE\_KP\_2
+-   **KP3**, SDL\_SCANCODE\_KP\_3
+-   **KP4**, SDL\_SCANCODE\_KP\_4
+-   **KP5**, SDL\_SCANCODE\_KP\_5
+-   **KP6**, SDL\_SCANCODE\_KP\_6
+-   **KP7**, SDL\_SCANCODE\_KP\_7
+-   **KP8**, SDL\_SCANCODE\_KP\_8
+-   **KP9**, SDL\_SCANCODE\_KP\_9
+-   **KP0**, SDL\_SCANCODE\_KP\_0
+-   **KPPeriod**, SDL\_SCANCODE\_KP\_PERIOD
+-   **NonUSBackslash**, SDL\_SCANCODE\_NONUSBACKSLASH
+-   **Application**, SDL\_SCANCODE\_APPLICATION
+-   **Power**, SDL\_SCANCODE\_POWER
+-   **KPEquals**, SDL\_SCANCODE\_KP\_EQUALS
+-   **F13**, SDL\_SCANCODE\_F13
+-   **F14**, SDL\_SCANCODE\_F14
+-   **F15**, SDL\_SCANCODE\_F15
+-   **F16**, SDL\_SCANCODE\_F16
+-   **F17**, SDL\_SCANCODE\_F17
+-   **F18**, SDL\_SCANCODE\_F18
+-   **F19**, SDL\_SCANCODE\_F19
+-   **F20**, SDL\_SCANCODE\_F20
+-   **F21**, SDL\_SCANCODE\_F21
+-   **F22**, SDL\_SCANCODE\_F22
+-   **F23**, SDL\_SCANCODE\_F23
+-   **F24**, SDL\_SCANCODE\_F24
+-   **Execute**, SDL\_SCANCODE\_EXECUTE
+-   **Help**, SDL\_SCANCODE\_HELP
+-   **Menu**, SDL\_SCANCODE\_MENU
+-   **Select**, SDL\_SCANCODE\_SELECT
+-   **Stop**, SDL\_SCANCODE\_STOP
+-   **Again**, SDL\_SCANCODE\_AGAIN
+-   **Undo**, SDL\_SCANCODE\_UNDO
+-   **Cut**, SDL\_SCANCODE\_CUT
+-   **Copy**, SDL\_SCANCODE\_COPY
+-   **Paste**, SDL\_SCANCODE\_PASTE
+-   **Find**, SDL\_SCANCODE\_FIND
+-   **Mute**, SDL\_SCANCODE\_MUTE
+-   **VolumeUp**, SDL\_SCANCODE\_VOLUMEUP
+-   **VolumeDown**, SDL\_SCANCODE\_VOLUMEDOWN
+-   **Comma**, SDL\_SCANCODE\_KP\_COMMA
+-   **KPEqualsAS400**, SDL\_SCANCODE\_KP\_EQUALSAS400
+-   **International1**, SDL\_SCANCODE\_INTERNATIONAL1
+-   **International2**, SDL\_SCANCODE\_INTERNATIONAL2
+-   **International3**, SDL\_SCANCODE\_INTERNATIONAL3
+-   **International4**, SDL\_SCANCODE\_INTERNATIONAL4
+-   **International5**, SDL\_SCANCODE\_INTERNATIONAL5
+-   **International6**, SDL\_SCANCODE\_INTERNATIONAL6
+-   **International7**, SDL\_SCANCODE\_INTERNATIONAL7
+-   **International8**, SDL\_SCANCODE\_INTERNATIONAL8
+-   **International9**, SDL\_SCANCODE\_INTERNATIONAL9
+-   **Lang1**, SDL\_SCANCODE\_LANG1
+-   **Lang2**, SDL\_SCANCODE\_LANG2
+-   **Lang3**, SDL\_SCANCODE\_LANG3
+-   **Lang4**, SDL\_SCANCODE\_LANG4
+-   **Lang5**, SDL\_SCANCODE\_LANG5
+-   **Lang6**, SDL\_SCANCODE\_LANG6
+-   **Lang7**, SDL\_SCANCODE\_LANG7
+-   **Lang8**, SDL\_SCANCODE\_LANG8
+-   **Lang9**, SDL\_SCANCODE\_LANG9
+-   **Alterase**, SDL\_SCANCODE\_ALTERASE
+-   **Sysreq**, SDL\_SCANCODE\_SYSREQ
+-   **Cancel**, SDL\_SCANCODE\_CANCEL
+-   **Clear**, SDL\_SCANCODE\_CLEAR
+-   **Prior**, SDL\_SCANCODE\_PRIOR
+-   **Return2**, SDL\_SCANCODE\_RETURN2
+-   **Separator**, SDL\_SCANCODE\_SEPARATOR
+-   **Out**, SDL\_SCANCODE\_OUT
+-   **Oper**, SDL\_SCANCODE\_OPER
+-   **Clearagain**, SDL\_SCANCODE\_CLEARAGAIN
+-   **CrSel**, SDL\_SCANCODE\_CRSEL
+-   **Exsel**, SDL\_SCANCODE\_EXSEL
+-   **KP00**, SDL\_SCANCODE\_KP\_00
+-   **KP000**, SDL\_SCANCODE\_KP\_000
+-   **ThousandsSeparator**, SDL\_SCANCODE\_THOUSANDSSEPARATOR
+-   **DecimalSeparator**, SDL\_SCANCODE\_DECIMALSEPARATOR
+-   **CurrencyUnit**, SDL\_SCANCODE\_CURRENCYUNIT
+-   **CurrencySubUnit**, SDL\_SCANCODE\_CURRENCYSUBUNIT
+-   **LeftParen**, SDL\_SCANCODE\_KP\_LEFTPAREN
+-   **RightParen**, SDL\_SCANCODE\_KP\_RIGHTPAREN
+-   **LeftBrace**, SDL\_SCANCODE\_KP\_LEFTBRACE
+-   **RightBrace**, SDL\_SCANCODE\_KP\_RIGHTBRACE
+-   **KPTab**, SDL\_SCANCODE\_KP\_TAB
+-   **KPBackspace**, SDL\_SCANCODE\_KP\_BACKSPACE
+-   **KPA**, SDL\_SCANCODE\_KP\_A
+-   **KPB**, SDL\_SCANCODE\_KP\_B
+-   **KPC**, SDL\_SCANCODE\_KP\_C
+-   **KPD**, SDL\_SCANCODE\_KP\_D
+-   **KPE**, SDL\_SCANCODE\_KP\_E
+-   **KPF**, SDL\_SCANCODE\_KP\_F
+-   **KPXor**, SDL\_SCANCODE\_KP\_XOR
+-   **KPPower**, SDL\_SCANCODE\_KP\_POWER
+-   **KPPercent**, SDL\_SCANCODE\_KP\_PERCENT
+-   **KPLess**, SDL\_SCANCODE\_KP\_LESS
+-   **KPGreater**, SDL\_SCANCODE\_KP\_GREATER
+-   **KPAmpersand**, SDL\_SCANCODE\_KP\_AMPERSAND
+-   **KPDblAmpersand**, SDL\_SCANCODE\_KP\_DBLAMPERSAND
+-   **KPVerticalBar**, SDL\_SCANCODE\_KP\_VERTICALBAR
+-   **KPDblVerticalBar**, SDL\_SCANCODE\_KP\_DBLVERTICALBAR
+-   **KPColon**, SDL\_SCANCODE\_KP\_COLON
+-   **KPHash**, SDL\_SCANCODE\_KP\_HASH
+-   **KPSpace**, SDL\_SCANCODE\_KP\_SPACE
+-   **KPAt**, SDL\_SCANCODE\_KP\_AT
+-   **KPExclam**, SDL\_SCANCODE\_KP\_EXCLAM
+-   **KPMemStore**, SDL\_SCANCODE\_KP\_MEMSTORE
+-   **KPMemRecall**, SDL\_SCANCODE\_KP\_MEMRECALL
+-   **KPMemClear**, SDL\_SCANCODE\_KP\_MEMCLEAR
+-   **KPMemAdd**, SDL\_SCANCODE\_KP\_MEMADD
+-   **KPMemSubstract**, SDL\_SCANCODE\_KP\_MEMSUBTRACT
+-   **KPMemMultiply**, SDL\_SCANCODE\_KP\_MEMMULTIPLY
+-   **KPMemDivide**, SDL\_SCANCODE\_KP\_MEMDIVIDE
+-   **KPPlusMinus**, SDL\_SCANCODE\_KP\_PLUSMINUS
+-   **KPClear**, SDL\_SCANCODE\_KP\_CLEAR
+-   **KPClearEntry**, SDL\_SCANCODE\_KP\_CLEARENTRY
+-   **KPBinary**, SDL\_SCANCODE\_KP\_BINARY
+-   **KPOctal**, SDL\_SCANCODE\_KP\_OCTAL
+-   **KPDecimal**, SDL\_SCANCODE\_KP\_DECIMAL
+-   **KPHexadecimal**, SDL\_SCANCODE\_KP\_HEXADECIMAL
+-   **LeftControl**, SDL\_SCANCODE\_LCTRL
+-   **LeftShift**, SDL\_SCANCODE\_LSHIFT
+-   **LeftAlt**, SDL\_SCANCODE\_LALT
+-   **LeftGUI**, SDL\_SCANCODE\_LGUI
+-   **RightControl**, SDL\_SCANCODE\_RCTRL
+-   **RightShift**, SDL\_SCANCODE\_RSHIFT
+-   **RightAlt**, SDL\_SCANCODE\_RALT
+-   **RGUI**, SDL\_SCANCODE\_RGUI
+-   **Mode**, SDL\_SCANCODE\_MODE
+-   **AudioNext**, SDL\_SCANCODE\_AUDIONEXT
+-   **AudioPrev**, SDL\_SCANCODE\_AUDIOPREV
+-   **AudioStop**, SDL\_SCANCODE\_AUDIOSTOP
+-   **AudioPlay**, SDL\_SCANCODE\_AUDIOPLAY
+-   **AudioMute**, SDL\_SCANCODE\_AUDIOMUTE
+-   **MediaSelect**, SDL\_SCANCODE\_MEDIASELECT
+-   **WWW**, SDL\_SCANCODE\_WWW
+-   **Mail**, SDL\_SCANCODE\_MAIL
+-   **Calculator**, SDL\_SCANCODE\_CALCULATOR
+-   **Computer**, SDL\_SCANCODE\_COMPUTER
+-   **ACSearch**, SDL\_SCANCODE\_AC\_SEARCH
+-   **ACHome**, SDL\_SCANCODE\_AC\_HOME
+-   **ACBack**, SDL\_SCANCODE\_AC\_BACK
+-   **ACForward**, SDL\_SCANCODE\_AC\_FORWARD
+-   **ACStop**, SDL\_SCANCODE\_AC\_STOP
+-   **ACRefresh**, SDL\_SCANCODE\_AC\_REFRESH
+-   **ACBookmarks**, SDL\_SCANCODE\_AC\_BOOKMARKS
+-   **BrightnessDown**, SDL\_SCANCODE\_BRIGHTNESSDOWN
+-   **BrightnessUp**, SDL\_SCANCODE\_BRIGHTNESSUP
+-   **DisplaySwitch**, SDL\_SCANCODE\_DISPLAYSWITCH
+-   **KBDIllumToggle**, SDL\_SCANCODE\_KBDILLUMTOGGLE
+-   **KBDIllumDown**, SDL\_SCANCODE\_KBDILLUMDOWN
+-   **KBDIllumUp**, SDL\_SCANCODE\_KBDILLUMUP
+-   **Eject**, SDL\_SCANCODE\_EJECT
+-   **Sleep**, SDL\_SCANCODE\_SLEEP
+-   **App1**, SDL\_SCANCODE\_APP1
+-   **App2**, SDL\_SCANCODE\_APP2
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">SDL.scancode = <span class="map"><span class="delimiter">{</span>
-    Unknown,
-    A,
-    B,
-    C,
-    D,
-    E,
-    F,
-    G,
-    H,
-    I,
-    J,
-    K,
-    L,
-    M,
-    N,
-    O,
-    P,
-    Q,
-    R,
-    S,
-    T,
-    U,
-    V,
-    W,
-    X,
-    Y,
-    Z,
-<span class="integer">1</span>,
-<span class="integer">2</span>,
-<span class="integer">3</span>,
-<span class="integer">4</span>,
-<span class="integer">5</span>,
-<span class="integer">6</span>,
-<span class="integer">7</span>,
-<span class="integer">8</span>,
-<span class="integer">9</span>,
-<span class="integer">0</span>,
-    Return,
-    Escape,
-    Backspace,
-    Tab,
-    Space,
-    Minus,
-    Equals,
-    LeftBracket,
-    RightBracked,
-    Backslash,
-    NonUShash,
-    SemiColon,
-    Apostrophe,
-    Grave,
-    Comma,
-    Period,
-    Slash,
-    CapsLock,
-    F1,
-    F2,
-    F3,
-    F4,
-    F5,
-    F6,
-    F7,
-    F8,
-    F9,
-    F10,
-    F11,
-    F12,
-    PrintScreen,
-    ScrollLock,
-    Pause,
-    Insert,
-    Home,
-    PageUp,
-    Delete,
-    End,
-    PageDown,
-    Right,
-    Left,
-    Down,
-    Up,
-    NumlockClear,
-    KPDivide,
-    KPMultiply,
-    KPMinus,
-    KPPlus,
-    KPEnter,
-    KP1,
-    KP2,
-    KP3,
-    KP4,
-    KP5,
-    KP6,
-    KP7,
-    KP8,
-    KP9,
-    KP0,
-    KPPeriod,
-    NonUSBackslash,
-    Application,
-    Power,
-    KPEquals,
-    F13,
-    F14,
-    F15,
-    F16,
-    F17,
-    F18,
-    F19,
-    F20,
-    F21,
-    F22,
-    F23,
-    F24,
-    Execute,
-    Help,
-    Menu,
-    Select,
-    Stop,
-    Again,
-    Undo,
-    Cut,
-    Copy,
-    Paste,
-    Find,
-    Mute,
-    VolumeUp,
-    VolumeDown,
-    Comma,
-    KPEqualsAS400,
-    International1,
-    International2,
-    International3,
-    International4,
-    International5,
-    International6,
-    International7,
-    International8,
-    International9,
-    Lang1,
-    Lang2,
-    Lang3,
-    Lang4,
-    Lang5,
-    Lang6,
-    Lang7,
-    Lang8,
-    Lang9,
-    Alterase,
-    Sysreq,
-    Cancel,
-    Clear,
-    Prior,
-    Return2,
-    Separator,
-    Out,
-    Oper,
-    Clearagain,
-    CrSel,
-    Exsel,
-    KP00,
-    KP000,
-    ThousandsSeparator,
-    DecimalSeparator,
-    CurrencyUnit,
-    CurrencySubUnit,
-    LeftParen,
-    RightParen,
-    LeftBrace,
-    RightBrace,
-    KPTab,
-    KPBackspace,
-    KPA,
-    KPB,
-    KPC,
-    KPD,
-    KPE,
-    KPF,
-    KPXor,
-    KPPower,
-    KPPercent,
-    KPLess,
-    KPGreater,
-    KPAmpersand,
-    KPDblAmpersand,
-    KPVerticalBar,
-    KPDblVerticalBar,
-    KPColon,
-    KPHash,
-    KPSpace,
-    KPAt,
-    KPExclam,
-    KPMemStore,
-    KPMemRecall,
-    KPMemClear,
-    KPMemAdd,
-    KPMemSubstract,
-    KPMemMultiply,
-    KPMemDivide,
-    KPPlusMinus,
-    KPClear,
-    KPClearEntry,
-    KPBinary,
-    KPOctal,
-    KPDecimal,
-    KPHexadecimal,
-    LeftControl,
-    LeftShift,
-    LeftAlt,
-    LeftGUI,
-    RightControl,
-    RightShift,
-    RightAlt,
-    RGUI,
-    Mode,
-    AudioNext,
-    AudioPrev,
-    AudioStop,
-    AudioPlay,
-    AudioMute,
-    MediaSelect,
-    WWW,
-    Mail,
-    Calculator,
-    Computer,
-    ACSearch,
-    ACHome,
-    ACBack,
-    ACForward,
-    ACStop,
-    ACRefresh,
-    ACBookmarks,
-    BrightnessDown,
-    BrightnessUp,
-    DisplaySwitch,
-    KBDIllumToggle,
-    KBDIllumDown,
-    KBDIllumUp,
-    Eject,
-    Sleep,
-    App1,
-    App2,
-<span class="delimiter">}</span></span>
-</span></code></pre>
-
-<h3 >VALUES</h3>
-
-
-<ul>
-<li><strong>Unknown</strong>, SDL_SCANCODE_UNKNOWN</li>
-<li><strong>A</strong>, SDL_SCANCODE_A</li>
-<li><strong>B</strong>, SDL_SCANCODE_B</li>
-<li><strong>C</strong>, SDL_SCANCODE_C</li>
-<li><strong>D</strong>, SDL_SCANCODE_D</li>
-<li><strong>E</strong>, SDL_SCANCODE_E</li>
-<li><strong>F</strong>, SDL_SCANCODE_F</li>
-<li><strong>G</strong>, SDL_SCANCODE_G</li>
-<li><strong>H</strong>, SDL_SCANCODE_H</li>
-<li><strong>I</strong>, SDL_SCANCODE_I</li>
-<li><strong>J</strong>, SDL_SCANCODE_J</li>
-<li><strong>K</strong>, SDL_SCANCODE_K</li>
-<li><strong>L</strong>, SDL_SCANCODE_L</li>
-<li><strong>M</strong>, SDL_SCANCODE_M</li>
-<li><strong>N</strong>, SDL_SCANCODE_N</li>
-<li><strong>O</strong>, SDL_SCANCODE_O</li>
-<li><strong>P</strong>, SDL_SCANCODE_P</li>
-<li><strong>Q</strong>, SDL_SCANCODE_Q</li>
-<li><strong>R</strong>, SDL_SCANCODE_R</li>
-<li><strong>S</strong>, SDL_SCANCODE_S</li>
-<li><strong>T</strong>, SDL_SCANCODE_T</li>
-<li><strong>U</strong>, SDL_SCANCODE_U</li>
-<li><strong>V</strong>, SDL_SCANCODE_V</li>
-<li><strong>W</strong>, SDL_SCANCODE_W</li>
-<li><strong>X</strong>, SDL_SCANCODE_X</li>
-<li><strong>Y</strong>, SDL_SCANCODE_Y</li>
-<li><strong>Z</strong>, SDL_SCANCODE_Z</li>
-<li><strong>1</strong>, SDL_SCANCODE_1</li>
-<li><strong>2</strong>, SDL_SCANCODE_2</li>
-<li><strong>3</strong>, SDL_SCANCODE_3</li>
-<li><strong>4</strong>, SDL_SCANCODE_4</li>
-<li><strong>5</strong>, SDL_SCANCODE_5</li>
-<li><strong>6</strong>, SDL_SCANCODE_6</li>
-<li><strong>7</strong>, SDL_SCANCODE_7</li>
-<li><strong>8</strong>, SDL_SCANCODE_8</li>
-<li><strong>9</strong>, SDL_SCANCODE_9</li>
-<li><strong>0</strong>, SDL_SCANCODE_0</li>
-<li><strong>Return</strong>, SDL_SCANCODE_RETURN</li>
-<li><strong>Escape</strong>, SDL_SCANCODE_ESCAPE</li>
-<li><strong>Backspace</strong>, SDL_SCANCODE_BACKSPACE</li>
-<li><strong>Tab</strong>, SDL_SCANCODE_TAB</li>
-<li><strong>Space</strong>, SDL_SCANCODE_SPACE</li>
-<li><strong>Minus</strong>, SDL_SCANCODE_MINUS</li>
-<li><strong>Equals</strong>, SDL_SCANCODE_EQUALS</li>
-<li><strong>LeftBracket</strong>, SDL_SCANCODE_LEFTBRACKET</li>
-<li><strong>RightBracked</strong>, SDL_SCANCODE_RIGHTBRACKET</li>
-<li><strong>Backslash</strong>, SDL_SCANCODE_BACKSLASH</li>
-<li><strong>NonUShash</strong>, SDL_SCANCODE_NONUSHASH</li>
-<li><strong>SemiColon</strong>, SDL_SCANCODE_SEMICOLON</li>
-<li><strong>Apostrophe</strong>, SDL_SCANCODE_APOSTROPHE</li>
-<li><strong>Grave</strong>, SDL_SCANCODE_GRAVE</li>
-<li><strong>Comma</strong>, SDL_SCANCODE_COMMA</li>
-<li><strong>Period</strong>, SDL_SCANCODE_PERIOD</li>
-<li><strong>Slash</strong>, SDL_SCANCODE_SLASH</li>
-<li><strong>CapsLock</strong>, SDL_SCANCODE_CAPSLOCK</li>
-<li><strong>F1</strong>, SDL_SCANCODE_F1</li>
-<li><strong>F2</strong>, SDL_SCANCODE_F2</li>
-<li><strong>F3</strong>, SDL_SCANCODE_F3</li>
-<li><strong>F4</strong>, SDL_SCANCODE_F4</li>
-<li><strong>F5</strong>, SDL_SCANCODE_F5</li>
-<li><strong>F6</strong>, SDL_SCANCODE_F6</li>
-<li><strong>F7</strong>, SDL_SCANCODE_F7</li>
-<li><strong>F8</strong>, SDL_SCANCODE_F8</li>
-<li><strong>F9</strong>, SDL_SCANCODE_F9</li>
-<li><strong>F10</strong>, SDL_SCANCODE_F10</li>
-<li><strong>F11</strong>, SDL_SCANCODE_F11</li>
-<li><strong>F12</strong>, SDL_SCANCODE_F12</li>
-<li><strong>PrintScreen</strong>, SDL_SCANCODE_PRINTSCREEN</li>
-<li><strong>ScrollLock</strong>, SDL_SCANCODE_SCROLLLOCK</li>
-<li><strong>Pause</strong>, SDL_SCANCODE_PAUSE</li>
-<li><strong>Insert</strong>, SDL_SCANCODE_INSERT</li>
-<li><strong>Home</strong>, SDL_SCANCODE_HOME</li>
-<li><strong>PageUp</strong>, SDL_SCANCODE_PAGEUP</li>
-<li><strong>Delete</strong>, SDL_SCANCODE_DELETE</li>
-<li><strong>End</strong>, SDL_SCANCODE_END</li>
-<li><strong>PageDown</strong>, SDL_SCANCODE_PAGEDOWN</li>
-<li><strong>Right</strong>, SDL_SCANCODE_RIGHT</li>
-<li><strong>Left</strong>, SDL_SCANCODE_LEFT</li>
-<li><strong>Down</strong>, SDL_SCANCODE_DOWN</li>
-<li><strong>Up</strong>, SDL_SCANCODE_UP</li>
-<li><strong>NumlockClear</strong>, SDL_SCANCODE_NUMLOCKCLEAR</li>
-<li><strong>KPDivide</strong>, SDL_SCANCODE_KP_DIVIDE</li>
-<li><strong>KPMultiply</strong>, SDL_SCANCODE_KP_MULTIPLY</li>
-<li><strong>KPMinus</strong>, SDL_SCANCODE_KP_MINUS</li>
-<li><strong>KPPlus</strong>, SDL_SCANCODE_KP_PLUS</li>
-<li><strong>KPEnter</strong>, SDL_SCANCODE_KP_ENTER</li>
-<li><strong>KP1</strong>, SDL_SCANCODE_KP_1</li>
-<li><strong>KP2</strong>, SDL_SCANCODE_KP_2</li>
-<li><strong>KP3</strong>, SDL_SCANCODE_KP_3</li>
-<li><strong>KP4</strong>, SDL_SCANCODE_KP_4</li>
-<li><strong>KP5</strong>, SDL_SCANCODE_KP_5</li>
-<li><strong>KP6</strong>, SDL_SCANCODE_KP_6</li>
-<li><strong>KP7</strong>, SDL_SCANCODE_KP_7</li>
-<li><strong>KP8</strong>, SDL_SCANCODE_KP_8</li>
-<li><strong>KP9</strong>, SDL_SCANCODE_KP_9</li>
-<li><strong>KP0</strong>, SDL_SCANCODE_KP_0</li>
-<li><strong>KPPeriod</strong>, SDL_SCANCODE_KP_PERIOD</li>
-<li><strong>NonUSBackslash</strong>, SDL_SCANCODE_NONUSBACKSLASH</li>
-<li><strong>Application</strong>, SDL_SCANCODE_APPLICATION</li>
-<li><strong>Power</strong>, SDL_SCANCODE_POWER</li>
-<li><strong>KPEquals</strong>, SDL_SCANCODE_KP_EQUALS</li>
-<li><strong>F13</strong>, SDL_SCANCODE_F13</li>
-<li><strong>F14</strong>, SDL_SCANCODE_F14</li>
-<li><strong>F15</strong>, SDL_SCANCODE_F15</li>
-<li><strong>F16</strong>, SDL_SCANCODE_F16</li>
-<li><strong>F17</strong>, SDL_SCANCODE_F17</li>
-<li><strong>F18</strong>, SDL_SCANCODE_F18</li>
-<li><strong>F19</strong>, SDL_SCANCODE_F19</li>
-<li><strong>F20</strong>, SDL_SCANCODE_F20</li>
-<li><strong>F21</strong>, SDL_SCANCODE_F21</li>
-<li><strong>F22</strong>, SDL_SCANCODE_F22</li>
-<li><strong>F23</strong>, SDL_SCANCODE_F23</li>
-<li><strong>F24</strong>, SDL_SCANCODE_F24</li>
-<li><strong>Execute</strong>, SDL_SCANCODE_EXECUTE</li>
-<li><strong>Help</strong>, SDL_SCANCODE_HELP</li>
-<li><strong>Menu</strong>, SDL_SCANCODE_MENU</li>
-<li><strong>Select</strong>, SDL_SCANCODE_SELECT</li>
-<li><strong>Stop</strong>, SDL_SCANCODE_STOP</li>
-<li><strong>Again</strong>, SDL_SCANCODE_AGAIN</li>
-<li><strong>Undo</strong>, SDL_SCANCODE_UNDO</li>
-<li><strong>Cut</strong>, SDL_SCANCODE_CUT</li>
-<li><strong>Copy</strong>, SDL_SCANCODE_COPY</li>
-<li><strong>Paste</strong>, SDL_SCANCODE_PASTE</li>
-<li><strong>Find</strong>, SDL_SCANCODE_FIND</li>
-<li><strong>Mute</strong>, SDL_SCANCODE_MUTE</li>
-<li><strong>VolumeUp</strong>, SDL_SCANCODE_VOLUMEUP</li>
-<li><strong>VolumeDown</strong>, SDL_SCANCODE_VOLUMEDOWN</li>
-<li><strong>Comma</strong>, SDL_SCANCODE_KP_COMMA</li>
-<li><strong>KPEqualsAS400</strong>, SDL_SCANCODE_KP_EQUALSAS400</li>
-<li><strong>International1</strong>, SDL_SCANCODE_INTERNATIONAL1</li>
-<li><strong>International2</strong>, SDL_SCANCODE_INTERNATIONAL2</li>
-<li><strong>International3</strong>, SDL_SCANCODE_INTERNATIONAL3</li>
-<li><strong>International4</strong>, SDL_SCANCODE_INTERNATIONAL4</li>
-<li><strong>International5</strong>, SDL_SCANCODE_INTERNATIONAL5</li>
-<li><strong>International6</strong>, SDL_SCANCODE_INTERNATIONAL6</li>
-<li><strong>International7</strong>, SDL_SCANCODE_INTERNATIONAL7</li>
-<li><strong>International8</strong>, SDL_SCANCODE_INTERNATIONAL8</li>
-<li><strong>International9</strong>, SDL_SCANCODE_INTERNATIONAL9</li>
-<li><strong>Lang1</strong>, SDL_SCANCODE_LANG1</li>
-<li><strong>Lang2</strong>, SDL_SCANCODE_LANG2</li>
-<li><strong>Lang3</strong>, SDL_SCANCODE_LANG3</li>
-<li><strong>Lang4</strong>, SDL_SCANCODE_LANG4</li>
-<li><strong>Lang5</strong>, SDL_SCANCODE_LANG5</li>
-<li><strong>Lang6</strong>, SDL_SCANCODE_LANG6</li>
-<li><strong>Lang7</strong>, SDL_SCANCODE_LANG7</li>
-<li><strong>Lang8</strong>, SDL_SCANCODE_LANG8</li>
-<li><strong>Lang9</strong>, SDL_SCANCODE_LANG9</li>
-<li><strong>Alterase</strong>, SDL_SCANCODE_ALTERASE</li>
-<li><strong>Sysreq</strong>, SDL_SCANCODE_SYSREQ</li>
-<li><strong>Cancel</strong>, SDL_SCANCODE_CANCEL</li>
-<li><strong>Clear</strong>, SDL_SCANCODE_CLEAR</li>
-<li><strong>Prior</strong>, SDL_SCANCODE_PRIOR</li>
-<li><strong>Return2</strong>, SDL_SCANCODE_RETURN2</li>
-<li><strong>Separator</strong>, SDL_SCANCODE_SEPARATOR</li>
-<li><strong>Out</strong>, SDL_SCANCODE_OUT</li>
-<li><strong>Oper</strong>, SDL_SCANCODE_OPER</li>
-<li><strong>Clearagain</strong>, SDL_SCANCODE_CLEARAGAIN</li>
-<li><strong>CrSel</strong>, SDL_SCANCODE_CRSEL</li>
-<li><strong>Exsel</strong>, SDL_SCANCODE_EXSEL</li>
-<li><strong>KP00</strong>, SDL_SCANCODE_KP_00</li>
-<li><strong>KP000</strong>, SDL_SCANCODE_KP_000</li>
-<li><strong>ThousandsSeparator</strong>, SDL_SCANCODE_THOUSANDSSEPARATOR</li>
-<li><strong>DecimalSeparator</strong>, SDL_SCANCODE_DECIMALSEPARATOR</li>
-<li><strong>CurrencyUnit</strong>, SDL_SCANCODE_CURRENCYUNIT</li>
-<li><strong>CurrencySubUnit</strong>, SDL_SCANCODE_CURRENCYSUBUNIT</li>
-<li><strong>LeftParen</strong>, SDL_SCANCODE_KP_LEFTPAREN</li>
-<li><strong>RightParen</strong>, SDL_SCANCODE_KP_RIGHTPAREN</li>
-<li><strong>LeftBrace</strong>, SDL_SCANCODE_KP_LEFTBRACE</li>
-<li><strong>RightBrace</strong>, SDL_SCANCODE_KP_RIGHTBRACE</li>
-<li><strong>KPTab</strong>, SDL_SCANCODE_KP_TAB</li>
-<li><strong>KPBackspace</strong>, SDL_SCANCODE_KP_BACKSPACE</li>
-<li><strong>KPA</strong>, SDL_SCANCODE_KP_A</li>
-<li><strong>KPB</strong>, SDL_SCANCODE_KP_B</li>
-<li><strong>KPC</strong>, SDL_SCANCODE_KP_C</li>
-<li><strong>KPD</strong>, SDL_SCANCODE_KP_D</li>
-<li><strong>KPE</strong>, SDL_SCANCODE_KP_E</li>
-<li><strong>KPF</strong>, SDL_SCANCODE_KP_F</li>
-<li><strong>KPXor</strong>, SDL_SCANCODE_KP_XOR</li>
-<li><strong>KPPower</strong>, SDL_SCANCODE_KP_POWER</li>
-<li><strong>KPPercent</strong>, SDL_SCANCODE_KP_PERCENT</li>
-<li><strong>KPLess</strong>, SDL_SCANCODE_KP_LESS</li>
-<li><strong>KPGreater</strong>, SDL_SCANCODE_KP_GREATER</li>
-<li><strong>KPAmpersand</strong>, SDL_SCANCODE_KP_AMPERSAND</li>
-<li><strong>KPDblAmpersand</strong>, SDL_SCANCODE_KP_DBLAMPERSAND</li>
-<li><strong>KPVerticalBar</strong>, SDL_SCANCODE_KP_VERTICALBAR</li>
-<li><strong>KPDblVerticalBar</strong>, SDL_SCANCODE_KP_DBLVERTICALBAR</li>
-<li><strong>KPColon</strong>, SDL_SCANCODE_KP_COLON</li>
-<li><strong>KPHash</strong>, SDL_SCANCODE_KP_HASH</li>
-<li><strong>KPSpace</strong>, SDL_SCANCODE_KP_SPACE</li>
-<li><strong>KPAt</strong>, SDL_SCANCODE_KP_AT</li>
-<li><strong>KPExclam</strong>, SDL_SCANCODE_KP_EXCLAM</li>
-<li><strong>KPMemStore</strong>, SDL_SCANCODE_KP_MEMSTORE</li>
-<li><strong>KPMemRecall</strong>, SDL_SCANCODE_KP_MEMRECALL</li>
-<li><strong>KPMemClear</strong>, SDL_SCANCODE_KP_MEMCLEAR</li>
-<li><strong>KPMemAdd</strong>, SDL_SCANCODE_KP_MEMADD</li>
-<li><strong>KPMemSubstract</strong>, SDL_SCANCODE_KP_MEMSUBTRACT</li>
-<li><strong>KPMemMultiply</strong>, SDL_SCANCODE_KP_MEMMULTIPLY</li>
-<li><strong>KPMemDivide</strong>, SDL_SCANCODE_KP_MEMDIVIDE</li>
-<li><strong>KPPlusMinus</strong>, SDL_SCANCODE_KP_PLUSMINUS</li>
-<li><strong>KPClear</strong>, SDL_SCANCODE_KP_CLEAR</li>
-<li><strong>KPClearEntry</strong>, SDL_SCANCODE_KP_CLEARENTRY</li>
-<li><strong>KPBinary</strong>, SDL_SCANCODE_KP_BINARY</li>
-<li><strong>KPOctal</strong>, SDL_SCANCODE_KP_OCTAL</li>
-<li><strong>KPDecimal</strong>, SDL_SCANCODE_KP_DECIMAL</li>
-<li><strong>KPHexadecimal</strong>, SDL_SCANCODE_KP_HEXADECIMAL</li>
-<li><strong>LeftControl</strong>, SDL_SCANCODE_LCTRL</li>
-<li><strong>LeftShift</strong>, SDL_SCANCODE_LSHIFT</li>
-<li><strong>LeftAlt</strong>, SDL_SCANCODE_LALT</li>
-<li><strong>LeftGUI</strong>, SDL_SCANCODE_LGUI</li>
-<li><strong>RightControl</strong>, SDL_SCANCODE_RCTRL</li>
-<li><strong>RightShift</strong>, SDL_SCANCODE_RSHIFT</li>
-<li><strong>RightAlt</strong>, SDL_SCANCODE_RALT</li>
-<li><strong>RGUI</strong>, SDL_SCANCODE_RGUI</li>
-<li><strong>Mode</strong>, SDL_SCANCODE_MODE</li>
-<li><strong>AudioNext</strong>, SDL_SCANCODE_AUDIONEXT</li>
-<li><strong>AudioPrev</strong>, SDL_SCANCODE_AUDIOPREV</li>
-<li><strong>AudioStop</strong>, SDL_SCANCODE_AUDIOSTOP</li>
-<li><strong>AudioPlay</strong>, SDL_SCANCODE_AUDIOPLAY</li>
-<li><strong>AudioMute</strong>, SDL_SCANCODE_AUDIOMUTE</li>
-<li><strong>MediaSelect</strong>, SDL_SCANCODE_MEDIASELECT</li>
-<li><strong>WWW</strong>, SDL_SCANCODE_WWW</li>
-<li><strong>Mail</strong>, SDL_SCANCODE_MAIL</li>
-<li><strong>Calculator</strong>, SDL_SCANCODE_CALCULATOR</li>
-<li><strong>Computer</strong>, SDL_SCANCODE_COMPUTER</li>
-<li><strong>ACSearch</strong>, SDL_SCANCODE_AC_SEARCH</li>
-<li><strong>ACHome</strong>, SDL_SCANCODE_AC_HOME</li>
-<li><strong>ACBack</strong>, SDL_SCANCODE_AC_BACK</li>
-<li><strong>ACForward</strong>, SDL_SCANCODE_AC_FORWARD</li>
-<li><strong>ACStop</strong>, SDL_SCANCODE_AC_STOP</li>
-<li><strong>ACRefresh</strong>, SDL_SCANCODE_AC_REFRESH</li>
-<li><strong>ACBookmarks</strong>, SDL_SCANCODE_AC_BOOKMARKS</li>
-<li><strong>BrightnessDown</strong>, SDL_SCANCODE_BRIGHTNESSDOWN</li>
-<li><strong>BrightnessUp</strong>, SDL_SCANCODE_BRIGHTNESSUP</li>
-<li><strong>DisplaySwitch</strong>, SDL_SCANCODE_DISPLAYSWITCH</li>
-<li><strong>KBDIllumToggle</strong>, SDL_SCANCODE_KBDILLUMTOGGLE</li>
-<li><strong>KBDIllumDown</strong>, SDL_SCANCODE_KBDILLUMDOWN</li>
-<li><strong>KBDIllumUp</strong>, SDL_SCANCODE_KBDILLUMUP</li>
-<li><strong>Eject</strong>, SDL_SCANCODE_EJECT</li>
-<li><strong>Sleep</strong>, SDL_SCANCODE_SLEEP</li>
-<li><strong>App1</strong>, SDL_SCANCODE_APP1</li>
-<li><strong>App2</strong>, SDL_SCANCODE_APP2</li>
-</ul>

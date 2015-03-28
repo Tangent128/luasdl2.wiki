@@ -1,70 +1,31 @@
+Joystick
+========
 
-<h1 >Joystick</h1>
+This category provides support for joystick management.
 
+Objects
+-------
 
-<p>This category provides support for joystick management.</p>
+| Object                         | Description         |
+|--------------------------------|---------------------|
+| [Joystick](Sdl-JoystickObject) | The joystick object |
 
+Tables
+------
 
-<h2 >Objects</h2>
+| Table                         | Description         |
+|-------------------------------|---------------------|
+| [SDL.joyHat](Sdl-JoystickHat) | The hat enumeration |
 
+Functions
+---------
 
-<table>
-<tr>
-<th>Object </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-JoystickObject" class="wiki-page">Joystick</a> </td>
-<td> The joystick object </td>
-</tr>
-</table>
-
-
-
-
-<h2 >Tables</h2>
-
-
-<table>
-<tr>
-<th>Table </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-JoystickHat" class="wiki-page">SDL.joyHat</a> </td>
-<td> The hat enumeration </td>
-</tr>
-</table>
+| Function                                             | Description                           |
+|------------------------------------------------------|---------------------------------------|
+| [SDL.joystickOpen](Sdl-joystickOpen)                 | Open a joystick                       |
+| [SDL.joystickEventState](Sdl-joystickEventState)     | Set the joystick state                |
+| [SDL.numJoysticks](Sdl-numJoysticks)                 | Get the number of joysticks available |
+| [SDL.joystickNameForIndex](Sdl-joystickNameForIndex) | Get a joystick name by index          |
+| [SDL.joystickUpdate](Sdl-joystickUpdate)             | Update joystick                       |
 
 
-
-
-<h2 >Functions</h2>
-
-
-<table>
-<tr>
-<th>Function </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-joystickOpen" class="wiki-page">SDL.joystickOpen</a> </td>
-<td> Open a joystick </td>
-</tr>
-<tr>
-<td> <a href="Sdl-joystickEventState" class="wiki-page">SDL.joystickEventState</a> </td>
-<td> Set the joystick state </td>
-</tr>
-<tr>
-<td> <a href="Sdl-numJoysticks" class="wiki-page">SDL.numJoysticks</a> </td>
-<td> Get the number of joysticks available </td>
-</tr>
-<tr>
-<td> <a href="Sdl-joystickNameForIndex" class="wiki-page">SDL.joystickNameForIndex</a> </td>
-<td> Get a joystick name by index </td>
-</tr>
-<tr>
-<td> <a href="Sdl-joystickUpdate" class="wiki-page">SDL.joystickUpdate</a> </td>
-<td> Update joystick </td>
-</tr>
-</table>

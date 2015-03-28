@@ -1,31 +1,21 @@
+Texture:setAlphaMod
+===================
 
-<h1 >Texture:setAlphaMod</h1>
+Set the alpha mod.
 
+Method
+------
 
-<p>Set the alpha mod.</p>
+### SYNOPSIS
 
+    ret, err = function Texture:setAlphaMod(value)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   value, the value
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or false
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> Texture:<span class="function">setAlphaMod</span>(value)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>value, the value</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or false</li>
-<li>err, the error message</li>
-</ul>

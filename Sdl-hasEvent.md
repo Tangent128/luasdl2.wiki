@@ -1,30 +1,20 @@
+SDL.hasEvent
+============
 
-<h1 >SDL.hasEvent</h1>
+Use this function to check for the existence of certain event types in the event queue.
 
+Function
+--------
 
-<p>Use this function to check for the existence of certain event types in the event queue.</p>
+### SYNOPSIS
 
+    function SDL.hasEvent(type)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   type, the type of event (see [SDL.event](Sdl-EventType))
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   true if queue has matched events
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">hasEvent</span>(<span class="predefined">type</span>)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>type, the type of event (see <a href="Sdl-EventType" class="wiki-page">SDL.event</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>true if queue has matched events</li>
-</ul>

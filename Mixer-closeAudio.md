@@ -1,15 +1,11 @@
+mixer.closeAudio
+================
 
-<h1 >mixer.closeAudio</h1>
+Close the audio.
 
+Function
+--------
 
-<p>Close the audio.</p>
+### SYNOPSIS
 
-
-<h2 >Function</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> mixer.<span class="function">closeAudio</span>()
-</span></code></pre>
+    function mixer.closeAudio()

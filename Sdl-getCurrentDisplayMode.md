@@ -1,31 +1,21 @@
+SDL.getCurrentDisplayMode
+=========================
 
-<h1 >SDL.getCurrentDisplayMode</h1>
+Get the current display mode.
 
+Function
+--------
 
-<p>Get the current display mode.</p>
+### SYNOPSIS
 
+    mode, err = function SDL.getCurrentDisplayMode(index)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   index, the display index
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   mode, the display mode or nil (see [DisplayMode](Sdl-DisplayMode))
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">mode, err = <span class="keyword">function</span> SDL.<span class="function">getCurrentDisplayMode</span>(index)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>index, the display index</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>mode, the display mode or nil (see <a href="Sdl-DisplayMode" class="wiki-page">DisplayMode</a>)</li>
-<li>err, the error message</li>
-</ul>

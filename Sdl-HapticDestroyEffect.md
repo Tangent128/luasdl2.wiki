@@ -1,22 +1,16 @@
+Haptic:destroyEffect
+====================
 
-<h1 >Haptic:destroyEffect</h1>
+Destroy the effect.
 
+Method
+------
 
-<p>Destroy the effect.</p>
+### SYNOPSIS
 
+    function Haptic:destroyEffect(effect)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   effect, the effect id
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> Haptic:<span class="function">destroyEffect</span>(effect)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>effect, the effect id</li>
-</ul>

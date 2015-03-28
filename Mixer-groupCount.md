@@ -1,30 +1,20 @@
+mixer.groupCount
+================
 
-<h1 >mixer.groupCount</h1>
+Get the number of channels in the group.
 
+Function
+--------
 
-<p>Get the number of channels in the group.</p>
+### SYNOPSIS
 
+    n = function mixer.groupCount(tag)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   tag, (optional) the tag number, default: -1
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   n, the number of channels
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">n = <span class="keyword">function</span> mixer.<span class="function">groupCount</span>(tag)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>tag, (optional) the tag number, default: -1</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>n, the number of channels</li>
-</ul>

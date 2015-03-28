@@ -1,30 +1,20 @@
+SDL.getScancodeFromKey
+======================
 
-<h1 >SDL.getScancodeFromKey</h1>
+Get a scancode from a key.
 
+Function
+--------
 
-<p>Get a scancode from a key.</p>
+### SYNOPSIS
 
+    scancode = function SDL.getScancodeFromKey(key)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   key, the key (see [SDL.key](Sdl-Key))
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   scancode, the scancode (see [SDL.scancode](Sdl-Scancode))
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">scancode = <span class="keyword">function</span> SDL.<span class="function">getScancodeFromKey</span>(key)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>key, the key (see <a href="Sdl-Key" class="wiki-page">SDL.key</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>scancode, the scancode (see <a href="Sdl-Scancode" class="wiki-page">SDL.scancode</a>)</li>
-</ul>

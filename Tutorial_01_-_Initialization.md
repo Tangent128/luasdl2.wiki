@@ -1,71 +1,62 @@
+Tutorial 01 - Initialization
+============================
 
-<h1 >Tutorial 01 - Initialization</h1>
+-   Tutorial 01 - Initialization
+    -   Loading the module
+    -   Initialize the library
+    -   Showing the version
+    -   Quit
+    -   Full example
 
+In this tutorial, we will simply loads the SDL module and initialize the library.
 
-<ul class="toc right"><li><a >Tutorial 01 - Initialization</a><ul><li><a >Loading the module</a></li><li><a >Initialize the library</a></li><li><a >Showing the version</a></li><li><a >Quit</a></li><li><a >Full example</a></li></ul></li></ul>
+Loading the module
+------------------
 
+To load the module, you just need to call the [require](http://www.lua.org/manual/5.2/manual.html#pdf-require) function. This only loads the module, it does not initialize the library. However, if some internal code fails, this raises a Lua error.
 
-<p>In this tutorial, we will simply loads the SDL module and initialize the library.</p>
+    local SDL = require "SDL" 
 
+Obviously, you can use a different table name.
 
-<h2 >Loading the module</h2>
+Note: Lua-SDL2 does not set any globals.
 
+Initialize the library
+----------------------
 
-<p>To load the module, you just need to call the <a href="http://www.lua.org/manual/5.2/manual.html#pdf-require" class="external">require</a> function. This only loads the module, it does not initialize the library. However, if some internal code fails, this raises a Lua error.</p>
+The library must be now initialized with [SDL.init](Sdl-init) and passing one or more [SDL.flags](Sdl-InitFlags). In our example, we want to load the video and audio subsystem.
 
+    local ret, err = SDL.init {
+        SDL.flags.Video,
+        SDL.flags.Audio
+    }
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">SDL</span> = require <span class="string"><span class="delimiter">&quot;</span><span class="content">SDL</span><span class="delimiter">&quot;</span></span> 
-</span></code></pre>
+    if not ret then
+    error(err)
+    end
 
-<p>Obviously, you can use a different table name.</p>
+If the load fail, `ret` will be set to false and `err` will contain the error message.
 
+Showing the version
+-------------------
 
-<p><ins>Note</ins>: Lua-SDL2 does not set any globals.</p>
+Now that we have loaded the library, show the version implemented. This is the SDL version, not Lua-SDL version.
 
+    -- Show the version
+    print(string.format("SDL %d.%d.%d",
+        SDL.VERSION_MAJOR,
+        SDL.VERSION_MINOR,
+        SDL.VERSION_PATCH
+    ))
 
-<h2 >Initialize the library</h2>
+Quit
+----
 
+When you're done, calls [SDL.quit](Sdl-quit)
 
-<p>The library must be now initialized with <a href="Sdl-init" class="wiki-page">SDL.init</a> and passing one or more <a href="Sdl-InitFlags" class="wiki-page">SDL.flags</a>. In our example, we want to load the video and audio subsystem.</p>
+    SDL.quit()
 
+Full example
+------------
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">ret</span>, <span class="local-variable">err</span> = SDL.init <span class="map"><span class="delimiter">{</span>
-    SDL.flags.Video,
-    SDL.flags.Audio
-<span class="delimiter">}</span></span>
-
-<span class="keyword">if</span> <span class="keyword">not</span> ret <span class="keyword">then</span>
-<span class="predefined">error</span>(err)
-<span class="keyword">end</span>
-</span></code></pre>
-
-<p>If the load fail, <code>ret</code> will be set to false and <code>err</code> will contain the error message.</p>
-
-
-<h2 >Showing the version</h2>
-
-
-<p>Now that we have loaded the library, show the version implemented. This is the SDL version, not Lua-SDL version.</p>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="comment">-- Show the version</span>
-<span class="predefined">print</span>(string.format(<span class="string"><span class="delimiter">&quot;</span><span class="content">SDL %d.%d.%d</span><span class="delimiter">&quot;</span></span>,
-    SDL.VERSION_MAJOR,
-    SDL.VERSION_MINOR,
-    SDL.VERSION_PATCH
-))
-</span></code></pre>
-
-<h2 >Quit</h2>
-
-
-<p>When you're done, calls <a href="Sdl-quit" class="wiki-page">SDL.quit</a></p>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">SDL.quit()
-</span></code></pre>
-
-<h2 >Full example</h2>
-
-
-<p>Download <a href="01-initialization.tgz" class="attachment">01-initialization.tgz</a></p>
+Download [01-initialization.tgz](01-initialization.tgz)

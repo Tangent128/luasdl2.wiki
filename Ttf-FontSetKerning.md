@@ -1,22 +1,16 @@
+Font:setKerning
+===============
 
-<h1 >Font:setKerning</h1>
+Set the kerning setting.
 
+Method
+------
 
-<p>Set the kerning setting.</p>
+### SYNOPSIS
 
+    function Font:setKerning(value)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   value, the value
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> Font:<span class="function">setKerning</span>(value)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>value, the value</li>
-</ul>

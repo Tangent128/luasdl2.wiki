@@ -1,28 +1,22 @@
+SDL.rendererFlip
+================
 
-<h1 >SDL.rendererFlip</h1>
+Renderer flip.
 
+Enum
+----
 
-<p>Renderer flip.</p>
+### SYNOPSIS
 
+    SDL.rendererFlip = {
+        None,
+        Horizontal,
+        Vertical
+    }
 
-<h2 >Enum</h2>
+### VALUES
 
+-   **None**, none
+-   **Horizontal**, flip horizontally
+-   **Vertical**, flip vertically
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">SDL.rendererFlip = <span class="map"><span class="delimiter">{</span>
-    None,
-    Horizontal,
-    Vertical
-<span class="delimiter">}</span></span>
-</span></code></pre>
-
-<h3 >VALUES</h3>
-
-
-<ul>
-<li><strong>None</strong>, none</li>
-<li><strong>Horizontal</strong>, flip horizontally</li>
-<li><strong>Vertical</strong>, flip vertically</li>
-</ul>

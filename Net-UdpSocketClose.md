@@ -1,15 +1,11 @@
+UdpSocket:close
+===============
 
-<h1 >UdpSocket:close</h1>
+Close the socket.
 
+Method
+------
 
-<p>Close the socket.</p>
+### SYNOPSIS
 
-
-<h2 >Method</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> UdpSocket:<span class="function">close</span>()
-</span></code></pre>
+    function UdpSocket:close()

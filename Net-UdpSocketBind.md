@@ -1,32 +1,22 @@
+UdpSocket:bind
+==============
 
-<h1 >UdpSocket:bind</h1>
+Bind the socket to an address.
 
+Method
+------
 
-<p>Bind the socket to an address.</p>
+### SYNOPSIS
 
+    channel, err = function UdpSocket:bind(channel, address)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   channel, the channel number
+-   address, the IP address (see [IpAddress](Net-IpAddress))
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   channel, the channel number bound or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">channel, err = <span class="keyword">function</span> UdpSocket:<span class="function">bind</span>(channel, address)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>channel, the channel number</li>
-<li>address, the IP address (see <a href="Net-IpAddress" class="wiki-page">IpAddress</a>)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>channel, the channel number bound or nil on failure</li>
-<li>err, the error message</li>
-</ul>

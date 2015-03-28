@@ -1,22 +1,16 @@
+AudioDevice:pause
+=================
 
-<h1 >AudioDevice:pause</h1>
+Pause the audio device.
 
+Method
+------
 
-<p>Pause the audio device.</p>
+### SYNOPSIS
 
+    function AudioDevice:pause(mode)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   mode, true to pause
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> AudioDevice:<span class="function">pause</span>(mode)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>mode, true to pause</li>
-</ul>

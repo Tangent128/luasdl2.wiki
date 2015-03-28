@@ -1,35 +1,24 @@
+SDL.getPrefPath
+===============
 
-<h1 >SDL.getPrefPath</h1>
+**Available since [2.0.3-2](Version-2-0-3-2)**
 
+Use this function to get the "pref dir". This is meant to be where the application can write personal files (Preferences and save games, etc.) that are specific to the application. This directory is unique per user and per application.
 
-<p><strong>Available since <a href="Version-2-0-3-2" class="wiki-page">2.0.3-2</a></strong></p>
+Function
+--------
 
+### SYNOPSIS
 
-<p>Use this function to get the "pref dir". This is meant to be where the application can write personal files (Preferences and save games, etc.) that are specific to the application. This directory is unique per user and per application.</p>
+    path, err = SDL.getPrefPath(organization, application)
 
+### ARGUMENTS
 
-<h2 >Function</h2>
+-   organization, the organization name
+-   application, the application name
 
+### RETURNS
 
-<h3 >SYNOPSIS</h3>
+-   path, the directory or nil on failure
+-   err, the error message
 
-
-<pre><code class="lua syntaxhl"><span class="CodeRay">path, err = SDL.getPrefPath(organization, application)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>organization, the organization name</li>
-<li>application, the application name</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>path, the directory or nil on failure</li>
-<li>err, the error message</li>
-</ul>

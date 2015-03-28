@@ -1,43 +1,20 @@
+TcpSocket
+=========
 
-<h1 >TcpSocket</h1>
+Object wrapping the TCPsocket.
+
+Object
+------
+
+### Methods
+
+| Method                                                  | Description                  |
+|---------------------------------------------------------|------------------------------|
+| [TcpSocket:close](Net-TcpSocketClose)                   | Close the socket             |
+| [TcpSocket:accept](Net-TcpSocketAccept)                 | Accept a socket              |
+| [TcpSocket:getPeerAddress](Net-TcpSocketGetPeerAddress) | Get the peer address         |
+| [TcpSocket:send](Net-TcpSocketSend)                     | Send some data               |
+| [TcpSocket:recv](Net-TcpSocketRecv)                     | Receive some data            |
+| [TcpSocket:ready](Net-TcpSocketReady)                   | Check if the socket is ready |
 
 
-<p>Object wrapping the TCPsocket.</p>
-
-
-<h2 >Object</h2>
-
-
-<h3 >Methods</h3>
-
-
-<table>
-<tr>
-<th>Method </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Net-TcpSocketClose" class="wiki-page">TcpSocket:close</a> </td>
-<td> Close the socket  </td>
-</tr>
-<tr>
-<td> <a href="Net-TcpSocketAccept" class="wiki-page">TcpSocket:accept</a> </td>
-<td> Accept a socket </td>
-</tr>
-<tr>
-<td> <a href="Net-TcpSocketGetPeerAddress" class="wiki-page">TcpSocket:getPeerAddress</a> </td>
-<td> Get the peer address </td>
-</tr>
-<tr>
-<td> <a href="Net-TcpSocketSend" class="wiki-page">TcpSocket:send</a> </td>
-<td> Send some data </td>
-</tr>
-<tr>
-<td> <a href="Net-TcpSocketRecv" class="wiki-page">TcpSocket:recv</a> </td>
-<td> Receive some data </td>
-</tr>
-<tr>
-<td> <a href="Net-TcpSocketReady" class="wiki-page">TcpSocket:ready</a> </td>
-<td> Check if the socket is ready </td>
-</tr>
-</table>

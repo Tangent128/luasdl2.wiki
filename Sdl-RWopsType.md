@@ -1,34 +1,28 @@
+SDL.rwopsType
+=============
 
-<h1 >SDL.rwopsType</h1>
+The type of RWops.
 
+Enum
+----
 
-<p>The type of RWops.</p>
+### SYNOPSIS
 
+    SDL.rwopsType = {
+        Unknown,
+        WinFile,
+        StdFile,
+        JNIFile,
+        Memory,
+        MemoryRO
+    }
 
-<h2 >Enum</h2>
+### VALUES
 
+-   **Unknown**, custom RWops
+-   **WinFile**, Windows file handle
+-   **StdFile**, C FILE \*
+-   **JNIFile**, Android asset
+-   **Memory**, memory
+-   **MemoryRO**, memory read only
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">SDL.rwopsType = <span class="map"><span class="delimiter">{</span>
-    Unknown,
-    WinFile,
-    StdFile,
-    JNIFile,
-    Memory,
-    MemoryRO
-<span class="delimiter">}</span></span>
-</span></code></pre>
-
-<h3 >VALUES</h3>
-
-
-<ul>
-<li><strong>Unknown</strong>, custom RWops</li>
-<li><strong>WinFile</strong>, Windows file handle</li>
-<li><strong>StdFile</strong>, C FILE *</li>
-<li><strong>JNIFile</strong>, Android asset</li>
-<li><strong>Memory</strong>, memory</li>
-<li><strong>MemoryRO</strong>, memory read only</li>
-</ul>

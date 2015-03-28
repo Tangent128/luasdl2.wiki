@@ -1,22 +1,16 @@
+Music:getType
+=============
 
-<h1 >Music:getType</h1>
+Get the music type.
 
+Method
+------
 
-<p>Get the music type.</p>
+### SYNOPSIS
 
+    type = function Music:getType()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   type, the music type (see [mixer.type](Mixer-Type))
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="predefined">type</span> = <span class="keyword">function</span> Music:<span class="function">getType</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>type, the music type (see <a href="Mixer-Type" class="wiki-page">mixer.type</a>)</li>
-</ul>

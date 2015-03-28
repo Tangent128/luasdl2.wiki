@@ -1,30 +1,21 @@
+SDL.getRelativeMouseState
+=========================
 
-<h1 >SDL.getRelativeMouseState</h1>
+Use this function to retrieve the relative state of the mouse.
 
+Function
+--------
 
-<p>Use this function to retrieve the relative state of the mouse.</p>
+### SYNOPSIS
 
+    function SDL.getMouseState()
 
-<h2 >Function</h2>
+### RETURNS
 
+-   the state of buttons as enumeration (see [SDL.mouseMask](Sdl-MouseMask))
+-   the current x coordinate
+-   the current y coordinate
 
-<h3 >SYNOPSIS</h3>
+### SEE ALSO
 
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">getMouseState</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>the state of buttons as enumeration (see <a href="Sdl-MouseMask" class="wiki-page">SDL.mouseMask</a>)</li>
-<li>the current x coordinate</li>
-<li>the current y coordinate</li>
-</ul>
-
-
-<h3 >SEE ALSO</h3>
-
-
-<p><a href="Sdl-getMouseState" class="wiki-page">SDL.getMouseState</a></p>
+[SDL.getMouseState](Sdl-getMouseState)

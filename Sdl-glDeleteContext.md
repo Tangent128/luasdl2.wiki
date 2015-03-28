@@ -1,22 +1,16 @@
+SDL.glDeleteContext
+===================
 
-<h1 >SDL.glDeleteContext</h1>
+Delete the GL context.
 
+Function
+--------
 
-<p>Delete the GL context.</p>
+### SYNOPSIS
 
+    function SDL.glDeleteContext(ctx)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   ctx, the context (see [Context](Sdl-ContextObject))
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">glDeleteContext</span>(ctx)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>ctx, the context (see <a href="Sdl-ContextObject" class="wiki-page">Context</a>)</li>
-</ul>

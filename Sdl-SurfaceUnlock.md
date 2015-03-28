@@ -1,15 +1,11 @@
+Surface:unlock
+==============
 
-<h1 >Surface:unlock</h1>
+Unlock the surface.
 
+Method
+------
 
-<p>Unlock the surface.</p>
+### SYNOPSIS
 
-
-<h2 >Method</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> Surface:<span class="function">unlock</span>()
-</span></code></pre>
+    function Surface:unlock()

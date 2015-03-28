@@ -1,72 +1,35 @@
+SDL ttf
+=======
 
-<h1 >SDL ttf</h1>
+Additional module for [SDL\_ttf](https://www.libsdl.org/projects/SDL_ttf/).
 
+Module
+------
 
-<p>Additional module for <a href="https://www.libsdl.org/projects/SDL_ttf/" class="external">SDL_ttf</a>.</p>
+    local ttf = require "SDL.ttf" 
 
+Objects
+-------
 
-<h2 >Module</h2>
+| Object                 | Description                     |
+|------------------------|---------------------------------|
+| [Font](Ttf-FontObject) | Font object that maps TTF\_Font |
 
+Tables
+------
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">ttf</span> = require <span class="string"><span class="delimiter">&quot;</span><span class="content">SDL.ttf</span><span class="delimiter">&quot;</span></span> 
-</span></code></pre>
+| Table                              | Description          |
+|------------------------------------|----------------------|
+| [ttf.fontStyle](Ttf-FontStyle)     | Font style rendering |
+| [ttf.fontHinting](Ttf-FontHinting) | Font hinting         |
 
-<h2 >Objects</h2>
+Functions
+---------
 
-
-<table>
-<tr>
-<th>Object </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Ttf-FontObject" class="wiki-page">Font</a> </td>
-<td> Font object that maps TTF_Font </td>
-</tr>
-</table>
-
-
-
-
-<h2 >Tables</h2>
-
-
-<table>
-<tr>
-<th>Table </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Ttf-FontStyle" class="wiki-page">ttf.fontStyle</a> </td>
-<td> Font style rendering </td>
-</tr>
-<tr>
-<td> <a href="Ttf-FontHinting" class="wiki-page">ttf.fontHinting</a> </td>
-<td> Font hinting </td>
-</tr>
-</table>
+| Function             | Description           |
+|----------------------|-----------------------|
+| [ttf.init](Ttf-init) | Initialize the module |
+| [ttf.open](Ttf-open) | Open a font           |
+| [ttf.quit](Ttf-quit) | Close the module      |
 
 
-
-
-<h2 >Functions</h2>
-
-
-<table>
-<tr>
-<th>Function </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Ttf-init" class="wiki-page">ttf.init</a> </td>
-<td> Initialize the module </td>
-</tr>
-<tr>
-<td> <a href="Ttf-open" class="wiki-page">ttf.open</a> </td>
-<td> Open a font </td>
-</tr>
-<tr>
-<td> <a href="Ttf-quit" class="wiki-page">ttf.quit</a> </td>
-<td> Close the module </td>
-</tr>
-</table>

@@ -1,32 +1,22 @@
+image.is
+========
 
-<h1 >image.is</h1>
+Check if the image is a certain type.
 
+Function
+--------
 
-<p>Check if the image is a certain type.</p>
+### SYNOPSIS
 
+    ret, err = function image.is(rwops, name)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   rwops, the RWops (see RWops)
+-   name, the type of file (PNG, JPG, etc.)
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true if file is requested
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> image.<span class="function">is</span>(rwops, name)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>rwops, the RWops (see <a  class="wiki-page">RWops</a>)</li>
-<li>name, the type of file (PNG, JPG, etc.)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true if file is requested</li>
-<li>err, the error message</li>
-</ul>

@@ -1,23 +1,17 @@
+Window:getSize
+==============
 
-<h1 >Window:getSize</h1>
+Use this function to get the size of a window's client area.
 
+Method
+------
 
-<p>Use this function to get the size of a window's client area.</p>
+### SYNOPSIS
 
+    width, height = function Window:getSize()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   width, the width
+-   height, the height
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">width, height = <span class="keyword">function</span> Window:<span class="function">getSize</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>width, the width</li>
-<li>height, the height</li>
-</ul>

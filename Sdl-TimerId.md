@@ -1,22 +1,16 @@
+Timer:id
+========
 
-<h1 >Timer:id</h1>
+Get the timer id.
 
+Method
+------
 
-<p>Get the timer id.</p>
+### SYNOPSIS
 
+    id = function Timer:id()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   id, the timer id
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">id = <span class="keyword">function</span> Timer:<span class="function">id</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>id, the timer id</li>
-</ul>

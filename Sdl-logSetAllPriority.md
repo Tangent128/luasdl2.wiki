@@ -1,22 +1,16 @@
+SDL.logSetAllPriority
+=====================
 
-<h1 >SDL.logSetAllPriority</h1>
+Use this function to set the priority of all log categories.
 
+Function
+--------
 
-<p>Use this function to set the priority of all log categories.</p>
+### SYNOPSIS
 
+    function SDL.logSetAllPriority(priority)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   priority, the priority (see [SDL.logPriority](Sdl-LogPriority))
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">logSetAllPriority</span>(priority)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>priority, the priority (see <a href="Sdl-LogPriority" class="wiki-page">SDL.logPriority</a>)</li>
-</ul>

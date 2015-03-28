@@ -1,31 +1,21 @@
+mixer.loadMUS
+=============
 
-<h1 >mixer.loadMUS</h1>
+Load a music by path.
 
+Function
+--------
 
-<p>Load a music by path.</p>
+### SYNOPSIS
 
+    music, err = function mixer.loadMUS(path)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   path, the path to the file
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   music, the music object or nil on failure (see [Music](Mixer-MusicObject))
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">music, err = <span class="keyword">function</span> mixer.<span class="function">loadMUS</span>(path)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>path, the path to the file</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>music, the music object or nil on failure (see <a href="Mixer-MusicObject" class="wiki-page">Music</a>)</li>
-<li>err, the error message</li>
-</ul>

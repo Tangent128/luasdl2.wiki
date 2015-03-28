@@ -1,15 +1,11 @@
+SDL.setCursor
+=============
 
-<h1 >SDL.setCursor</h1>
+Set the cursor.
 
+Function
+--------
 
-<p>Set the cursor.</p>
+### SYNOPSIS
 
-
-<h2 >Function</h2>
-
-
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">setCursor</span>(c)
-</span></code></pre>
+    function SDL.setCursor(c)

@@ -1,22 +1,16 @@
+Renderer:getDrawBlendMode
+=========================
 
-<h1 >Renderer:getDrawBlendMode</h1>
+Get the drawing blend mode.
 
+Method
+------
 
-<p>Get the drawing blend mode.</p>
+### SYNOPSIS
 
+    mode = function Renderer:getDrawBlendMode()
 
-<h2 >Method</h2>
+### RETURNS
 
+-   mode, the blend mode (see [SDL.blendMode](Sdl-BlendMode))
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">mode = <span class="keyword">function</span> Renderer:<span class="function">getDrawBlendMode</span>()
-</span></code></pre>
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>mode, the blend mode (see <a href="Sdl-BlendMode" class="wiki-page">SDL.blendMode</a>)</li>
-</ul>

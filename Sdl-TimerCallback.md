@@ -1,30 +1,20 @@
+TimerCallback
+=============
 
-<h1 >TimerCallback</h1>
+This callback is used by the function SDL.addTimer. It can be a path to a file or a function. The function takes the interval and must return the next time interval.
 
+Function
+--------
 
-<p>This callback is used by the function <a  class="wiki-page">SDL.addTimer</a>. It can be a path to a file or a function. The function takes the interval and must return the next time interval.</p>
+### SYNOPSIS
 
+    interval = function callback(interval)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   interval, the interval
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   interval, the next interval
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">interval = <span class="keyword">function</span> <span class="function">callback</span>(interval)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>interval, the interval</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>interval, the next interval</li>
-</ul>

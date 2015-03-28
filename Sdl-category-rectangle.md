@@ -1,24 +1,14 @@
+Rectangle
+=========
 
-<h1 >Rectangle</h1>
+Withing Lua-SDL, rectangles (aka SDL\_Rect) are managed with simple Lua tables.
+
+Types
+-----
+
+| Type               | Description              |
+|--------------------|--------------------------|
+| [Rect](Sdl-Rect)   | A rectangle              |
+| [Rects](Sdl-Rects) | A sequence of rectangles |
 
 
-<p>Withing Lua-SDL, rectangles (aka SDL_Rect) are managed with simple Lua tables.</p>
-
-
-<h2 >Types</h2>
-
-
-<table>
-<tr>
-<th>Type </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-Rect" class="wiki-page">Rect</a> </td>
-<td> A rectangle </td>
-</tr>
-<tr>
-<td> <a href="Sdl-Rects" class="wiki-page">Rects</a> </td>
-<td> A sequence of rectangles </td>
-</tr>
-</table>

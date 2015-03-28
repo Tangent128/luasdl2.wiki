@@ -1,30 +1,24 @@
+SDL.blendMode
+=============
 
-<h1 >SDL.blendMode</h1>
+Enumeration for blend mode.
 
+Enum
+----
 
-<p>Enumeration for blend mode.</p>
+### SYNOPSIS
 
+    SDL.blendMode = {
+        None,
+        Blend,
+        Add,
+        Mod
+    }
 
-<h2 >Enum</h2>
+### VALUES
 
+-   **None**, no blending
+-   **Blend**, alpha blending
+-   **Add**, additive blending
+-   **Mod**, color modulate
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">SDL.blendMode = <span class="map"><span class="delimiter">{</span>
-    None,
-    Blend,
-    Add,
-    Mod
-<span class="delimiter">}</span></span>
-</span></code></pre>
-
-<h3 >VALUES</h3>
-
-
-<ul>
-<li><strong>None</strong>, no blending</li>
-<li><strong>Blend</strong>, alpha blending</li>
-<li><strong>Add</strong>, additive blending</li>
-<li><strong>Mod</strong>, color modulate</li>
-</ul>

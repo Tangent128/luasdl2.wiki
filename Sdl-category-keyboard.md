@@ -1,93 +1,34 @@
+Keyboard
+========
 
-<h1 >Keyboard</h1>
+Keyboard management and enumerations.
+
+Tables
+------
+
+| Table                        | Description           |
+|------------------------------|-----------------------|
+| [SDL.key](Sdl-Key)           | List of keys          |
+| [SDL.scancode](Sdl-Scancode) | List of scancodes     |
+| [SDL.keymod](Sdl-Keymod)     | List of key modifiers |
+
+Functions
+---------
+
+| Function                                           | Description                      |
+|----------------------------------------------------|----------------------------------|
+| [SDL.getKeyFromName](Sdl-getKeyFromName)           | Get a key from name              |
+| [SDL.getKeyFromScancode](Sdl-getKeyFromScancode)   | Get a key from a scancode        |
+| [SDL.getKeyName](Sdl-getKeyName)                   | Get key name                     |
+| [SDL.getKeyboardFocus](Sdl-getKeyboardFocus)       | Get the window by keyboard focus |
+| [SDL.getKeyboardState](Sdl-getKeyboardState)       | Get the keyboard state           |
+| [SDL.getModState](Sdl-getModState)                 | Get the mod state                |
+| [SDL.getScancodeFromKey](Sdl-getScancodeFromKey)   | Get scancode from key            |
+| [SDL.getScancodeFromName](Sdl-getScancodeFromName) | Get scancode from name           |
+| [SDL.getScancodeName](Sdl-getScancodeName)         | Get scancode name                |
+| [SDL.setModState](Sdl-setModState)                 | Set the mod state                |
+| [SDL.setTextInputRect](Sdl-setTextInputRect)       | Set the input text rectangle     |
+| [SDL.startTextInput](Sdl-startTextInput)           | Start text input                 |
+| [SDL.stopTextInput](Sdl-stopTextInput)             | Stop text input                  |
 
 
-<p>Keyboard management and enumerations.</p>
-
-
-<h2 >Tables</h2>
-
-
-<table>
-<tr>
-<th>Table </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-Key" class="wiki-page">SDL.key</a> </td>
-<td> List of keys </td>
-</tr>
-<tr>
-<td> <a href="Sdl-Scancode" class="wiki-page">SDL.scancode</a> </td>
-<td> List of scancodes </td>
-</tr>
-<tr>
-<td> <a href="Sdl-Keymod" class="wiki-page">SDL.keymod</a> </td>
-<td> List of key modifiers </td>
-</tr>
-</table>
-
-
-
-
-<h2 >Functions</h2>
-
-
-<table>
-<tr>
-<th>Function </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-getKeyFromName" class="wiki-page">SDL.getKeyFromName</a> </td>
-<td> Get a key from name </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getKeyFromScancode" class="wiki-page">SDL.getKeyFromScancode</a> </td>
-<td> Get a key from a scancode </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getKeyName" class="wiki-page">SDL.getKeyName</a> </td>
-<td> Get key name </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getKeyboardFocus" class="wiki-page">SDL.getKeyboardFocus</a> </td>
-<td> Get the window by keyboard focus </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getKeyboardState" class="wiki-page">SDL.getKeyboardState</a> </td>
-<td> Get the keyboard state </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getModState" class="wiki-page">SDL.getModState</a> </td>
-<td> Get the mod state </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getScancodeFromKey" class="wiki-page">SDL.getScancodeFromKey</a> </td>
-<td> Get scancode from key </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getScancodeFromName" class="wiki-page">SDL.getScancodeFromName</a> </td>
-<td> Get scancode from name </td>
-</tr>
-<tr>
-<td> <a href="Sdl-getScancodeName" class="wiki-page">SDL.getScancodeName</a> </td>
-<td> Get scancode name </td>
-</tr>
-<tr>
-<td> <a href="Sdl-setModState" class="wiki-page">SDL.setModState</a> </td>
-<td> Set the mod state </td>
-</tr>
-<tr>
-<td> <a href="Sdl-setTextInputRect" class="wiki-page">SDL.setTextInputRect</a> </td>
-<td> Set the input text rectangle </td>
-</tr>
-<tr>
-<td> <a href="Sdl-startTextInput" class="wiki-page">SDL.startTextInput</a> </td>
-<td> Start text input </td>
-</tr>
-<tr>
-<td> <a href="Sdl-stopTextInput" class="wiki-page">SDL.stopTextInput</a> </td>
-<td> Stop text input </td>
-</tr>
-</table>

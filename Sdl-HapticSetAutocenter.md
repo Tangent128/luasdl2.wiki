@@ -1,31 +1,21 @@
+Haptic:setAutocenter
+====================
 
-<h1 >Haptic:setAutocenter</h1>
+Set to auto center.
 
+Method
+------
 
-<p>Set to auto center.</p>
+### SYNOPSIS
 
+    ret, err = function Haptic:setAutocenter(value)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   value, the value
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> Haptic:<span class="function">setAutocenter</span>(value)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>value, the value</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or nil on failure</li>
-<li>err, the error message</li>
-</ul>

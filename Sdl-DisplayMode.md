@@ -1,30 +1,24 @@
+DisplayMode
+===========
 
-<h1 >DisplayMode</h1>
+A table used for handling display modes.
 
+Table
+-----
 
-<p>A table used for handling display modes.</p>
+### SYNOPSIS
 
+    local displaymode = {
+        w,
+        h,
+        format,
+        refreshRate
+    }
 
-<h2 >Table</h2>
+### FIELDS
 
+-   **w**, the width
+-   **h**, the height
+-   **format**, the format
+-   **refreshRate**, the refresh rate
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">local</span> <span class="local-variable">displaymode</span> = <span class="map"><span class="delimiter">{</span>
-    w,
-    h,
-    format,
-    refreshRate
-<span class="delimiter">}</span></span>
-</span></code></pre>
-
-<h3 >FIELDS</h3>
-
-
-<ul>
-<li><strong>w</strong>, the width</li>
-<li><strong>h</strong>, the height</li>
-<li><strong>format</strong>, the format</li>
-<li><strong>refreshRate</strong>, the refresh rate</li>
-</ul>

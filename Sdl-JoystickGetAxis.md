@@ -1,30 +1,20 @@
+Joystick:getAxis
+================
 
-<h1 >Joystick:getAxis</h1>
+Get an axis value.
 
+Function
+--------
 
-<p>Get an axis value.</p>
+### SYNOPSIS
 
+    value = function Joystick:getAxis(axis)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   axis, the axis number
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   value, the value
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">value = <span class="keyword">function</span> Joystick:<span class="function">getAxis</span>(axis)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>axis, the axis number</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>value, the value</li>
-</ul>

@@ -1,115 +1,38 @@
+Surface
+=======
 
-<h1 >Surface</h1>
+The object for SDL\_Surface.
+
+Object
+------
+
+### Methods
+
+| Method                                                | Description                  |
+|-------------------------------------------------------|------------------------------|
+| [Surface:blit](Sdl-SurfaceBlit)                       | Blit surfaces                |
+| [Surface:blitScaled](Sdl-SurfaceBlitScaled)           | Blit surfaces in scaled mode |
+| [Surface:convertFormat](Sdl-SurfaceConvertFormat)     | Convert to a specific format |
+| [Surface:fillRect](Sdl-SurfaceFillRect)               | Fill the surface             |
+| [Surface:fillRects](Sdl-SurfaceFillRects)             | Fill the surface             |
+| [Surface:getClipRect](Sdl-SurfaceGetClipRect)         | Get the clip rectangle       |
+| [Surface:getColorKey](Sdl-SurfaceGetColorKey)         | Get the color key            |
+| [Surface:getAlphaMod](Sdl-SurfaceGetAlphaMod)         | Get the surface alpha mod    |
+| [Surface:getBlendMode](Sdl-SurfaceGetBlendMode)       | Get the surface blend mod    |
+| [Surface:getColorMod](Sdl-SurfaceGetColorMod)         | Get the surface color mod    |
+| [Surface:lock](Sdl-SurfaceLock)                       | Lock the surface             |
+| [Surface:lowerBlit](Sdl-SurfaceLowerBlit)             | Blit surfaces                |
+| [Surface:lowerBlitScaled](Sdl-SurfaceLowerBlitScaled) | Blit surfaces in scaled mode |
+| [Surface:mustLock](Sdl-SurfaceMustLock)               | Tell if we must lock         |
+| [Surface:saveBMP](Sdl-SurfaceSaveBMP)                 | Save the surface to BMP file |
+| [Surface:saveBMP\_RW](Sdl-SurfaceSaveBMP_RW)          | Save the surface to BMP file |
+| [Surface:setClipRect](Sdl-SurfaceSetClipRect)         | Set the clip rectangle       |
+| [Surface:setColorKey](Sdl-SurfaceSetColorKey)         | Set the color key            |
+| [Surface:setAlphaMod](Sdl-SurfaceSetAlphaMod)         | Set the alpha mod            |
+| [Surface:setBlendMode](Sdl-SurfaceSetBlendMode)       | Set the blend mod            |
+| [Surface:setColorMod](Sdl-SurfaceSetColorMod)         | Set the color mod            |
+| [Surface:setPalette](Sdl-SurfaceSetPalette)           | Set the palette              |
+| [Surface:setRLE](Sdl-SurfaceSetRLE)                   | Set RLE                      |
+| [Surface:unlock](Sdl-SurfaceUnlock)                   | Unlock a surface             |
 
 
-<p>The object for SDL_Surface.</p>
-
-
-<h2 >Object</h2>
-
-
-<h3 >Methods</h3>
-
-
-<table>
-<tr>
-<th>Method </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceBlit" class="wiki-page">Surface:blit</a> </td>
-<td> Blit surfaces </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceBlitScaled" class="wiki-page">Surface:blitScaled</a> </td>
-<td> Blit surfaces in scaled mode </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceConvertFormat" class="wiki-page">Surface:convertFormat</a> </td>
-<td> Convert to a specific format </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceFillRect" class="wiki-page">Surface:fillRect</a> </td>
-<td> Fill the surface </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceFillRects" class="wiki-page">Surface:fillRects</a> </td>
-<td> Fill the surface </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceGetClipRect" class="wiki-page">Surface:getClipRect</a> </td>
-<td> Get the clip rectangle </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceGetColorKey" class="wiki-page">Surface:getColorKey</a> </td>
-<td> Get the color key </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceGetAlphaMod" class="wiki-page">Surface:getAlphaMod</a> </td>
-<td> Get the surface alpha mod </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceGetBlendMode" class="wiki-page">Surface:getBlendMode</a> </td>
-<td> Get the surface blend mod </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceGetColorMod" class="wiki-page">Surface:getColorMod</a> </td>
-<td> Get the surface color mod </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceLock" class="wiki-page">Surface:lock</a> </td>
-<td> Lock the surface </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceLowerBlit" class="wiki-page">Surface:lowerBlit</a> </td>
-<td> Blit surfaces </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceLowerBlitScaled" class="wiki-page">Surface:lowerBlitScaled</a> </td>
-<td> Blit surfaces in scaled mode </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceMustLock" class="wiki-page">Surface:mustLock</a> </td>
-<td> Tell if we must lock </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceSaveBMP" class="wiki-page">Surface:saveBMP</a> </td>
-<td> Save the surface to BMP file </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceSaveBMP_RW" class="wiki-page">Surface:saveBMP_RW</a> </td>
-<td> Save the surface to BMP file </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceSetClipRect" class="wiki-page">Surface:setClipRect</a> </td>
-<td> Set the clip rectangle </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceSetColorKey" class="wiki-page">Surface:setColorKey</a> </td>
-<td> Set the color key </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceSetAlphaMod" class="wiki-page">Surface:setAlphaMod</a> </td>
-<td> Set the alpha mod </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceSetBlendMode" class="wiki-page">Surface:setBlendMode</a> </td>
-<td> Set the blend mod </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceSetColorMod" class="wiki-page">Surface:setColorMod</a> </td>
-<td> Set the color mod </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceSetPalette" class="wiki-page">Surface:setPalette</a> </td>
-<td> Set the palette </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceSetRLE" class="wiki-page">Surface:setRLE</a> </td>
-<td> Set RLE </td>
-</tr>
-<tr>
-<td> <a href="Sdl-SurfaceUnlock" class="wiki-page">Surface:unlock</a> </td>
-<td> Unlock a surface </td>
-</tr>
-</table>

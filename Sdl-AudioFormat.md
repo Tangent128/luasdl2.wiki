@@ -1,58 +1,52 @@
+SDL.audioFormat
+===============
 
-<h1 >SDL.audioFormat</h1>
+The SDL audio format.
 
+Enum
+----
 
-<p>The SDL audio format.</p>
+### SYNOPSIS
 
+    SDL.audioFormat = {
+        S8,
+        U8,
+        S16LSB,
+        S16MSB,
+        S16SYS,
+        S16,
+        U16LSB,
+        U16MSB,
+        U16SYS,
+        U16,
+        S32LSB,
+        S32MSB,
+        S32SYS,
+        S32,
+        F32LSB,
+        F32MSB,
+        F32SYS,
+        F32
+    }
 
-<h2 >Enum</h2>
+### VALUES
 
+-   **S8**, AUDIO\_S8
+-   **U8**, AUDIO\_U8
+-   **S16LSB**, AUDIO\_S16LSB
+-   **S16MSB**, AUDIO\_S16MSB
+-   **S16SYS**, AUDIO\_S16SYS
+-   **S16**, AUDIO\_S16
+-   **U16LSB**, AUDIO\_U16LSB
+-   **U16MSB**, AUDIO\_U16MSB
+-   **U16SYS**, AUDIO\_U16SYS
+-   **U16**, AUDIO\_U16
+-   **S32LSB**, AUDIO\_S32LSB
+-   **S32MSB**, AUDIO\_S32MSB
+-   **S32SYS**, AUDIO\_S32SYS
+-   **S32**, AUDIO\_S32
+-   **F32LSB**, AUDIO\_F32LSB
+-   **F32MSB**, AUDIO\_F32MSB
+-   **F32SYS**, AUDIO\_F32SYS
+-   **F32**, AUDIO\_F32
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">SDL.audioFormat = <span class="map"><span class="delimiter">{</span>
-    S8,
-    U8,
-    S16LSB,
-    S16MSB,
-    S16SYS,
-    S16,
-    U16LSB,
-    U16MSB,
-    U16SYS,
-    U16,
-    S32LSB,
-    S32MSB,
-    S32SYS,
-    S32,
-    F32LSB,
-    F32MSB,
-    F32SYS,
-    F32
-<span class="delimiter">}</span></span>
-</span></code></pre>
-
-<h3 >VALUES</h3>
-
-
-<ul>
-<li><strong>S8</strong>, AUDIO_S8</li>
-<li><strong>U8</strong>, AUDIO_U8</li>
-<li><strong>S16LSB</strong>, AUDIO_S16LSB</li>
-<li><strong>S16MSB</strong>, AUDIO_S16MSB</li>
-<li><strong>S16SYS</strong>, AUDIO_S16SYS</li>
-<li><strong>S16</strong>, AUDIO_S16</li>
-<li><strong>U16LSB</strong>, AUDIO_U16LSB</li>
-<li><strong>U16MSB</strong>, AUDIO_U16MSB</li>
-<li><strong>U16SYS</strong>, AUDIO_U16SYS</li>
-<li><strong>U16</strong>, AUDIO_U16</li>
-<li><strong>S32LSB</strong>, AUDIO_S32LSB</li>
-<li><strong>S32MSB</strong>, AUDIO_S32MSB</li>
-<li><strong>S32SYS</strong>, AUDIO_S32SYS</li>
-<li><strong>S32</strong>, AUDIO_S32</li>
-<li><strong>F32LSB</strong>, AUDIO_F32LSB</li>
-<li><strong>F32MSB</strong>, AUDIO_F32MSB</li>
-<li><strong>F32SYS</strong>, AUDIO_F32SYS</li>
-<li><strong>F32</strong>, AUDIO_F32</li>
-</ul>

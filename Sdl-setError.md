@@ -1,22 +1,16 @@
+SDL.setError
+============
 
-<h1 >SDL.setError</h1>
+Use this function to set the SDL error string.
 
+Function
+--------
 
-<p>Use this function to set the SDL error string.</p>
+### SYNOPSIS
 
+    function SDL.setError(error)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   error, the error string
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> SDL.<span class="function">setError</span>(<span class="predefined">error</span>)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>error, the error string</li>
-</ul>

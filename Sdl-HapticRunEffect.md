@@ -1,32 +1,22 @@
+Haptic:runEffect
+================
 
-<h1 >Haptic:runEffect</h1>
+Run an effect.
 
+Method
+------
 
-<p>Run an effect.</p>
+### SYNOPSIS
 
+    ret, err = function Haptic:runEffect(id, iterations)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   id, the effect id
+-   iterations, number of iterations
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> Haptic:<span class="function">runEffect</span>(id, iterations)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>id, the effect id</li>
-<li>iterations, number of iterations</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or nil on failure</li>
-<li>err, the error message</li>
-</ul>

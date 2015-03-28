@@ -1,31 +1,21 @@
+SDL.videoInit
+=============
 
-<h1 >SDL.videoInit</h1>
+Initialize the video system.
 
+Function
+--------
 
-<p>Initialize the video system.</p>
+### SYNOPSIS
 
+    ret, err = function SDL.videoInit(name)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   name, (optional) the driver name
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or nil on failure
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> SDL.<span class="function">videoInit</span>(name)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>name, (optional) the driver name</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or nil on failure</li>
-<li>err, the error message</li>
-</ul>

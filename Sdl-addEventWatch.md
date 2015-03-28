@@ -1,47 +1,30 @@
+SDL.addEventWatch
+=================
 
-<h1 >SDL.addEventWatch</h1>
+Add an event watcher.
 
+Function
+--------
 
-<p>Add an event watcher.</p>
+### SYNOPSIS
 
+    filter = function SDL.addEventWatch(fn)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   fn, the filter function
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   filter, the filter object (see [Filter](Sdl-FilterObject))
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">filter = <span class="keyword">function</span> SDL.<span class="function">addEventWatch</span>(fn)
-</span></code></pre>
+### REMARKS
 
-<h3 >ARGUMENTS</h3>
+The function must have the following signature:
 
+    function (event)
 
-<ul>
-<li>fn, the filter function</li>
-</ul>
+Where arguments are:
 
+-   event, the event (see [Event](Sdl-EventTable))
 
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>filter, the filter object (see <a href="Sdl-FilterObject" class="wiki-page">Filter</a>)</li>
-</ul>
-
-
-<h3 >REMARKS</h3>
-
-
-<p>The function must have the following signature:</p>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="keyword">function</span> (event)
-</span></code></pre>
-
-<p>Where arguments are:</p>
-
-
-<ul>
-<li>event, the event (see <a href="Sdl-EventTable" class="wiki-page">Event</a>)</li>
-</ul>

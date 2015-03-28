@@ -1,31 +1,21 @@
+mixer.volume
+============
 
-<h1 >mixer.volume</h1>
+Set the volume
 
+Function
+--------
 
-<p>Set the volume</p>
+### SYNOPSIS
 
+    volume = function mixer.volume(channel, volume)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   channel, the channel
+-   volume, the volume to set
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   volume, the current volume
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">volume = <span class="keyword">function</span> mixer.<span class="function">volume</span>(channel, volume)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>channel, the channel</li>
-<li>volume, the volume to set</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>volume, the current volume</li>
-</ul>

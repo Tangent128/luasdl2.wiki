@@ -1,59 +1,24 @@
+Texture
+=======
 
-<h1 >Texture</h1>
+The SDL\_Texture wrapper.
+
+Object
+------
+
+### Methods
+
+| Method                                          | Description                |
+|-------------------------------------------------|----------------------------|
+| [Texture:getAlphaMod](Sdl-TextureGetAlphaMod)   | Get the alpha mod          |
+| [Texture:getBlendMode](Sdl-TextureGetBlendMode) | Get the blend mod          |
+| [Texture:getColorMod](Sdl-TextureGetColorMod)   | Get the color mod          |
+| Texture:lock                                    | Lock the texture           |
+| [Teture:query](Sdl-TextureQuery)                | Query the texture          |
+| [Texture:setAlphaMod](Sdl-TextureSetAlphaMod)   | Set the alpha mod          |
+| [Texture:setBlendMode](Sdl-TextureSetBlendMode) | Set the blend mod          |
+| [Texture:setColorMod](Sdl-TextureSetColorMod)   | Set the color mod          |
+| [Texture:unlock](Sdl-TextureUnlock)             | Unlock the texture         |
+| Texture:update                                  | Update the texture content |
 
 
-<p>The SDL_Texture wrapper.</p>
-
-
-<h2 >Object</h2>
-
-
-<h3 >Methods</h3>
-
-
-<table>
-<tr>
-<th>Method </th>
-<th>Description </th>
-</tr>
-<tr>
-<td> <a href="Sdl-TextureGetAlphaMod" class="wiki-page">Texture:getAlphaMod</a> </td>
-<td> Get the alpha mod </td>
-</tr>
-<tr>
-<td> <a href="Sdl-TextureGetBlendMode" class="wiki-page">Texture:getBlendMode</a> </td>
-<td> Get the blend mod </td>
-</tr>
-<tr>
-<td> <a href="Sdl-TextureGetColorMod" class="wiki-page">Texture:getColorMod</a> </td>
-<td> Get the color mod </td>
-</tr>
-<tr>
-<td> <a  class="wiki-page new">Texture:lock</a> </td>
-<td> Lock the texture </td>
-</tr>
-<tr>
-<td> <a href="Sdl-TextureQuery" class="wiki-page">Teture:query</a> </td>
-<td> Query the texture </td>
-</tr>
-<tr>
-<td> <a href="Sdl-TextureSetAlphaMod" class="wiki-page">Texture:setAlphaMod</a> </td>
-<td> Set the alpha mod </td>
-</tr>
-<tr>
-<td> <a href="Sdl-TextureSetBlendMode" class="wiki-page">Texture:setBlendMode</a> </td>
-<td> Set the blend mod </td>
-</tr>
-<tr>
-<td> <a href="Sdl-TextureSetColorMod" class="wiki-page">Texture:setColorMod</a> </td>
-<td> Set the color mod </td>
-</tr>
-<tr>
-<td> <a href="Sdl-TextureUnlock" class="wiki-page">Texture:unlock</a> </td>
-<td> Unlock the texture </td>
-</tr>
-<tr>
-<td> <a  class="wiki-page new">Texture:update</a> </td>
-<td> Update the texture content </td>
-</tr>
-</table>

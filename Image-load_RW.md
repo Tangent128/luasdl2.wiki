@@ -1,32 +1,22 @@
+image.load\_RW
+==============
 
-<h1 >image.load_RW</h1>
+Load an image a surface from a RWops.
 
+Function
+--------
 
-<p>Load an image a surface from a RWops.</p>
+### SYNOPSIS
 
+    s, err = function image.load(rwops, name)
 
-<h2 >Function</h2>
+### ARGUMENTS
 
+-   rwops, the RWops (see RWops)
+-   name, (optional) the type of file (PNG, JPG, etc.)
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   s, the surface or nil on failure (see [Surface](Sdl-SurfaceObject))
+-   err, the error message
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">s, err = <span class="keyword">function</span> image.<span class="function">load</span>(rwops, name)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>rwops, the RWops (see <a  class="wiki-page">RWops</a>)</li>
-<li>name, (optional) the type of file (PNG, JPG, etc.)</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>s, the surface or nil on failure (see <a href="Sdl-SurfaceObject" class="wiki-page">Surface</a>)</li>
-<li>err, the error message</li>
-</ul>

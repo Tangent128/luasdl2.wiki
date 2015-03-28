@@ -1,38 +1,32 @@
+SDL.logCategory
+===============
 
-<h1 >SDL.logCategory</h1>
+Enumeration table for logging categories.
 
+Enum
+----
 
-<p>Enumeration table for logging categories.</p>
+### SYNOPSIS
 
+    SDL.logCategory = {
+        Application,
+        Error,
+        System,
+        Audio,
+        Video,
+        Render,
+        Input,
+        Custom
+    }
 
-<h2 >Enum</h2>
+### VALUES
 
+-   **Application**, application log
+-   **Error**, error log
+-   **System**, system log
+-   **Audio**, audio log
+-   **Video**, video log
+-   **Render**, render log
+-   **Input**, input log
+-   **Custom**, reserved for application
 
-<h3 >SYNOPSIS</h3>
-
-
-<pre><code class="Lua syntaxhl"><span class="CodeRay">SDL.logCategory = <span class="map"><span class="delimiter">{</span>
-    Application,
-    Error,
-    System,
-    Audio,
-    Video,
-    Render,
-    Input,
-    Custom
-<span class="delimiter">}</span></span>
-</span></code></pre>
-
-<h3 >VALUES</h3>
-
-
-<ul>
-<li><strong>Application</strong>, application log</li>
-<li><strong>Error</strong>, error log</li>
-<li><strong>System</strong>, system log</li>
-<li><strong>Audio</strong>, audio log</li>
-<li><strong>Video</strong>, video log</li>
-<li><strong>Render</strong>, render log</li>
-<li><strong>Input</strong>, input log</li>
-<li><strong>Custom</strong>, reserved for application</li>
-</ul>

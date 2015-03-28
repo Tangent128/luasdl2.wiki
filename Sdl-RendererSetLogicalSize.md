@@ -1,31 +1,21 @@
+Renderer:setLogicalSize
+=======================
 
-<h1 >Renderer:setLogicalSize</h1>
+Set a device independent resolution for rendering.
 
+Method
+------
 
-<p>Set a device independent resolution for rendering.</p>
+### SYNOPSIS
 
+    ret, err = function Renderer:setLogicalSize(w, h)
 
-<h2 >Method</h2>
+### ARGUMENTS
 
+-   w, the width of the logical resolution
+-   h, the height of the logical resolution
 
-<h3 >SYNOPSIS</h3>
+### RETURNS
 
+-   ret, true on success or false
 
-<pre><code class="Lua syntaxhl"><span class="CodeRay">ret, err = <span class="keyword">function</span> Renderer:<span class="function">setLogicalSize</span>(w, h)
-</span></code></pre>
-
-<h3 >ARGUMENTS</h3>
-
-
-<ul>
-<li>w, the width of the logical resolution</li>
-<li>h, the height of the logical resolution</li>
-</ul>
-
-
-<h3 >RETURNS</h3>
-
-
-<ul>
-<li>ret, true on success or false</li>
-</ul>
