@@ -1,38 +1,38 @@
 
-<h1 >Font:sizeUnicode<a href="#Ttf-FontSizeUnicode_FontsizeUnicode" class="wiki-anchor">&para;</a></h1>
+<h1 >Font:sizeUnicode</h1>
 
 
-	<p>Compute the text size.</p>
+<p>Compute the text size.</p>
 
 
-<h2 >Method<a href="#Ttf-FontSizeUnicode_Method" class="wiki-anchor">&para;</a></h2>
+<h2 >Method</h2>
 
 
-<h3 >SYNOPSIS<a href="#Ttf-FontSizeUnicode_SYNOPSIS" class="wiki-anchor">&para;</a></h3>
+<h3 >SYNOPSIS</h3>
 
 
 <pre><code class="Lua syntaxhl"><span class="CodeRay">w, h, err = <span class="keyword">function</span> Font:<span class="function">sizeText</span>(seq)
 </span></code></pre>
 
-<h3 >ARGUMENTS<a href="#Ttf-FontSizeUnicode_ARGUMENTS" class="wiki-anchor">&para;</a></h3>
+<h3 >ARGUMENTS</h3>
 
 
-	<ul>
-	<li>seq, a sequence table of all unicode characters</li>
-	</ul>
+<ul>
+<li>seq, a sequence table of all unicode characters</li>
+</ul>
 
 
-<h3 >RETURNS<a href="#Ttf-FontSizeUnicode_RETURNS" class="wiki-anchor">&para;</a></h3>
+<h3 >RETURNS</h3>
 
 
-	<ul>
-	<li>w, the width or nil on failure</li>
-		<li>h, the height or nil on failure</li>
-		<li>err, the error message</li>
-	</ul>
+<ul>
+<li>w, the width or nil on failure</li>
+<li>h, the height or nil on failure</li>
+<li>err, the error message</li>
+</ul>
 
 
-<h3 >EXAMPLE<a href="#Ttf-FontSizeUnicode_EXAMPLE" class="wiki-anchor">&para;</a></h3>
+<h3 >EXAMPLE</h3>
 
 
 <pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="comment">-- &quot;Gérard&quot; </span>

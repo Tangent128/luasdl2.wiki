@@ -1,40 +1,40 @@
 
-<h1 >Font:renderUnicode<a href="#Ttf-FontRenderUnicode_FontrenderUnicode" class="wiki-anchor">&para;</a></h1>
+<h1 >Font:renderUnicode</h1>
 
 
-	<p>Render a unicode table and create a SDL_Surface.</p>
+<p>Render a unicode table and create a SDL_Surface.</p>
 
 
-<h2 >Method<a href="#Ttf-FontRenderUnicode_Method" class="wiki-anchor">&para;</a></h2>
+<h2 >Method</h2>
 
 
-<h3 >SYNOPSIS<a href="#Ttf-FontRenderUnicode_SYNOPSIS" class="wiki-anchor">&para;</a></h3>
+<h3 >SYNOPSIS</h3>
 
 
 <pre><code class="Lua syntaxhl"><span class="CodeRay">s, err = <span class="keyword">function</span> Font:<span class="function">renderUnicode</span>(seq, style, fg, bg)
 </span></code></pre>
 
-<h3 >ARGUMENTS<a href="#Ttf-FontRenderUnicode_ARGUMENTS" class="wiki-anchor">&para;</a></h3>
+<h3 >ARGUMENTS</h3>
 
 
-	<ul>
-	<li>seq, a sequence table of all unicode characters</li>
-		<li>style, one of: "shaded", "solid", "blended" </li>
-		<li>fg, the foregroung color (see <a href="Sdl-ColorTable" class="wiki-page">Color (table)</a> or <a href="Sdl-ColorHex" class="wiki-page">Color (hexadecimal)</a>)</li>
-		<li>bg, the background color, only if style is "shaded" (see <a href="Sdl-ColorTable" class="wiki-page">Color (table)</a> or <a href="Sdl-ColorHex" class="wiki-page">Color (hexadecimal)</a>)</li>
-	</ul>
+<ul>
+<li>seq, a sequence table of all unicode characters</li>
+<li>style, one of: "shaded", "solid", "blended" </li>
+<li>fg, the foregroung color (see <a href="Sdl-ColorTable" class="wiki-page">Color (table)</a> or <a href="Sdl-ColorHex" class="wiki-page">Color (hexadecimal)</a>)</li>
+<li>bg, the background color, only if style is "shaded" (see <a href="Sdl-ColorTable" class="wiki-page">Color (table)</a> or <a href="Sdl-ColorHex" class="wiki-page">Color (hexadecimal)</a>)</li>
+</ul>
 
 
-<h3 >RETURNS<a href="#Ttf-FontRenderUnicode_RETURNS" class="wiki-anchor">&para;</a></h3>
+<h3 >RETURNS</h3>
 
 
-	<ul>
-	<li>s, the surface object or nil on failure (see <a href="Sdl-SurfaceObject" class="wiki-page">Surface</a>)</li>
-		<li>err, the error message</li>
-	</ul>
+<ul>
+<li>s, the surface object or nil on failure (see <a href="Sdl-SurfaceObject" class="wiki-page">Surface</a>)</li>
+<li>err, the error message</li>
+</ul>
 
 
-<h3 >EXAMPLE<a href="#Ttf-FontRenderUnicode_EXAMPLE" class="wiki-anchor">&para;</a></h3>
+<h3 >EXAMPLE</h3>
 
 
 <pre><code class="Lua syntaxhl"><span class="CodeRay"><span class="comment">-- &quot;Gérard&quot; </span>

@@ -1,14 +1,14 @@
 
-<h1 >SDL.key<a href="#Sdl-Key_SDLkey" class="wiki-anchor">&para;</a></h1>
+<h1 >SDL.key</h1>
 
 
-	<p>Enumeration for keys.</p>
+<p>Enumeration for keys.</p>
 
 
-<h2 >Enum<a href="#Sdl-Key_Enum" class="wiki-anchor">&para;</a></h2>
+<h2 >Enum</h2>
 
 
-<h3 >SYNOPSIS<a href="#Sdl-Key_SYNOPSIS" class="wiki-anchor">&para;</a></h3>
+<h3 >SYNOPSIS</h3>
 
 
 <pre><code class="Lua syntaxhl"><span class="CodeRay">SDL.key = <span class="map"><span class="delimiter">{</span>
@@ -33,16 +33,16 @@
     Minus,
     Period,
     Slash,
-    <span class="integer">0</span>,
-    <span class="integer">1</span>,
-    <span class="integer">2</span>,
-    <span class="integer">3</span>,
-    <span class="integer">4</span>,
-    <span class="integer">5</span>,
-    <span class="integer">6</span>,
-    <span class="integer">7</span>,
-    <span class="integer">8</span>,
-    <span class="integer">9</span>,
+<span class="integer">0</span>,
+<span class="integer">1</span>,
+<span class="integer">2</span>,
+<span class="integer">3</span>,
+<span class="integer">4</span>,
+<span class="integer">5</span>,
+<span class="integer">6</span>,
+<span class="integer">7</span>,
+<span class="integer">8</span>,
+<span class="integer">9</span>,
     Colon,
     Semicolon,
     Less,
@@ -251,244 +251,244 @@
 <span class="delimiter">}</span></span>
 </span></code></pre>
 
-<h3 >VALUES<a href="#Sdl-Key_VALUES" class="wiki-anchor">&para;</a></h3>
+<h3 >VALUES</h3>
 
 
-	<ul>
-	<li><strong>Unknown</strong>, SDLK_UNKNOWN</li>
-		<li><strong>Return</strong>, SDLK_RETURN</li>
-		<li><strong>Escape</strong>, SDLK_ESCAPE</li>
-		<li><strong>Backspace</strong>, SDLK_BACKSPACE</li>
-		<li><strong>Tab</strong>, SDLK_TAB</li>
-		<li><strong>Space</strong>, SDLK_SPACE</li>
-		<li><strong>Exclaim</strong>, SDLK_EXCLAIM</li>
-		<li><strong>Quotedbl</strong>, SDLK_QUOTEDBL</li>
-		<li><strong>Hash</strong>, SDLK_HASH</li>
-		<li><strong>Percent</strong>, SDLK_PERCENT</li>
-		<li><strong>Dollar</strong>, SDLK_DOLLAR</li>
-		<li><strong>Ampersand</strong>, SDLK_AMPERSAND</li>
-		<li><strong>Quote</strong>, SDLK_QUOTE</li>
-		<li><strong>LeftParen</strong>, SDLK_LEFTPAREN</li>
-		<li><strong>RightParen</strong>, SDLK_RIGHTPAREN</li>
-		<li><strong>Asterisk</strong>, SDLK_ASTERISK</li>
-		<li><strong>Plus</strong>, SDLK_PLUS</li>
-		<li><strong>Comma</strong>, SDLK_COMMA</li>
-		<li><strong>Minus</strong>, SDLK_MINUS</li>
-		<li><strong>Period</strong>, SDLK_PERIOD</li>
-		<li><strong>Slash</strong>, SDLK_SLASH</li>
-		<li><strong>0</strong>, SDLK_0</li>
-		<li><strong>1</strong>, SDLK_1</li>
-		<li><strong>2</strong>, SDLK_2</li>
-		<li><strong>3</strong>, SDLK_3</li>
-		<li><strong>4</strong>, SDLK_4</li>
-		<li><strong>5</strong>, SDLK_5</li>
-		<li><strong>6</strong>, SDLK_6</li>
-		<li><strong>7</strong>, SDLK_7</li>
-		<li><strong>8</strong>, SDLK_8</li>
-		<li><strong>9</strong>, SDLK_9</li>
-		<li><strong>Colon</strong>, SDLK_COLON</li>
-		<li><strong>Semicolon</strong>, SDLK_SEMICOLON</li>
-		<li><strong>Less</strong>, SDLK_LESS</li>
-		<li><strong>Equals</strong>, SDLK_EQUALS</li>
-		<li><strong>Greater</strong>, SDLK_GREATER</li>
-		<li><strong>Question</strong>, SDLK_QUESTION</li>
-		<li><strong>At</strong>, SDLK_AT</li>
-		<li><strong>LeftBracked</strong>, SDLK_LEFTBRACKET</li>
-		<li><strong>Backslash</strong>, SDLK_BACKSLASH</li>
-		<li><strong>RightBracket</strong>, SDLK_RIGHTBRACKET</li>
-		<li><strong>Caret</strong>, SDLK_CARET</li>
-		<li><strong>Underscore</strong>, SDLK_UNDERSCORE</li>
-		<li><strong>Backquote</strong>, SDLK_BACKQUOTE</li>
-		<li><strong>a</strong>, SDLK_a</li>
-		<li><strong>b</strong>, SDLK_b</li>
-		<li><strong>c</strong>, SDLK_c</li>
-		<li><strong>d</strong>, SDLK_d</li>
-		<li><strong>e</strong>, SDLK_e</li>
-		<li><strong>f</strong>, SDLK_f</li>
-		<li><strong>g</strong>, SDLK_g</li>
-		<li><strong>h</strong>, SDLK_h</li>
-		<li><strong>i</strong>, SDLK_i</li>
-		<li><strong>j</strong>, SDLK_j</li>
-		<li><strong>k</strong>, SDLK_k</li>
-		<li><strong>l</strong>, SDLK_l</li>
-		<li><strong>m</strong>, SDLK_m</li>
-		<li><strong>n</strong>, SDLK_n</li>
-		<li><strong>o</strong>, SDLK_o</li>
-		<li><strong>p</strong>, SDLK_p</li>
-		<li><strong>q</strong>, SDLK_q</li>
-		<li><strong>r</strong>, SDLK_r</li>
-		<li><strong>s</strong>, SDLK_s</li>
-		<li><strong>t</strong>, SDLK_t</li>
-		<li><strong>u</strong>, SDLK_u</li>
-		<li><strong>v</strong>, SDLK_v</li>
-		<li><strong>w</strong>, SDLK_w</li>
-		<li><strong>x</strong>, SDLK_x</li>
-		<li><strong>y</strong>, SDLK_y</li>
-		<li><strong>z</strong>, SDLK_z</li>
-		<li><strong>Capslock</strong>, SDLK_CAPSLOCK</li>
-		<li><strong>F1</strong>, SDLK_F1</li>
-		<li><strong>F2</strong>, SDLK_F2</li>
-		<li><strong>F3</strong>, SDLK_F3</li>
-		<li><strong>F4</strong>, SDLK_F4</li>
-		<li><strong>F5</strong>, SDLK_F5</li>
-		<li><strong>F6</strong>, SDLK_F6</li>
-		<li><strong>F7</strong>, SDLK_F7</li>
-		<li><strong>F8</strong>, SDLK_F8</li>
-		<li><strong>F9</strong>, SDLK_F9</li>
-		<li><strong>F10</strong>, SDLK_F10</li>
-		<li><strong>F11</strong>, SDLK_F11</li>
-		<li><strong>F11</strong>, SDLK_F12</li>
-		<li><strong>Printscreen</strong>, SDLK_PRINTSCREEN</li>
-		<li><strong>ScrollLock</strong>, SDLK_SCROLLLOCK</li>
-		<li><strong>Pause</strong>, SDLK_PAUSE</li>
-		<li><strong>Insert</strong>, SDLK_INSERT</li>
-		<li><strong>Home</strong>, SDLK_HOME</li>
-		<li><strong>PageUp</strong>, SDLK_PAGEUP</li>
-		<li><strong>Delete</strong>, SDLK_DELETE</li>
-		<li><strong>End</strong>, SDLK_END</li>
-		<li><strong>PageDown</strong>, SDLK_PAGEDOWN</li>
-		<li><strong>Right</strong>, SDLK_RIGHT</li>
-		<li><strong>Left</strong>, SDLK_LEFT</li>
-		<li><strong>Down</strong>, SDLK_DOWN</li>
-		<li><strong>Up</strong>, SDLK_UP</li>
-		<li><strong>NumlockClear</strong>, SDLK_NUMLOCKCLEAR</li>
-		<li><strong>KPDivide</strong>, SDLK_KP_DIVIDE</li>
-		<li><strong>KPMultiply</strong>, SDLK_KP_MULTIPLY</li>
-		<li><strong>KPMinus</strong>, SDLK_KP_MINUS</li>
-		<li><strong>KPPlus</strong>, SDLK_KP_PLUS</li>
-		<li><strong>KPEnter</strong>, SDLK_KP_ENTER</li>
-		<li><strong>KP1</strong>, SDLK_KP_1</li>
-		<li><strong>KP2</strong>, SDLK_KP_2</li>
-		<li><strong>KP3</strong>, SDLK_KP_3</li>
-		<li><strong>KP4</strong>, SDLK_KP_4</li>
-		<li><strong>KP5</strong>, SDLK_KP_5</li>
-		<li><strong>KP6</strong>, SDLK_KP_6</li>
-		<li><strong>KP7</strong>, SDLK_KP_7</li>
-		<li><strong>KP8</strong>, SDLK_KP_8</li>
-		<li><strong>KP9</strong>, SDLK_KP_9</li>
-		<li><strong>KP0</strong>, SDLK_KP_0</li>
-		<li><strong>KPPeriod</strong>, SDLK_KP_PERIOD</li>
-		<li><strong>Application</strong>, SDLK_APPLICATION</li>
-		<li><strong>Power</strong>, SDLK_POWER</li>
-		<li><strong>KPEquals</strong>, SDLK_KP_EQUALS</li>
-		<li><strong>F13</strong>, SDLK_F13</li>
-		<li><strong>F14</strong>, SDLK_F14</li>
-		<li><strong>F15</strong>, SDLK_F15</li>
-		<li><strong>F16</strong>, SDLK_F16</li>
-		<li><strong>F17</strong>, SDLK_F17</li>
-		<li><strong>F18</strong>, SDLK_F18</li>
-		<li><strong>F19</strong>, SDLK_F19</li>
-		<li><strong>F20</strong>, SDLK_F20</li>
-		<li><strong>F21</strong>, SDLK_F21</li>
-		<li><strong>F22</strong>, SDLK_F22</li>
-		<li><strong>F23</strong>, SDLK_F23</li>
-		<li><strong>F24</strong>, SDLK_F24</li>
-		<li><strong>Execute</strong>, SDLK_EXECUTE</li>
-		<li><strong>Help</strong>, SDLK_HELP</li>
-		<li><strong>Menu</strong>, SDLK_MENU</li>
-		<li><strong>Select</strong>, SDLK_SELECT</li>
-		<li><strong>Stop</strong>, SDLK_STOP</li>
-		<li><strong>Again</strong>, SDLK_AGAIN</li>
-		<li><strong>Undo</strong>, SDLK_UNDO</li>
-		<li><strong>Cut</strong>, SDLK_CUT</li>
-		<li><strong>Copy</strong>, SDLK_COPY</li>
-		<li><strong>Paste</strong>, SDLK_PASTE</li>
-		<li><strong>Find</strong>, SDLK_FIND</li>
-		<li><strong>Mute</strong>, SDLK_MUTE</li>
-		<li><strong>VolumeUp</strong>, SDLK_VOLUMEUP</li>
-		<li><strong>VolumeDown</strong>, SDLK_VOLUMEDOWN</li>
-		<li><strong>KPComma</strong>, SDLK_KP_COMMA</li>
-		<li><strong>KPEqualsAS400</strong>, SDLK_KP_EQUALSAS400</li>
-		<li><strong>Alterase</strong>, SDLK_ALTERASE</li>
-		<li><strong>SysReq</strong>, SDLK_SYSREQ</li>
-		<li><strong>Cancel</strong>, SDLK_CANCEL</li>
-		<li><strong>Clear</strong>, SDLK_CLEAR</li>
-		<li><strong>Prior</strong>, SDLK_PRIOR</li>
-		<li><strong>Return2</strong>, SDLK_RETURN2</li>
-		<li><strong>Separator</strong>, SDLK_SEPARATOR</li>
-		<li><strong>Out</strong>, SDLK_OUT</li>
-		<li><strong>Oper</strong>, SDLK_OPER</li>
-		<li><strong>Clearagain</strong>, SDLK_CLEARAGAIN</li>
-		<li><strong>CrSel</strong>, SDLK_CRSEL</li>
-		<li><strong>Exsel</strong>, SDLK_EXSEL</li>
-		<li><strong>KP00</strong>, SDLK_KP_00</li>
-		<li><strong>KP000</strong>, SDLK_KP_000</li>
-		<li><strong>ThousandsSeparator</strong>, SDLK_THOUSANDSSEPARATOR</li>
-		<li><strong>DecimalSeparator</strong>, SDLK_DECIMALSEPARATOR</li>
-		<li><strong>CurrencyUnit</strong>, SDLK_CURRENCYUNIT</li>
-		<li><strong>CurrencySubUnit</strong>, SDLK_CURRENCYSUBUNIT</li>
-		<li><strong>KPLeftParen</strong>, SDLK_KP_LEFTPAREN</li>
-		<li><strong>KPRightParen</strong>, SDLK_KP_RIGHTPAREN</li>
-		<li><strong>KPLeftBrace</strong>, SDLK_KP_LEFTBRACE</li>
-		<li><strong>KPRightBrace</strong>, SDLK_KP_RIGHTBRACE</li>
-		<li><strong>KPTab</strong>, SDLK_KP_TAB</li>
-		<li><strong>KPBackSpace</strong>, SDLK_KP_BACKSPACE</li>
-		<li><strong>KPA</strong>, SDLK_KP_A</li>
-		<li><strong>KPB</strong>, SDLK_KP_B</li>
-		<li><strong>KPC</strong>, SDLK_KP_C</li>
-		<li><strong>KPD</strong>, SDLK_KP_D</li>
-		<li><strong>KPE</strong>, SDLK_KP_E</li>
-		<li><strong>KPF</strong>, SDLK_KP_F</li>
-		<li><strong>KPXor</strong>, SDLK_KP_XOR</li>
-		<li><strong>KPPower</strong>, SDLK_KP_POWER</li>
-		<li><strong>KPPercent</strong>, SDLK_KP_PERCENT</li>
-		<li><strong>KPLess</strong>, SDLK_KP_LESS</li>
-		<li><strong>KPGreater</strong>, SDLK_KP_GREATER</li>
-		<li><strong>KPAmpersand</strong>, SDLK_KP_AMPERSAND</li>
-		<li><strong>KPDblAmpersand</strong>, SDLK_KP_DBLAMPERSAND</li>
-		<li><strong>KPVerticalBar</strong>, SDLK_KP_VERTICALBAR</li>
-		<li><strong>KPDblVerticalBar</strong>, SDLK_KP_DBLVERTICALBAR</li>
-		<li><strong>KPColon</strong>, SDLK_KP_COLON</li>
-		<li><strong>KPHash</strong>, SDLK_KP_HASH</li>
-		<li><strong>KPSpace</strong>, SDLK_KP_SPACE</li>
-		<li><strong>KPAt</strong>, SDLK_KP_AT</li>
-		<li><strong>KPExclam</strong>, SDLK_KP_EXCLAM</li>
-		<li><strong>KPMemStore</strong>, SDLK_KP_MEMSTORE</li>
-		<li><strong>KPMemRecall</strong>, SDLK_KP_MEMRECALL</li>
-		<li><strong>KPMemClear</strong>, SDLK_KP_MEMCLEAR</li>
-		<li><strong>KPMemAdd</strong>, SDLK_KP_MEMADD</li>
-		<li><strong>KPMemSubstract</strong>, SDLK_KP_MEMSUBTRACT</li>
-		<li><strong>KPMemMultiply</strong>, SDLK_KP_MEMMULTIPLY</li>
-		<li><strong>KPMemDivide</strong>, SDLK_KP_MEMDIVIDE</li>
-		<li><strong>KPPlusMinus</strong>, SDLK_KP_PLUSMINUS</li>
-		<li><strong>KPClear</strong>, SDLK_KP_CLEAR</li>
-		<li><strong>KPClearEntry</strong>, SDLK_KP_CLEARENTRY</li>
-		<li><strong>KPBinary</strong>, SDLK_KP_BINARY</li>
-		<li><strong>KPOctal</strong>, SDLK_KP_OCTAL</li>
-		<li><strong>KPDecimal</strong>, SDLK_KP_DECIMAL</li>
-		<li><strong>KPHexadecimal</strong>, SDLK_KP_HEXADECIMAL</li>
-		<li><strong>LeftControl</strong>, SDLK_LCTRL</li>
-		<li><strong>LeftShift</strong>, SDLK_LSHIFT</li>
-		<li><strong>LeftAlt</strong>, SDLK_LALT</li>
-		<li><strong>LeftGUI</strong>, SDLK_LGUI</li>
-		<li><strong>RightControl</strong>, SDLK_RCTRL</li>
-		<li><strong>RightShift</strong>, SDLK_RSHIFT</li>
-		<li><strong>RightAlt</strong>, SDLK_RALT</li>
-		<li><strong>RGUI</strong>, SDLK_RGUI</li>
-		<li><strong>Mode</strong>, SDLK_MODE</li>
-		<li><strong>AudioNext</strong>, SDLK_AUDIONEXT</li>
-		<li><strong>AudioPrev</strong>, SDLK_AUDIOPREV</li>
-		<li><strong>AudioStop</strong>, SDLK_AUDIOSTOP</li>
-		<li><strong>AudioPlay</strong>, SDLK_AUDIOPLAY</li>
-		<li><strong>AudioMute</strong>, SDLK_AUDIOMUTE</li>
-		<li><strong>MediaSelect</strong>, SDLK_MEDIASELECT</li>
-		<li><strong>WWW</strong>, SDLK_WWW</li>
-		<li><strong>Mail</strong>, SDLK_MAIL</li>
-		<li><strong>Calculator</strong>, SDLK_CALCULATOR</li>
-		<li><strong>Computer</strong>, SDLK_COMPUTER</li>
-		<li><strong>ACSearch</strong>, SDLK_AC_SEARCH</li>
-		<li><strong>ACHome</strong>, SDLK_AC_HOME</li>
-		<li><strong>ACBack</strong>, SDLK_AC_BACK</li>
-		<li><strong>ACForward</strong>, SDLK_AC_FORWARD</li>
-		<li><strong>ACStop</strong>, SDLK_AC_STOP</li>
-		<li><strong>ACRefresh</strong>, SDLK_AC_REFRESH</li>
-		<li><strong>ACBookmarks</strong>, SDLK_AC_BOOKMARKS</li>
-		<li><strong>BrightnessDown</strong>, SDLK_BRIGHTNESSDOWN</li>
-		<li><strong>BrightnessUp</strong>, SDLK_BRIGHTNESSUP</li>
-		<li><strong>DisplaySwitch</strong>, SDLK_DISPLAYSWITCH</li>
-		<li><strong>KBDIllumToggle</strong>, SDLK_KBDILLUMTOGGLE</li>
-		<li><strong>KBDIllumDown</strong>, SDLK_KBDILLUMDOWN</li>
-		<li><strong>KBDIllumUp</strong>, SDLK_KBDILLUMUP</li>
-		<li><strong>Eject</strong>, SDLK_EJECT</li>
-		<li><strong>Sleep</strong>, SDLK_SLEEP</li>
-	</ul>
+<ul>
+<li><strong>Unknown</strong>, SDLK_UNKNOWN</li>
+<li><strong>Return</strong>, SDLK_RETURN</li>
+<li><strong>Escape</strong>, SDLK_ESCAPE</li>
+<li><strong>Backspace</strong>, SDLK_BACKSPACE</li>
+<li><strong>Tab</strong>, SDLK_TAB</li>
+<li><strong>Space</strong>, SDLK_SPACE</li>
+<li><strong>Exclaim</strong>, SDLK_EXCLAIM</li>
+<li><strong>Quotedbl</strong>, SDLK_QUOTEDBL</li>
+<li><strong>Hash</strong>, SDLK_HASH</li>
+<li><strong>Percent</strong>, SDLK_PERCENT</li>
+<li><strong>Dollar</strong>, SDLK_DOLLAR</li>
+<li><strong>Ampersand</strong>, SDLK_AMPERSAND</li>
+<li><strong>Quote</strong>, SDLK_QUOTE</li>
+<li><strong>LeftParen</strong>, SDLK_LEFTPAREN</li>
+<li><strong>RightParen</strong>, SDLK_RIGHTPAREN</li>
+<li><strong>Asterisk</strong>, SDLK_ASTERISK</li>
+<li><strong>Plus</strong>, SDLK_PLUS</li>
+<li><strong>Comma</strong>, SDLK_COMMA</li>
+<li><strong>Minus</strong>, SDLK_MINUS</li>
+<li><strong>Period</strong>, SDLK_PERIOD</li>
+<li><strong>Slash</strong>, SDLK_SLASH</li>
+<li><strong>0</strong>, SDLK_0</li>
+<li><strong>1</strong>, SDLK_1</li>
+<li><strong>2</strong>, SDLK_2</li>
+<li><strong>3</strong>, SDLK_3</li>
+<li><strong>4</strong>, SDLK_4</li>
+<li><strong>5</strong>, SDLK_5</li>
+<li><strong>6</strong>, SDLK_6</li>
+<li><strong>7</strong>, SDLK_7</li>
+<li><strong>8</strong>, SDLK_8</li>
+<li><strong>9</strong>, SDLK_9</li>
+<li><strong>Colon</strong>, SDLK_COLON</li>
+<li><strong>Semicolon</strong>, SDLK_SEMICOLON</li>
+<li><strong>Less</strong>, SDLK_LESS</li>
+<li><strong>Equals</strong>, SDLK_EQUALS</li>
+<li><strong>Greater</strong>, SDLK_GREATER</li>
+<li><strong>Question</strong>, SDLK_QUESTION</li>
+<li><strong>At</strong>, SDLK_AT</li>
+<li><strong>LeftBracked</strong>, SDLK_LEFTBRACKET</li>
+<li><strong>Backslash</strong>, SDLK_BACKSLASH</li>
+<li><strong>RightBracket</strong>, SDLK_RIGHTBRACKET</li>
+<li><strong>Caret</strong>, SDLK_CARET</li>
+<li><strong>Underscore</strong>, SDLK_UNDERSCORE</li>
+<li><strong>Backquote</strong>, SDLK_BACKQUOTE</li>
+<li><strong>a</strong>, SDLK_a</li>
+<li><strong>b</strong>, SDLK_b</li>
+<li><strong>c</strong>, SDLK_c</li>
+<li><strong>d</strong>, SDLK_d</li>
+<li><strong>e</strong>, SDLK_e</li>
+<li><strong>f</strong>, SDLK_f</li>
+<li><strong>g</strong>, SDLK_g</li>
+<li><strong>h</strong>, SDLK_h</li>
+<li><strong>i</strong>, SDLK_i</li>
+<li><strong>j</strong>, SDLK_j</li>
+<li><strong>k</strong>, SDLK_k</li>
+<li><strong>l</strong>, SDLK_l</li>
+<li><strong>m</strong>, SDLK_m</li>
+<li><strong>n</strong>, SDLK_n</li>
+<li><strong>o</strong>, SDLK_o</li>
+<li><strong>p</strong>, SDLK_p</li>
+<li><strong>q</strong>, SDLK_q</li>
+<li><strong>r</strong>, SDLK_r</li>
+<li><strong>s</strong>, SDLK_s</li>
+<li><strong>t</strong>, SDLK_t</li>
+<li><strong>u</strong>, SDLK_u</li>
+<li><strong>v</strong>, SDLK_v</li>
+<li><strong>w</strong>, SDLK_w</li>
+<li><strong>x</strong>, SDLK_x</li>
+<li><strong>y</strong>, SDLK_y</li>
+<li><strong>z</strong>, SDLK_z</li>
+<li><strong>Capslock</strong>, SDLK_CAPSLOCK</li>
+<li><strong>F1</strong>, SDLK_F1</li>
+<li><strong>F2</strong>, SDLK_F2</li>
+<li><strong>F3</strong>, SDLK_F3</li>
+<li><strong>F4</strong>, SDLK_F4</li>
+<li><strong>F5</strong>, SDLK_F5</li>
+<li><strong>F6</strong>, SDLK_F6</li>
+<li><strong>F7</strong>, SDLK_F7</li>
+<li><strong>F8</strong>, SDLK_F8</li>
+<li><strong>F9</strong>, SDLK_F9</li>
+<li><strong>F10</strong>, SDLK_F10</li>
+<li><strong>F11</strong>, SDLK_F11</li>
+<li><strong>F11</strong>, SDLK_F12</li>
+<li><strong>Printscreen</strong>, SDLK_PRINTSCREEN</li>
+<li><strong>ScrollLock</strong>, SDLK_SCROLLLOCK</li>
+<li><strong>Pause</strong>, SDLK_PAUSE</li>
+<li><strong>Insert</strong>, SDLK_INSERT</li>
+<li><strong>Home</strong>, SDLK_HOME</li>
+<li><strong>PageUp</strong>, SDLK_PAGEUP</li>
+<li><strong>Delete</strong>, SDLK_DELETE</li>
+<li><strong>End</strong>, SDLK_END</li>
+<li><strong>PageDown</strong>, SDLK_PAGEDOWN</li>
+<li><strong>Right</strong>, SDLK_RIGHT</li>
+<li><strong>Left</strong>, SDLK_LEFT</li>
+<li><strong>Down</strong>, SDLK_DOWN</li>
+<li><strong>Up</strong>, SDLK_UP</li>
+<li><strong>NumlockClear</strong>, SDLK_NUMLOCKCLEAR</li>
+<li><strong>KPDivide</strong>, SDLK_KP_DIVIDE</li>
+<li><strong>KPMultiply</strong>, SDLK_KP_MULTIPLY</li>
+<li><strong>KPMinus</strong>, SDLK_KP_MINUS</li>
+<li><strong>KPPlus</strong>, SDLK_KP_PLUS</li>
+<li><strong>KPEnter</strong>, SDLK_KP_ENTER</li>
+<li><strong>KP1</strong>, SDLK_KP_1</li>
+<li><strong>KP2</strong>, SDLK_KP_2</li>
+<li><strong>KP3</strong>, SDLK_KP_3</li>
+<li><strong>KP4</strong>, SDLK_KP_4</li>
+<li><strong>KP5</strong>, SDLK_KP_5</li>
+<li><strong>KP6</strong>, SDLK_KP_6</li>
+<li><strong>KP7</strong>, SDLK_KP_7</li>
+<li><strong>KP8</strong>, SDLK_KP_8</li>
+<li><strong>KP9</strong>, SDLK_KP_9</li>
+<li><strong>KP0</strong>, SDLK_KP_0</li>
+<li><strong>KPPeriod</strong>, SDLK_KP_PERIOD</li>
+<li><strong>Application</strong>, SDLK_APPLICATION</li>
+<li><strong>Power</strong>, SDLK_POWER</li>
+<li><strong>KPEquals</strong>, SDLK_KP_EQUALS</li>
+<li><strong>F13</strong>, SDLK_F13</li>
+<li><strong>F14</strong>, SDLK_F14</li>
+<li><strong>F15</strong>, SDLK_F15</li>
+<li><strong>F16</strong>, SDLK_F16</li>
+<li><strong>F17</strong>, SDLK_F17</li>
+<li><strong>F18</strong>, SDLK_F18</li>
+<li><strong>F19</strong>, SDLK_F19</li>
+<li><strong>F20</strong>, SDLK_F20</li>
+<li><strong>F21</strong>, SDLK_F21</li>
+<li><strong>F22</strong>, SDLK_F22</li>
+<li><strong>F23</strong>, SDLK_F23</li>
+<li><strong>F24</strong>, SDLK_F24</li>
+<li><strong>Execute</strong>, SDLK_EXECUTE</li>
+<li><strong>Help</strong>, SDLK_HELP</li>
+<li><strong>Menu</strong>, SDLK_MENU</li>
+<li><strong>Select</strong>, SDLK_SELECT</li>
+<li><strong>Stop</strong>, SDLK_STOP</li>
+<li><strong>Again</strong>, SDLK_AGAIN</li>
+<li><strong>Undo</strong>, SDLK_UNDO</li>
+<li><strong>Cut</strong>, SDLK_CUT</li>
+<li><strong>Copy</strong>, SDLK_COPY</li>
+<li><strong>Paste</strong>, SDLK_PASTE</li>
+<li><strong>Find</strong>, SDLK_FIND</li>
+<li><strong>Mute</strong>, SDLK_MUTE</li>
+<li><strong>VolumeUp</strong>, SDLK_VOLUMEUP</li>
+<li><strong>VolumeDown</strong>, SDLK_VOLUMEDOWN</li>
+<li><strong>KPComma</strong>, SDLK_KP_COMMA</li>
+<li><strong>KPEqualsAS400</strong>, SDLK_KP_EQUALSAS400</li>
+<li><strong>Alterase</strong>, SDLK_ALTERASE</li>
+<li><strong>SysReq</strong>, SDLK_SYSREQ</li>
+<li><strong>Cancel</strong>, SDLK_CANCEL</li>
+<li><strong>Clear</strong>, SDLK_CLEAR</li>
+<li><strong>Prior</strong>, SDLK_PRIOR</li>
+<li><strong>Return2</strong>, SDLK_RETURN2</li>
+<li><strong>Separator</strong>, SDLK_SEPARATOR</li>
+<li><strong>Out</strong>, SDLK_OUT</li>
+<li><strong>Oper</strong>, SDLK_OPER</li>
+<li><strong>Clearagain</strong>, SDLK_CLEARAGAIN</li>
+<li><strong>CrSel</strong>, SDLK_CRSEL</li>
+<li><strong>Exsel</strong>, SDLK_EXSEL</li>
+<li><strong>KP00</strong>, SDLK_KP_00</li>
+<li><strong>KP000</strong>, SDLK_KP_000</li>
+<li><strong>ThousandsSeparator</strong>, SDLK_THOUSANDSSEPARATOR</li>
+<li><strong>DecimalSeparator</strong>, SDLK_DECIMALSEPARATOR</li>
+<li><strong>CurrencyUnit</strong>, SDLK_CURRENCYUNIT</li>
+<li><strong>CurrencySubUnit</strong>, SDLK_CURRENCYSUBUNIT</li>
+<li><strong>KPLeftParen</strong>, SDLK_KP_LEFTPAREN</li>
+<li><strong>KPRightParen</strong>, SDLK_KP_RIGHTPAREN</li>
+<li><strong>KPLeftBrace</strong>, SDLK_KP_LEFTBRACE</li>
+<li><strong>KPRightBrace</strong>, SDLK_KP_RIGHTBRACE</li>
+<li><strong>KPTab</strong>, SDLK_KP_TAB</li>
+<li><strong>KPBackSpace</strong>, SDLK_KP_BACKSPACE</li>
+<li><strong>KPA</strong>, SDLK_KP_A</li>
+<li><strong>KPB</strong>, SDLK_KP_B</li>
+<li><strong>KPC</strong>, SDLK_KP_C</li>
+<li><strong>KPD</strong>, SDLK_KP_D</li>
+<li><strong>KPE</strong>, SDLK_KP_E</li>
+<li><strong>KPF</strong>, SDLK_KP_F</li>
+<li><strong>KPXor</strong>, SDLK_KP_XOR</li>
+<li><strong>KPPower</strong>, SDLK_KP_POWER</li>
+<li><strong>KPPercent</strong>, SDLK_KP_PERCENT</li>
+<li><strong>KPLess</strong>, SDLK_KP_LESS</li>
+<li><strong>KPGreater</strong>, SDLK_KP_GREATER</li>
+<li><strong>KPAmpersand</strong>, SDLK_KP_AMPERSAND</li>
+<li><strong>KPDblAmpersand</strong>, SDLK_KP_DBLAMPERSAND</li>
+<li><strong>KPVerticalBar</strong>, SDLK_KP_VERTICALBAR</li>
+<li><strong>KPDblVerticalBar</strong>, SDLK_KP_DBLVERTICALBAR</li>
+<li><strong>KPColon</strong>, SDLK_KP_COLON</li>
+<li><strong>KPHash</strong>, SDLK_KP_HASH</li>
+<li><strong>KPSpace</strong>, SDLK_KP_SPACE</li>
+<li><strong>KPAt</strong>, SDLK_KP_AT</li>
+<li><strong>KPExclam</strong>, SDLK_KP_EXCLAM</li>
+<li><strong>KPMemStore</strong>, SDLK_KP_MEMSTORE</li>
+<li><strong>KPMemRecall</strong>, SDLK_KP_MEMRECALL</li>
+<li><strong>KPMemClear</strong>, SDLK_KP_MEMCLEAR</li>
+<li><strong>KPMemAdd</strong>, SDLK_KP_MEMADD</li>
+<li><strong>KPMemSubstract</strong>, SDLK_KP_MEMSUBTRACT</li>
+<li><strong>KPMemMultiply</strong>, SDLK_KP_MEMMULTIPLY</li>
+<li><strong>KPMemDivide</strong>, SDLK_KP_MEMDIVIDE</li>
+<li><strong>KPPlusMinus</strong>, SDLK_KP_PLUSMINUS</li>
+<li><strong>KPClear</strong>, SDLK_KP_CLEAR</li>
+<li><strong>KPClearEntry</strong>, SDLK_KP_CLEARENTRY</li>
+<li><strong>KPBinary</strong>, SDLK_KP_BINARY</li>
+<li><strong>KPOctal</strong>, SDLK_KP_OCTAL</li>
+<li><strong>KPDecimal</strong>, SDLK_KP_DECIMAL</li>
+<li><strong>KPHexadecimal</strong>, SDLK_KP_HEXADECIMAL</li>
+<li><strong>LeftControl</strong>, SDLK_LCTRL</li>
+<li><strong>LeftShift</strong>, SDLK_LSHIFT</li>
+<li><strong>LeftAlt</strong>, SDLK_LALT</li>
+<li><strong>LeftGUI</strong>, SDLK_LGUI</li>
+<li><strong>RightControl</strong>, SDLK_RCTRL</li>
+<li><strong>RightShift</strong>, SDLK_RSHIFT</li>
+<li><strong>RightAlt</strong>, SDLK_RALT</li>
+<li><strong>RGUI</strong>, SDLK_RGUI</li>
+<li><strong>Mode</strong>, SDLK_MODE</li>
+<li><strong>AudioNext</strong>, SDLK_AUDIONEXT</li>
+<li><strong>AudioPrev</strong>, SDLK_AUDIOPREV</li>
+<li><strong>AudioStop</strong>, SDLK_AUDIOSTOP</li>
+<li><strong>AudioPlay</strong>, SDLK_AUDIOPLAY</li>
+<li><strong>AudioMute</strong>, SDLK_AUDIOMUTE</li>
+<li><strong>MediaSelect</strong>, SDLK_MEDIASELECT</li>
+<li><strong>WWW</strong>, SDLK_WWW</li>
+<li><strong>Mail</strong>, SDLK_MAIL</li>
+<li><strong>Calculator</strong>, SDLK_CALCULATOR</li>
+<li><strong>Computer</strong>, SDLK_COMPUTER</li>
+<li><strong>ACSearch</strong>, SDLK_AC_SEARCH</li>
+<li><strong>ACHome</strong>, SDLK_AC_HOME</li>
+<li><strong>ACBack</strong>, SDLK_AC_BACK</li>
+<li><strong>ACForward</strong>, SDLK_AC_FORWARD</li>
+<li><strong>ACStop</strong>, SDLK_AC_STOP</li>
+<li><strong>ACRefresh</strong>, SDLK_AC_REFRESH</li>
+<li><strong>ACBookmarks</strong>, SDLK_AC_BOOKMARKS</li>
+<li><strong>BrightnessDown</strong>, SDLK_BRIGHTNESSDOWN</li>
+<li><strong>BrightnessUp</strong>, SDLK_BRIGHTNESSUP</li>
+<li><strong>DisplaySwitch</strong>, SDLK_DISPLAYSWITCH</li>
+<li><strong>KBDIllumToggle</strong>, SDLK_KBDILLUMTOGGLE</li>
+<li><strong>KBDIllumDown</strong>, SDLK_KBDILLUMDOWN</li>
+<li><strong>KBDIllumUp</strong>, SDLK_KBDILLUMUP</li>
+<li><strong>Eject</strong>, SDLK_EJECT</li>
+<li><strong>Sleep</strong>, SDLK_SLEEP</li>
+</ul>
