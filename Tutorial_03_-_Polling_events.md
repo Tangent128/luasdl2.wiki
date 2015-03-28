@@ -34,4 +34,4 @@ In that example, we check the type of event and then we used the fields availabl
 Full example
 ------------
 
-Download [03-events.tgz](03-events.tgz)
+Download [03-events.tgz](file/03-events.tgz)

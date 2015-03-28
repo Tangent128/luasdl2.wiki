@@ -89,9 +89,9 @@ In the main loop, we just increase the position and test if it goes to a border 
 Expected output
 ---------------
 
-![](screenshot-07.png)
+![](img/screenshot-07.png)
 
 Full example
 ------------
 
-Download [07-bouncing.tgz](07-bouncing.tgz)
+Download [07-bouncing.tgz](file/07-bouncing.tgz)

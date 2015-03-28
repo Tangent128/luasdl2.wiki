@@ -68,9 +68,9 @@ Convert the surface to texture.
 Expected output
 ---------------
 
-![](screenshot-06.png)
+![](img/screenshot-06.png)
 
 Full example
 ------------
 
-Download [06-text.tgz](06-text.tgz)
+Download [06-text.tgz](file/06-text.tgz)

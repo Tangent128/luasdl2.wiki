@@ -75,9 +75,9 @@ Now that you converted the surface to a texture you can copy it.
 Expected output
 ---------------
 
-![](screenshot-04.png)
+![](img/screenshot-04.png)
 
 Full example
 ------------
 
-Download [04-drawing.tgz](04-drawing.tgz)
+Download [04-drawing.tgz](file/04-drawing.tgz)

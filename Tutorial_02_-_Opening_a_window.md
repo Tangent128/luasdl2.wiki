@@ -28,4 +28,4 @@ Note: setting the initial coordinates `x` and `y` is a bad practice and some win
 Full example
 ------------
 
-Download [02-window.tgz](02-window.tgz)
+Download [02-window.tgz](file/02-window.tgz)

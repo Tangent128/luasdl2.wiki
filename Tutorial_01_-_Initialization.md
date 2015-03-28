@@ -59,4 +59,4 @@ When you're done, calls [SDL.quit](Sdl-quit)
 Full example
 ------------
 
-Download [01-initialization.tgz](01-initialization.tgz)
+Download [01-initialization.tgz](file/01-initialization.tgz)

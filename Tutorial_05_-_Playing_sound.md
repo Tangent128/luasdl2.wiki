@@ -52,4 +52,4 @@ Play the sound on the first channel.
 Full example
 ------------
 
-Download [05-sound.tgz](05-sound.tgz)
+Download [05-sound.tgz](file/05-sound.tgz)

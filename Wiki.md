@@ -12,7 +12,7 @@ Lua-SDL2
 -   Tutorials
 -   Versions
 
-![](Lua-SDL2.png)
+![](img/Lua-SDL2.png)
 
 Welcome to Lua-SDL2!
 
