@@ -1,7 +1,7 @@
 Lua-SDL2
 ========
 
-![](img/Lua-SDL2.png)
+![](https://github.com/Tangent128/luasdl2/wiki/img/Lua-SDL2.png)
 
 Welcome to Lua-SDL2!
 -   [About](#about)
