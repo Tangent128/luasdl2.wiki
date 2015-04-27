@@ -35,7 +35,7 @@ Load a font
 
 Now that we loaded the SDL\_ttf library, we must open a font before writing text. You need to specify the path to the .ttf file.
 
-    local font, err = ttf.openFont("DejaVuSans.ttf", 10)
+    local font, err = ttf.open("DejaVuSans.ttf", 10)
 
     if not font then
     error(err)
