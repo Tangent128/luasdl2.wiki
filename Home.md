@@ -12,6 +12,7 @@ Welcome to Lua-SDL2!
 -   [Documentation](#documentation)
 -   [Tutorials](#tutorials)
 -   [Versions](#versions)
+-   [Links](#links)
 
 About
 =====
@@ -74,3 +75,8 @@ Versions
 -   [Version 2.0.3-2](Version-2-0-3-2)
 -   [Version 2.0.3-1](Version-2-0-3-1)
 
+
+Links
+=====
+
+- [Lua-SDL2 auto-completions for Sublime Text](https://github.com/lewislepton/Lua-SDL2AutoComplete)
