@@ -9,7 +9,7 @@ Table
 ### SYNOPSIS
 
     local r = {
-        w, h, x, y
+        w = 10, h = 20, x = 30, y = 40
     }
 
 ### FIELDS
@@ -21,4 +21,4 @@ Table
 
 ### EXAMPLE
 
-    local r = { 10, 10, -10, -5 }
+    local r = { w = 10, h = 10, x = -10, y -5 }
