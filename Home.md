@@ -71,7 +71,8 @@ Tutorials
 Versions
 ========
 
--   [Version 2.0.3-3 **(latest)**](Version-2-0-3-3)
+-   [Version 2.0.3.4 **(latest)**](Version-2-0-3-4)
+-   [Version 2.0.3-3](Version-2-0-3-3)
 -   [Version 2.0.3-2](Version-2-0-3-2)
 -   [Version 2.0.3-1](Version-2-0-3-1)
 
