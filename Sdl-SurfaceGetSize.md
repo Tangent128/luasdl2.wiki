@@ -1,7 +1,7 @@
 Surface:getSize
 ============
 
-Lock the surface.
+Get the dimensions of a surface.
 
 Method
 ------
