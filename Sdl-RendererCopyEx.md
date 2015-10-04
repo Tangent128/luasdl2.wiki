@@ -15,7 +15,16 @@ Method
 
 ### SYNOPSIS
 
-    ret, err = function Renderer:copyEx(params)
+```lua
+ret, err = function Renderer:copyEx({
+             texture     = texture,
+             source      = {x = 0 , y = 0, w = 10, h = 20},
+             destination = nil,                            -- copy to whole destination rectangle
+             nil,                                          -- no angle
+             nil,                                          -- no center
+             flip        = SDL.rendererFlip.Horizontal,    -- do horizontal flip
+})
+```
 
 ### ARGUMENTS
 
