@@ -21,6 +21,7 @@ Object
 | [Surface:getBlendMode](Sdl-SurfaceGetBlendMode)       | Get the surface blend mod    |
 | [Surface:getColorMod](Sdl-SurfaceGetColorMod)         | Get the surface color mod    |
 | [Surface:getSize](Sdl-SurfaceGetSize)                 | Get the surface size         |
+| [Surface:getRawPixel](Sdl-SurfaceGetRawPixel)         | Get the opaque pixel         |
 | [Surface:lock](Sdl-SurfaceLock)                       | Lock the surface             |
 | [Surface:lowerBlit](Sdl-SurfaceLowerBlit)             | Blit surfaces                |
 | [Surface:lowerBlitScaled](Sdl-SurfaceLowerBlitScaled) | Blit surfaces in scaled mode |
