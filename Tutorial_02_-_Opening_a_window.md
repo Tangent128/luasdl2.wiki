@@ -12,7 +12,7 @@ To create the window, use the the [SDL.createWindow](Sdl-createWindow) function.
     title   = "02 - Opening a window",      -- optional
     width   = 320,                          -- optional
     height  = 320,                          -- optional
-    flags   = { SDL.window.Resizable }      -- optional
+    flags   = { SDL.window.Resizable },     -- optional
     x       = 126,                          -- optional
     y       = 126,                          -- optional
     }
