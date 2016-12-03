@@ -1,7 +1,7 @@
 Window
 ======
 
-A window is the object oriented representation of the SDL\_Window structure. It is automatically destroyed when the Lua garbage collector collect it.
+A Window is the object oriented representation of the SDL\_Window structure. It is automatically destroyed when the Lua garbage collector collects it.
 
 Object
 ------
@@ -40,6 +40,7 @@ Object
 | [Window:setPosition](Sdl-WindowSetPosition)         | Set the window position          |
 | [Window:setSize](Sdl-WindowSetSize)                 | Set the current size             |
 | [Window:setTitle](Sdl-WindowSetTitle)               | Set the window title             |
+| [Window:setHitTest](SDL-WindowSetHitTest)           | Set the window's hit-test callback |
 | [Window:show](Sdl-WindowShow)                       | Show the window                  |
 | [Window:updateSurface](Sdl-WindowUpdateSurface)     | Update the surface               |
 | Window:updateSurfaceRects                           | Update the surface by rectangles |
