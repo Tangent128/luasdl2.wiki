@@ -1,7 +1,7 @@
 Window:setHitTest
 =====================
 
-Use this function to set the [Window][]'s SDL_WindowHitTest callback.  See [SDL_SetWindowHitTest](https://wiki.libsdl.org/SDL_SetWindowHitTest) for more details.
+Use this function to set the [Window][]'s hit-test callback.  See [SDL_SetWindowHitTest](https://wiki.libsdl.org/SDL_SetWindowHitTest) for more details.
 
 It is highly recommended that this function is only called from the main thread, i.e. the thread that initializes video and calls SDL_PollEvent.
 
