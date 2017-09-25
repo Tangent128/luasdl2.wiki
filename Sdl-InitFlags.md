@@ -31,7 +31,7 @@ Table (enumeration)
 
 ### EXAMPLES
 
-    local ret, err = SDL.init { SDL.init.Audio, SDL.init.Joystick }
+    local ret, err = SDL.init ( SDL.flags.Audio, SDL.flags.Joystick )
 
     if not ret then
     error(err)
