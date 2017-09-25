@@ -26,10 +26,10 @@ Initialize the library
 
 The library must be now initialized with [SDL.init](Sdl-init) and passing one or more [SDL.flags](Sdl-InitFlags). In our example, we want to load the video and audio subsystem.
 
-    local ret, err = SDL.init (
+    local ret, err = SDL.init {
         SDL.flags.Video,
         SDL.flags.Audio
-    )
+    }
 
     if not ret then
     error(err)
