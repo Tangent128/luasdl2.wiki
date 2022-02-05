@@ -1,7 +1,6 @@
-- [Home](Home)
+# [Lua-SDL2](Home)
 
-Documentation
-=============
+## Documentation
 - [Building from sources](Building_from_sources)
 - [API Reference](API_Reference)
   - [API Reference for SDL_mixer](SDL_mixer)
@@ -9,8 +8,7 @@ Documentation
   - [API Reference for SDL_ttf](SDL_ttf)
   - [API Reference for SDL_net](SDL_net)
 
-Tutorial
-========
+## Tutorial
 - [01 - Initialization](Tutorial-01---Initialization)
 - [02 - Opening a window](Tutorial-02---Opening-a-window)
 - [03 - Polling events](Tutorial-03---Polling-events)
