@@ -61,12 +61,12 @@ Tutorial
 ========
 
 - [01 - Initialization](Tutorial-01---Initialization)
-- [02 - Opening a window](Tutorial-02---Opening_a_window)
-- [03 - Polling events](Tutorial-03---Polling_events)
-- [04 - Drawing an image](Tutorial-04---Drawing_an_image)
-- [05 - Playing sound](Tutorial-05---Playing_sound)
-- [06 - Writing text](Tutorial-06---Writing_text)
-- [07 - Bouncing logo](Tutorial-07---Bouncing_logo)
+- [02 - Opening a window](Tutorial-02---Opening-a-window)
+- [03 - Polling events](Tutorial-03---Polling-events)
+- [04 - Drawing an image](Tutorial-04---Drawing-an-image)
+- [05 - Playing sound](Tutorial-05---Playing-sound)
+- [06 - Writing text](Tutorial-06---Writing-text)
+- [07 - Bouncing logo](Tutorial-07---Bouncing-logo)
 
 Versions
 ========
