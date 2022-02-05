@@ -1,11 +1,13 @@
+- [Home](Home)
+
 Documentation
 =============
 - [Building from sources](Building_from_sources)
 - [API Reference](API_Reference)
-  - [API Reference for SDL\_mixer](SDL_mixer)
-  - [API Reference for SDL\_image](SDL_image)
-  - [API Reference for SDL\_ttf](SDL_ttf)
-  - [API Reference for SDL\_net](SDL_net)
+  - [API Reference for SDL_mixer](SDL_mixer)
+  - [API Reference for SDL_image](SDL_image)
+  - [API Reference for SDL_ttf](SDL_ttf)
+  - [API Reference for SDL_net](SDL_net)
 
 Tutorial
 ========
