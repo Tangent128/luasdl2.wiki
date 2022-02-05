@@ -57,16 +57,16 @@ Documentation
     -   [API Reference for SDL\_ttf](SDL_ttf)
     -   [API Reference for SDL\_net](SDL_net)
 
-Tutorials
-=========
+Tutorial
+========
 
--   [Tutorial 01 - Initialization](Tutorial_01_-_Initialization)
--   [Tutorial 02 - Opening a window](Tutorial_02_-_Opening_a_window)
--   [Tutorial 03 - Polling events](Tutorial_03_-_Polling_events)
--   [Tutorial 04 - Drawing an image](Tutorial_04_-_Drawing_an_image)
--   [Tutorial 05 - Playing sound](Tutorial_05_-_Playing_sound)
--   [Tutorial 06 - Writing text](Tutorial_06_-_Writing_text)
--   [Tutorial 07 - Bouncing logo](Tutorial_07_-_Bouncing_logo)
+- [01 - Initialization](Tutorial-01---Initialization)
+- [02 - Opening a window](Tutorial-02---Opening_a_window)
+- [03 - Polling events](Tutorial-03---Polling_events)
+- [04 - Drawing an image](Tutorial-04---Drawing_an_image)
+- [05 - Playing sound](Tutorial-05---Playing_sound)
+- [06 - Writing text](Tutorial-06---Writing_text)
+- [07 - Bouncing logo](Tutorial-07---Bouncing_logo)
 
 Versions
 ========
