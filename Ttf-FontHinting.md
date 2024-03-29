@@ -8,7 +8,7 @@ Enum
 
 ### SYNOPSIS
 
-    ttf.fontHinting = {
+    ttf.hinting = {
         Normal,
         Light,
         Mono,
