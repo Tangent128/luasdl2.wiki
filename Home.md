@@ -57,7 +57,7 @@ Documentation
     -   [API Reference for SDL\_ttf](SDL_ttf)
     -   [API Reference for SDL\_net](SDL_net)
 
-Tutorial
+Tutorials
 ========
 
 - [01 - Initialization](Tutorial-01---Initialization)
