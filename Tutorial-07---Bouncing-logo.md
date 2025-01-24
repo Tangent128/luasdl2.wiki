@@ -1,7 +1,7 @@
 Tutorial 07 - Bouncing logo
 ===========================
 
-This final tutorial expects you to have ran the previous tutorials.
+This final tutorial expects you to have run the previous tutorials.
 In this example, we will just bounce the Lua-SDL2 logo to the window borders.
 
 Download full example: [07-bouncing.tgz](file/07-bouncing.tgz)
