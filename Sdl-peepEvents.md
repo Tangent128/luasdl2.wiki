@@ -15,7 +15,7 @@ Function
 -   count, how many events to check
 -   action, the action to execute (see [SDL.eventAction](Sdl-EventAction))
 -   min, optional, the minimum event (see [SDL.event](Sdl-EventType))
--   max, optional, the minimum event (see [SDL.event](Sdl-EventType))
+-   max, optional, the maximum event (see [SDL.event](Sdl-EventType))
 
 ### RETURNS
 
