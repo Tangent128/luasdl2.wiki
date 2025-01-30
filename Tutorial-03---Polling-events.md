@@ -30,6 +30,9 @@ while running do
             print(string.format("mouse motion: x=%d, y=%d", e.x, e.y))
         end
     end
+    -- To avoid wasting processor time waiting for events by constantly spinning in a loop.
+    -- The actual code may contain drawing the next frame here (or maybe at the beginning of the loop). Perhaps you will need a variable instead of a constant, or just use a timer.
+    SDL.delay(100)
 end
 ```
 In this example we check the event's type and then log information about select event types.
