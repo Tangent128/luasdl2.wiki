@@ -36,7 +36,7 @@ Now that we have loaded the library, show the version implemented. This is the S
 print(string.format("SDL %d.%d.%d",
     SDL.VERSION_MAJOR,
     SDL.VERSION_MINOR,
-    SDL.VERSION_PATCH,
+    SDL.VERSION_PATCH
 ))
 ```
 
